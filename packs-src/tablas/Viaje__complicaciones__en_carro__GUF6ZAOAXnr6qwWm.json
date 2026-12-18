@@ -1,0 +1,143 @@
+{
+  "_id": "GUF6ZAOAXnr6qwWm",
+  "name": "Viaje: complicaciones (en carro)",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "Rápido: tira 1d5. Intenso: tira 1d10. *Los resultados de 1-4 asumen que los viajeros han completado la distancia de viaje. El problema y el tiempo perdido asociados con esos resultados son una situación binaria: o bien te tomas el tiempo extra de descanso, mantenimiento o atención de la montura, o añades el penalizador a la tirada de viaje del siguiente día. Los resultados de 5 o más requieren una tirada porcentual para ver lo lejos que habían viajado antes de tener el percance, y se debe dedicar el tiempo de reparación antes de poder proseguir el camino.",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "G0xpHDSB6C18vFvi",
+      "type": "text",
+      "name": "",
+      "description": "Traqueteo: +1 a la tirada del día siguiente. Tiempo perdido: Ignóralo o 1 hora durante el descanso.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!GUF6ZAOAXnr6qwWm.G0xpHDSB6C18vFvi"
+    },
+    {
+      "_id": "DtgahhvuDn3AJ0VE",
+      "type": "text",
+      "name": "",
+      "description": "Reparación menor: +2 a la tirada del día siguiente. Tiempo perdido: Ignóralo o 2 horas durante el descanso.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!GUF6ZAOAXnr6qwWm.DtgahhvuDn3AJ0VE"
+    },
+    {
+      "_id": "q9oQBSat7J1G2eoM",
+      "type": "text",
+      "name": "",
+      "description": "Rueda rota (necesita reparaciones). Tiempo perdido: Reparaciones: cada tirada lleva 2 horas, hay que sacar éxito en 1.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!GUF6ZAOAXnr6qwWm.q9oQBSat7J1G2eoM"
+    },
+    {
+      "_id": "gxWUVNSNB46YkZkX",
+      "type": "text",
+      "name": "",
+      "description": "Avería grave (necesita reparaciones). Tiempo perdido: Reparaciones: cada tirada lleva 2 horas, hay que sacar éxito en 2.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!GUF6ZAOAXnr6qwWm.gxWUVNSNB46YkZkX"
+    },
+    {
+      "_id": "rMsd4cbR1pFaRyFT",
+      "type": "text",
+      "name": "",
+      "description": "Eje roto (necesita repuesto). Tiempo perdido: Reparaciones: cada tirada lleva 2 horas, hay que sacar éxito en 2 y tener repuestos.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!GUF6ZAOAXnr6qwWm.rMsd4cbR1pFaRyFT"
+    },
+    {
+      "_id": "mNqXrLZqJfDLsCmi",
+      "type": "text",
+      "name": "",
+      "description": "Carro destruido. Tiempo perdido: N/A",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!GUF6ZAOAXnr6qwWm.mNqXrLZqJfDLsCmi"
+    }
+  ],
+  "folder": "9cZTCcHF3El9VhxU",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!GUF6ZAOAXnr6qwWm"
+}

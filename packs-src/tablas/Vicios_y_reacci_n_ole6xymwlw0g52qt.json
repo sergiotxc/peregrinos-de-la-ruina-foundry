@@ -1,0 +1,223 @@
+{
+  "_id": "ole6xymwlw0g52qt",
+  "name": "Vicios y reacción",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "Si un resultado incomoda a un jugador, debería tirar de nuevo o escoger uno que prefiera.",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "thyUzFZmBHX9o4cB",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Lujuria:</strong> Tiras todas las salvaciones con desventaja cuando te veas tentado en situaciones amatorias.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!ole6xymwlw0g52qt.thyUzFZmBHX9o4cB"
+    },
+    {
+      "_id": "fduS0njcLGLpLQAO",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Pereza:</strong> Cuando tu grupo haga descansos, haz una salvación de Resolución o decides no hacer nada.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!ole6xymwlw0g52qt.fduS0njcLGLpLQAO"
+    },
+    {
+      "_id": "obINDah2eYA7h34v",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ira:</strong> No puedes destrabarte de un combate sin hacer una salvación de Resolución.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!ole6xymwlw0g52qt.obINDah2eYA7h34v"
+    },
+    {
+      "_id": "NJCYen0l23mS3ZqW",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Blasfemia:</strong> Cuando te desesperas, los compañeros que puedan oírte deben hacer salvaciones de Fe.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!ole6xymwlw0g52qt.NJCYen0l23mS3ZqW"
+    },
+    {
+      "_id": "lH8Ijn9xrHLGEViH",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Soberbia:</strong> Cuando tienes un fallo crítico en una tirada de habilidad, haz una salvación de Resolución o pierdes 1 punto de la misma.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!ole6xymwlw0g52qt.lH8Ijn9xrHLGEViH"
+    },
+    {
+      "_id": "g4DCMPK0qt3DU4Z2",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Envidia:</strong> Cuando un compañero tiene un éxito crítico en una tirada de habilidad, haz una salvación de Resolución o pierdes 1 punto de la misma.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!ole6xymwlw0g52qt.g4DCMPK0qt3DU4Z2"
+    },
+    {
+      "_id": "wRUWQgEqMCoya7Rl",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Avaricia:</strong> Cuando gastas dinero o intercambias algo de valor, debes hacer una salvación de Resolución o pierdes 1 punto de la misma.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!ole6xymwlw0g52qt.wRUWQgEqMCoya7Rl"
+    },
+    {
+      "_id": "dHXzmJw6k57TywNv",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Adicción:</strong> Cuando usas drogas o bebes alcohol, haz una salvación de Resolución o te tomas otra dosis.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!ole6xymwlw0g52qt.dHXzmJw6k57TywNv"
+    },
+    {
+      "_id": "YeTdZ2lYogxOYLtd",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gula:</strong> Cuando estás comiendo, haz una salvación de Resolución o consumes una ración extra.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!ole6xymwlw0g52qt.YeTdZ2lYogxOYLtd"
+    },
+    {
+      "_id": "T4RuDXEzvaApAuEf",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cobardía:</strong> No puedes trabarte en combate si no pasas una salvación de Resolución.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!ole6xymwlw0g52qt.T4RuDXEzvaApAuEf"
+    }
+  ],
+  "folder": "yt83RetOKxsdqezw",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!ole6xymwlw0g52qt"
+}

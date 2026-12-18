@@ -1,0 +1,45 @@
+{
+  "_id": "M686TFF2gTHlCZbD",
+  "name": "Prótesis básica",
+  "type": "equipo",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "categoria": "protesis",
+    "cantidad": 1,
+    "coste": "200",
+    "efecto": "Buen equilibrio, pero nada del otro mundo.",
+    "caracteristica": "",
+    "origen": "basico",
+    "descripcion": "<p><strong>Efecto:</strong> Buen equilibrio, pero nada del otro mundo.</p><p><strong>Coste:</strong> 200</p><p>La brutalidad y confusión del combate deja a muchos sin dedos, manos, pies, brazos y piernas. Sin embargo, esto no significa el fin de una carrera de aventuras: la Iglesia necesita a todas las persona dispuestas a servir. Un herrero de aldea, con algunos diagramas y la ayuda de una persona con la habilidad «manitas», debería ser capaz de diseñar y fabricar un miembro prostético de nivel bajo. Para cualquier nivel de calidad más allá del básico es necesario consultar con un maestro herrero y un ingeniero, pero solo se encuentran en grandes ciudades. Acostumbrarse a la prótesis puede llevar 1d5+2 semanas y puede hacerse mientras se está convaleciente en una abadía u hospital. Las prótesis son mecanismos complicados e intrincados que podrían dañarse y necesitan reparaciones si las golpean en combate.</p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!M686TFF2gTHlCZbD"
+}

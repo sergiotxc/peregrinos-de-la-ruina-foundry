@@ -1,0 +1,223 @@
+{
+  "_id": "89H85haGhAcmybGp",
+  "name": "Soberano Olvidado: título",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "HqJFHBZgG3Gksnro",
+      "type": "text",
+      "name": "",
+      "description": "Duque",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!89H85haGhAcmybGp.HqJFHBZgG3Gksnro"
+    },
+    {
+      "_id": "dmO0WVT7GLjt1nSz",
+      "type": "text",
+      "name": "",
+      "description": "Duquesa",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!89H85haGhAcmybGp.dmO0WVT7GLjt1nSz"
+    },
+    {
+      "_id": "APKo4twtefFkCsXo",
+      "type": "text",
+      "name": "",
+      "description": "Señor",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!89H85haGhAcmybGp.APKo4twtefFkCsXo"
+    },
+    {
+      "_id": "hNUZMEi7r5UZFwS7",
+      "type": "text",
+      "name": "",
+      "description": "Dama",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!89H85haGhAcmybGp.hNUZMEi7r5UZFwS7"
+    },
+    {
+      "_id": "Un1luDU3o6ubmzA9",
+      "type": "text",
+      "name": "",
+      "description": "Caudillo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!89H85haGhAcmybGp.Un1luDU3o6ubmzA9"
+    },
+    {
+      "_id": "J8UtvxizKPpd7qsJ",
+      "type": "text",
+      "name": "",
+      "description": "Princesa",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!89H85haGhAcmybGp.J8UtvxizKPpd7qsJ"
+    },
+    {
+      "_id": "edSNk08SMhkqGjny",
+      "type": "text",
+      "name": "",
+      "description": "Príncipe",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!89H85haGhAcmybGp.edSNk08SMhkqGjny"
+    },
+    {
+      "_id": "7ym4QfCzmfXGwUuh",
+      "type": "text",
+      "name": "",
+      "description": "Emperador",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!89H85haGhAcmybGp.7ym4QfCzmfXGwUuh"
+    },
+    {
+      "_id": "5zyx5gySCUJf0LgU",
+      "type": "text",
+      "name": "",
+      "description": "Reina",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!89H85haGhAcmybGp.5zyx5gySCUJf0LgU"
+    },
+    {
+      "_id": "ETY4A0v87BDbVOQF",
+      "type": "text",
+      "name": "",
+      "description": "Rey",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!89H85haGhAcmybGp.ETY4A0v87BDbVOQF"
+    }
+  ],
+  "folder": "tC09hQ8dJHRS6qGi",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!89H85haGhAcmybGp"
+}

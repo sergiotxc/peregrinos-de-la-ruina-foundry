@@ -1,0 +1,88 @@
+{
+  "_id": "q21nlA4AdSEYkCFR",
+  "name": "Hambre",
+  "type": "afliccion",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "tipo": "estado",
+    "gravedad": "",
+    "efecto": "Si no come en 24 horas, un viajero está hambriento y se hace una salvación de Resolución. Si falla, pierde 1 punto de esta salvación.  A partir del cuarto día sin comer (o muy poco), debe hacer una sa",
+    "duracion": "",
+    "activa": true,
+    "desventajas": [],
+    "criticosAPifias": false,
+    "desesperacionConD": false,
+    "descripcion": "<ul><li>Si no come en 24 horas, un viajero está hambriento y se hace una salvación de Resolución. Si falla, pierde 1 punto de esta salvación.</li><li>A partir del cuarto día sin comer (o muy poco), debe hacer una salvación de Cuerpo diaria. Si falla, pierde 1d5 puntos de Salud, Fuerza y Cuerpo, y todas las tiradas excepto Fe y Resolución se hacen con (D). Estos puntos solo pueden recuperarse estando convaleciente 1d5 semanas. Si un atributo o salvación se reduce a 0, el paciente está comatoso. Cuando el segundo rasgo caiga a 0, el paciente muere.</li></ul>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "salvacionPropia",
+        "etiqueta": "Hambriento: salvación de Resolución",
+        "formula": "",
+        "clave": "resolucion",
+        "nombre": "",
+        "texto": "",
+        "objetivo": "propio",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "resolucion",
+        "falloValor": "1",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      },
+      {
+        "tipo": "salvacionPropia",
+        "etiqueta": "4.º día o más: salvación de Cuerpo",
+        "formula": "",
+        "clave": "cuerpo",
+        "nombre": "",
+        "texto": "",
+        "objetivo": "propio",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "salud,fuerza,cuerpo",
+        "falloValor": "1d5",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": "Todas las tiradas excepto Fe y Resolución con (D)."
+      }
+    ],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "spTqj5WpGRhsd7MS",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!q21nlA4AdSEYkCFR"
+}

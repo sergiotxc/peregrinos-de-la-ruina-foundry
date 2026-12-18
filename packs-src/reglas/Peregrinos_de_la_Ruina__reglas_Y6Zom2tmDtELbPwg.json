@@ -1,0 +1,691 @@
+{
+  "_id": "Y6Zom2tmDtELbPwg",
+  "name": "Peregrinos de la Ruina: reglas",
+  "pages": [
+    {
+      "_id": "JeKz9D4b72EGUZYG",
+      "name": "¿Qué es Peregrinos de la Ruina?",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><p>Peregrinos de la Ruina es un juego de rol de terror medieval donde los jugadores controlan a personajes, combaten demonios, evitan tentaciones y enfermedades, y peregrinan en busca de reliquias de santos perdidas, antiguos textos sagrados y conocimiento olvidado que espera ser desvelado.</p>\n<h3>¿Qué necesito para empezar?</h3><p>Todo lo que necesitas es gente, papel y lápiz, algunos dados, este libro y tu imaginación.</p>\n<h3>¿Cómo se juega?</h3><p>Una persona se encarga de presentar una situación o misión, y de controlar a los adversarios y «el mundo». A esta persona la llamamos «Maestresala» en Peregrinos de la Ruina. El Maestresala no controla la historia, que es lo que ocurre cuando las otras personas que juegan participan por medio de sus personajes. La historia siempre debería ser una obra colaborativa entre todos los jugadores.</p>\n<h3>Si no me gusta el terror, ¿me gustará este juego?</h3><p>Es bastante horrible y toca temas como posesión demoníaca, canibalismo, fantasmas, horror corporal, horror sobrenatural, hambrunas y gente haciendo cosas horribles a otros. Es terror y se ambienta en un mundo duro. El Maestresala y los jugadores deberían sentarse y hablar previamente de los temas que les gustaría evitar, así como proponer posibles herramientas de seguridad. Siempre es mejor hablar las cosas antes de jugar una sesión que puede causar tensión, herir los sentimientos de alguien o generar otros problemas.</p>\n<h3>¿Cómo empezamos?</h3><p>Lo más importante es tu personaje. Si sigues las instrucciones de creación de personajes, no deberías tener ningún problema.</p><blockquote class=\"pdr-lore\">Se dice que, antes de que el primer libro fuera escrito, los demonios daban caza con libertad a las gentes y estas se ocultaban en cavernas profundas y oscuras durante las largas noches. En aquel tiempo, en el mundo nació un hombre sin parangón. Creció rápido y era más fuerte que ningún otro mortal. Poseía un gran intelecto y su presencia atrajo a las gentes. Sus enseñanzas se convirtieron en la Palabra y la Ley. Sacó a las gentes de las cavernas y se erigió una gran ciudad con murallas tan altas como montañas. Él forjó la primera espada e instruyó a las gentes en el arte de la guerra. Los demonios fueron domeñados por un tiempo y las gentes florecieron.</blockquote></div>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.JeKz9D4b72EGUZYG"
+    },
+    {
+      "_id": "CHnrNBVKf8dgRGX5",
+      "name": "Creación de personajes",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><ol>\n<li><strong>Atributos y salvaciones.</strong> Tira 3d10+10 por cada uno de tus atributos y apunta los resultados. Tira 2d10+10 por cada salvación y anótalas también.</li>\n<li><strong>Escoge tu clase.</strong> Puedes ser un guerrero, clérigo, mercader, erudito o campesino. Esto te ayudará a interactuar con el mundo de una cierta manera. Si crees que tus atributos no se corresponden bien con la clase que te gustaría jugar, no te preocupes: cada clase añade un bonificador a su atributo y salvación más importantes. También recibirás algunas habilidades iniciales asignadas a la clase junto con algunas otras para escoger.</li>\n<li><strong>Genera la Salud.</strong> Tira 1d10+10, lo que te debería dar una Salud de 11 a 20. Pon un 2 bajo «Heridas máximas». Algunas clases reciben una Herida adicional, lo que se indicará en su descripción.</li>\n<li>Recibes 2 de Pesar, 1d5+5 de Resolución y 1d5+5 de Fe.</li>\n<li><strong>Genera un vicio.</strong> Tira 1d10 y anota tu vicio y reacción.</li>\n<li><strong>Escoge habilidades.</strong></li>\n<li>Tira un <strong>oficio previo</strong> con 1d100. Anota el resultado, las habilidades y los bonificadores a atributos y salvaciones.</li>\n<li>Para saber más de tu historia, tira 1d20 en la tabla de <strong>trasfondo</strong> y apunta el resultado, el beneficio y el defecto.</li>\n<li>Tira tu <strong>caudal inicial</strong>, en base a los dados que tire tu clase.</li>\n<li>Consigue tu <strong>kit</strong>. Tira 1d10.</li>\n<li>Tira tu <strong>santo patrón</strong>.</li>\n<li>¡Empieza a jugar!</li></ol>\n<p><em>En este sistema, el botón «Crear personaje» de la ficha abre un asistente que sigue estos pasos.</em></p><blockquote class=\"pdr-lore\">Sobre los santos: Tal como lo entendemos, a veces alguien nace con un fragmento de Divinidad. O, sin que lo sepan, puede que tengan un destino dispuesto ante ellos por el que pueden alcanzar la Divinidad. Estas personas tendrán tanto poder como uno de los mensajeros de Arevadah, a veces incluso más, y pueden hacer grandes cosas para ayudar a las gentes de estas tierras, o marcharse a tierras salvajes a meditar sobre la Palabra. Puede que logren comprenderlo en más profundidad y crear grandes obras de arte para ayudar a los legos a ver la gloria que solo los benditos pueden ver. Considérate asimismo afortunado si alguna vez llegas a conocer a uno de estos santos. ¡Y también si hallas una reliquia bendita de un santo cuando más haga falta!</blockquote></div>"
+      },
+      "sort": 2000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.CHnrNBVKf8dgRGX5"
+    },
+    {
+      "_id": "3bV1EcHaChuoabmP",
+      "name": "Atributos, salvaciones y Pesar",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><h3>Atributos</h3><p>Los atributos se generan tirando tres dados de diez caras (3d10), sumándolos y añadiéndoles 10. Esto dará un número de 13 a 40.</p>\n<p><strong>Fuerza:</strong> La medida del músculo. Úsala en tiradas de fuerza física como levantar objetos pesados o abrir grandes puertas.</p>\n<p><strong>Agilidad:</strong> La combinación de velocidad de reacción y destreza. Úsala en pruebas de rapidez y tareas que requieran precisión.</p>\n<p><strong>Intelecto:</strong> La combinación de perspicacia y aprendizaje. Úsalo en pruebas de poderío mental, memoria y conocimiento.</p>\n<p><strong>Combate:</strong> La capacidad de luchar sin perder la concentración y emplear armas cuerpo a cuerpo o a distancia. Tíralo para atacar.</p>\n<p><strong>Presencia:</strong> La combinación de carisma y porte. Úsalo en tiradas como hablar bajo presión, hacer tratos o influir en personas y multitudes.</p>\n<h3>Salvaciones</h3><p>Las salvaciones se generan tirando dos dados de 10 caras, sumándolos y luego añadiéndoles 10. Esto dará un número de 12 a 30.</p>\n<p><strong>Cuerpo:</strong> Entereza física, resistencia a las enfermedades y otros ataques contra la carne similares.</p>\n<p><strong>Miedo:</strong> Coraje y la capacidad de no quedarse quieto cuando se ha de actuar.</p>\n<p><strong>Cordura:</strong> La capacidad mental de captar la realidad y de evitar sucumbir a lo irreal.</p>\n<h3>Salvaciones alterables</h3><p>Las salvaciones alterables se generan tirando 1d5 y sumando 5, lo que da un resultado de 6 a 10.</p>\n<ul><li>Estas salvaciones bajarán y subirán con frecuencia durante las partidas y no pueden incrementarse subiendo de nivel.</li></ul>\n<p><strong>Resolución:</strong> La fuerza de voluntad que nos permite perseverar, y la capacidad de superar ataques demoníacos que nos permite continuar nuestras aventuras.</p>\n<ul><li>+ Se gana Resolución tras completar misiones.</li><li>- Se puede perder Resolución en ataques de demonios; bajo terribles condiciones de exposición a los elementos, sueño o hambre; como resultado de vicios, etc.</li></ul>\n<p><strong>Fe:</strong> La fuerza de la creencia. Algunos pueden usarla para producir milagros como plegarias místicas, exorcismos o convocar la ayuda de los ángeles.</p>\n<ul><li>+ La Fe aumenta por medio del estudio en un lugar sagrado y a veces durante aventuras.</li><li>- Se puede perder Fe en raras ocasiones.</li></ul>\n<p><strong>Pesar:</strong> Siempre empieza en 2, no puede bajar de este número, sube con cada tirada fallida y baja con ciertas actividades que convierten el Pesar en puntos de experiencia.</p><blockquote class=\"pdr-lore\">La orden militante original se formó para luchar en las Primeras Cruzadas contra la Bestia y sus legiones. Arevadah y sus consejeros escogieron a los niños más prometedores de todas las tierras y guiaron la creación de manuales de entrenamiento y el código ético. Muchos de los capítulos de caballeros santos actuales se basan en esta orden fundacional. A lo largo de los ciclos, muchas órdenes militantes se han fundado y extinguido. A día de hoy existen cuatro órdenes extensas y bien conocidas: los Caballeros del Espanto, los Lustrados, los Relyeard y los Atloriad. Existen otras órdenes menores y menos prestigiosas, y a veces surgen aún más.</blockquote><blockquote class=\"pdr-lore\">El cuerpo es el recipiente que contiene la esencia de la mente. La mente controla el miedo y nos ata a la cordura, pues sin ella, ¿qué es el miedo? Sin resolución no somos nada. Somos la bestia del campo y el ave que recorre el cielo, somos la cosecha que se pudre en la tierra infecunda. Solo hay una verdadera fe de nuestro Dios, Arevadah, el Nacido y Renacido, el Guerrero, el Maestro, el Señor de los Ciclos y de esta tierra. Si se permite que el pesar se extienda, la desesperación lo seguirá e inclinará el mundo a la perdición. Debemos yacer en remansos y tratar de reducir nuestros pesares mundanos. ¡Canta tan alto como las gloriosas alas de los cielos!</blockquote></div>"
+      },
+      "sort": 3000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.3bV1EcHaChuoabmP"
+    },
+    {
+      "_id": "zmHsbbyalRUsK6GW",
+      "name": "Vicios y reacción",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><p>Todos los personajes tienen un vicio y una reacción a la tentación. Estas reacciones serán difíciles de superar al principio, pero a medida que el personaje crezca y gane Resolución, los vicios serán más fáciles de ignorar. Tira en la tabla siguiente para ver qué podría llevar a un personaje a la condenación o acosarlo hasta que se rompa.</p>\n<p>Las viles cacofonías, un ataque mental y espiritual que lanzan los demonios, se aprovechan de los vicios de los personajes.</p><table><thead><tr><th>1d10</th><th>Vicio</th><th>Reacción</th></tr></thead><tbody><tr><td>1</td><td>Lujuria</td><td>Tiras todas las salvaciones con desventaja cuando te veas tentado en situaciones amatorias.</td></tr><tr><td>2</td><td>Pereza</td><td>Cuando tu grupo haga descansos, haz una salvación de Resolución o decides no hacer nada.</td></tr><tr><td>3</td><td>Ira</td><td>No puedes destrabarte de un combate sin hacer una salvación de Resolución.</td></tr><tr><td>4</td><td>Blasfemia</td><td>Cuando te desesperas, los compañeros que puedan oírte deben hacer salvaciones de Fe.</td></tr><tr><td>5</td><td>Soberbia</td><td>Cuando tienes un fallo crítico en una tirada de habilidad, haz una salvación de Resolución o pierdes 1 punto de la misma.</td></tr><tr><td>6</td><td>Envidia</td><td>Cuando un compañero tiene un éxito crítico en una tirada de habilidad, haz una salvación de Resolución o pierdes 1 punto de la misma.</td></tr><tr><td>7</td><td>Avaricia</td><td>Cuando gastas dinero o intercambias algo de valor, debes hacer una salvación de Resolución o pierdes 1 punto de la misma.</td></tr><tr><td>8</td><td>Adicción</td><td>Cuando usas drogas o bebes alcohol, haz una salvación de Resolución o te tomas otra dosis.</td></tr><tr><td>9</td><td>Gula</td><td>Cuando estás comiendo, haz una salvación de Resolución o consumes una ración extra.</td></tr><tr><td>10</td><td>Cobardía</td><td>No puedes trabarte en combate si no pasas una salvación de Resolución.</td></tr></tbody></table><p><em>Nota: Si un resultado incomoda a un jugador, debería tirar de nuevo o escoger uno que prefiera.</em></p><blockquote class=\"pdr-lore\">Incluso los más santos de entre nosotros tienen un vicio oculto en lo más profundo. Creo que la razón es mantenernos humildes. No deberíamos asumir que ninguno de nosotros será tan santo como Arevadah o sus santos benditos o sus mensajeros sagrados. Solo ellos nacieron y vivieron libres de la mácula del vicio. ¿Cómo vivimos con estos vicios otorgados por Su voluntad? Lo mejor que podemos, día tras día, mientras cumplimos nuestros deberes para alzar a las personas de a pie: hombre, mujer y niño. Nuestra soberbia, ¡nuestra caída! —Hermano Gorlyn</blockquote></div>"
+      },
+      "sort": 4000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.zmHsbbyalRUsK6GW"
+    },
+    {
+      "_id": "qsA8IqenFeLN9o0k",
+      "name": "Habilidades",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><p>Las habilidades se enseñan y pueden usarse para intentar ciertas acciones. Pueden escogerse del árbol de habilidades. Los personajes comienzan con habilidades específicas en base a su clase, adquiridas de otras tablas en las que hayan tirado, o algunas escogidas por ellos. Las habilidades también se pueden conseguir jugando cuando un personaje sube de nivel.</p>\n<h3>Arte (x) y Artesanía (x)</h3>\n<p>Usamos habilidades genéricas de «Artesanía» o «Arte» en la lista para imprimir al juego un carácter más medieval, pues muchos trabajos entonces se basaban en ofrecer una habilidad particular para manufacturar un producto. Si en la tabla de trabajos sale «armero», la Artesanía es armería. Si salió «músico» en la tabla de oficios previos, entonces hacer música es su Arte y puede ser Arte (músico) o Arte (cantar).</p>\n<p>Aumentar las habilidades de Arte o Artesanía de aprendiz a oficial y finalmente a maestro es posible con avances cuando el personaje gane niveles en el futuro. Se debería permitir cuando las habilidades específicas se usan a menudo y tendría sentido que el personaje estuviese mejorando en ese oficio.</p>\n<h3>¿Cómo se aprenden nuevas habilidades?</h3>\n<p>Las habilidades básicas iniciales, también conocidas como habilidades de nivel aprendiz, llevan a habilidades superiores relacionadas. Esas habilidades iniciales son los prerrequisitos de otras habilidades que estén más altas en el árbol de habilidades.</p>\n<h3>¿Cómo se usan las habilidades?</h3>\n<p>Para usar una habilidad escoge el atributo más apropiado y súmale el bonificador del nivel de maestría (10, 15 o 20). Para hacer una tirada de Tasar un objeto, se usa el atributo de intelecto y se suma 15, porque Tasar es una habilidad de nivel oficial. El resultado de la tirada del dado de 100 deberá ser igual o inferior a ese número para tener éxito en la tasación. Otro personaje con la misma habilidad siempre podrá «ayudar» para otorgar ventaja a la tirada.</p>\n<h3>Habilidades doctas maestras</h3>\n<p>Los eruditos pueden escoger una habilidad de nivel maestro con una «D» al final, lo que indica que es una habilidad docta. Empiezan con una de ellas asumiendo que los entrenaron en algún tipo de universidad u otra institución de enseñanza superior.</p></div>"
+      },
+      "sort": 5000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.qsA8IqenFeLN9o0k"
+    },
+    {
+      "_id": "jY68mFA0L2Etk2vP",
+      "name": "Oficio previo y trasfondo",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><h3>Oficio previo: ¿Qué hacías antes de dejar atrás tu vida normal?</h3><table><thead><tr><th>1d100</th><th>Trabajo</th><th>Habilidad</th><th>+5 a atributo</th><th>+5 a salvación</th></tr></thead><tbody><tr><td>00</td><td>Verdugo</td><td>Entrenamiento con armas</td><td>Fuerza</td><td>Cuerpo</td></tr><tr><td>01</td><td>Herrero</td><td>Artesanía</td><td>Fuerza</td><td>Resolución</td></tr><tr><td>02</td><td>Tejedor</td><td>Artesanía</td><td>Agilidad</td><td>Cordura</td></tr><tr><td>03</td><td>Cazador</td><td>Tiro con arco</td><td>Agilidad</td><td>Miedo</td></tr><tr><td>04</td><td>Panadero</td><td>Artesanía</td><td>Salud</td><td>Resolución</td></tr><tr><td>05</td><td>Artista</td><td>Arte</td><td>Presencia</td><td>Cordura</td></tr><tr><td>06</td><td>Guardia</td><td>Entrenamiento con armas</td><td>Combate</td><td>Cuerpo</td></tr><tr><td>07</td><td>Curtidor</td><td>Artesanía</td><td>Fuerza</td><td>Cuerpo</td></tr><tr><td>08</td><td>Notario</td><td>Leer y escribir</td><td>Intelecto</td><td>Cordura</td></tr><tr><td>09</td><td>Carretero</td><td>Artesanía</td><td>Agilidad</td><td>Cuerpo</td></tr><tr><td>10</td><td>Alfarero</td><td>Artesanía</td><td>Agilidad</td><td>Resolución</td></tr><tr><td>11</td><td>Caballero</td><td>Entrenamiento militar</td><td>Combate</td><td>Miedo</td></tr><tr><td>12</td><td>Barquero</td><td>Pilotar (agua)</td><td>Fuerza</td><td>Miedo</td></tr><tr><td>13</td><td>Minero</td><td>Artesanía</td><td>Fuerza</td><td>Cuerpo</td></tr><tr><td>14</td><td>Fabricante de armaduras</td><td>Artesanía</td><td>Fuerza</td><td>Resolución</td></tr><tr><td>15</td><td>Molinero</td><td>Artesanía</td><td>Fuerza</td><td>Cuerpo</td></tr><tr><td>16</td><td>Granjero</td><td>Agricultura</td><td>Salud</td><td>Cordura</td></tr><tr><td>17</td><td>Techador</td><td>Soltura</td><td>Agilidad</td><td>Miedo</td></tr><tr><td>18</td><td>Vidriero</td><td>Artesanía</td><td>Agilidad</td><td>Resolución</td></tr><tr><td>19</td><td>Carnicero</td><td>Soltura</td><td>Salud</td><td>Cuerpo</td></tr><tr><td>20</td><td>Comerciante</td><td>Regatear o matemáticas</td><td>Presencia</td><td>Cordura</td></tr><tr><td>21</td><td>Barbero</td><td>Primeros auxilios</td><td>Agilidad</td><td>Resolución</td></tr><tr><td>22</td><td>Tendero</td><td>Regatear</td><td>Presencia</td><td>Resolución</td></tr><tr><td>23</td><td>Escudero</td><td>Cortesía</td><td>Agilidad</td><td>Resolución</td></tr><tr><td>24</td><td>Escriba</td><td>Leer y escribir</td><td>Intelecto</td><td>Cordura</td></tr><tr><td>25</td><td>Marinero</td><td>Pilotar (agua)</td><td>Fuerza</td><td>Cuerpo</td></tr><tr><td>26</td><td>Herborista</td><td>Herbología</td><td>Intelecto</td><td>Cuerpo</td></tr><tr><td>27</td><td>Armero</td><td>Herrería</td><td>Fuerza</td><td>Resolución</td></tr><tr><td>28</td><td>Zapatero</td><td>Artesanía</td><td>Agilidad</td><td>Resolución</td></tr><tr><td>29</td><td>Pastor</td><td>Manejar animales</td><td>Fuerza</td><td>Miedo</td></tr><tr><td>30</td><td>Cordelero</td><td>Artesanía</td><td>Agilidad</td><td>Cordura</td></tr><tr><td>31</td><td>Abogado</td><td>Leer y escribir</td><td>Intelecto</td><td>Resolución</td></tr><tr><td>32</td><td>Vinatero</td><td>Artesanía</td><td>Intelecto</td><td>Cuerpo</td></tr><tr><td>33</td><td>Astrólogo</td><td>Sabiduría antigua</td><td>Intelecto</td><td>Cordura</td></tr><tr><td>34</td><td>Cervecero</td><td>Artesanía</td><td>Fuerza</td><td>Cuerpo</td></tr><tr><td>35</td><td>Fabricante de arcos</td><td>Artesanía</td><td>Fuerza</td><td>Resolución</td></tr><tr><td>36</td><td>Boticario</td><td>Herbología</td><td>Intelecto</td><td>Cordura</td></tr><tr><td>37</td><td>Prestamista</td><td>Matemáticas</td><td>Intelecto</td><td>Miedo</td></tr><tr><td>38</td><td>Intermediario</td><td>Matemáticas</td><td>Presencia</td><td>Miedo</td></tr><tr><td>39</td><td>Carpintero</td><td>Artesanía</td><td>Agilidad</td><td>Cuerpo</td></tr><tr><td>40</td><td>Pescador</td><td>Cazar y pescar</td><td>Salud</td><td>Miedo</td></tr><tr><td>41</td><td>Cantero</td><td>Artesanía</td><td>Fuerza</td><td>Cuerpo</td></tr><tr><td>42</td><td>Fabricante de velas</td><td>Artesanía</td><td>Agilidad</td><td>Cuerpo</td></tr><tr><td>43</td><td>Mayordomo</td><td>Cortesía</td><td>Presencia</td><td>Resolución</td></tr><tr><td>44</td><td>Médico</td><td>Medicina</td><td>Intelecto</td><td>Resolución</td></tr><tr><td>45</td><td>Sastre</td><td>Artesanía</td><td>Agilidad</td><td>Cordura</td></tr><tr><td>46</td><td>Tonelero</td><td>Artesanía</td><td>Fuerza</td><td>Cuerpo</td></tr><tr><td>47</td><td>Orfebre</td><td>Artesanía</td><td>Agilidad</td><td>Miedo</td></tr><tr><td>48</td><td>Bufón</td><td>Arte</td><td>Agilidad</td><td>Cordura</td></tr><tr><td>49</td><td>Tintorero</td><td>Artesanía</td><td>Agilidad</td><td>Cuerpo</td></tr><tr><td>50</td><td>Cartógrafo</td><td>Arte</td><td>Agilidad</td><td>Miedo</td></tr><tr><td>51</td><td>Mercenario</td><td>Entrenamiento con armas</td><td>Combate</td><td>Miedo</td></tr><tr><td>52</td><td>Paje</td><td>Cortesía</td><td>Presencia</td><td>Cordura</td></tr><tr><td>53</td><td>Guardabosques</td><td>Supervivencia</td><td>Fuerza</td><td>Resolución</td></tr><tr><td>54</td><td>Soldado</td><td>Entrenamiento con armas</td><td>Combate</td><td>Cordura</td></tr><tr><td>55</td><td>Cerrajero</td><td>Artesanía</td><td>Agilidad</td><td>Miedo</td></tr><tr><td>56</td><td>Posadero</td><td>Matemáticas</td><td>Presencia</td><td>Resolución</td></tr><tr><td>57</td><td>Contrabandista</td><td>Bandidaje</td><td>Combate</td><td>Cuerpo</td></tr><tr><td>58</td><td>Actor</td><td>Arte</td><td>Presencia</td><td>Cuerpo</td></tr><tr><td>59</td><td>Poeta</td><td>Arte</td><td>Intelecto</td><td>Miedo</td></tr><tr><td>60</td><td>Malabarista</td><td>Soltura</td><td>Agilidad</td><td>Cuerpo</td></tr><tr><td>61</td><td>Acróbata</td><td>Soltura</td><td>Agilidad</td><td>Miedo</td></tr><tr><td>62</td><td>Músico</td><td>Arte (música)</td><td>Agilidad</td><td>Cordura</td></tr><tr><td>63</td><td>Entrenador de animales</td><td>Manejar animales</td><td>Presencia</td><td>Cuerpo</td></tr><tr><td>64</td><td>Cantante</td><td>Arte (cantar)</td><td>Presencia</td><td>Miedo</td></tr><tr><td>65</td><td>Lutier</td><td>Arte</td><td>Agilidad</td><td>Cordura</td></tr><tr><td>66</td><td>Abad</td><td>Religión</td><td>Presencia</td><td>Fe</td></tr><tr><td>67</td><td>Halconero</td><td>Manejar animales</td><td>Agilidad</td><td>Resolución</td></tr><tr><td>68</td><td>Mozo de cuadra</td><td>Manejar animales</td><td>Fuerza</td><td>Cuerpo</td></tr><tr><td>69</td><td>Anacoreta</td><td>Religión</td><td>Intelecto</td><td>Cuerpo</td></tr><tr><td>70</td><td>Cocinero</td><td>Artesanía</td><td>Fuerza</td><td>Cuerpo</td></tr><tr><td>71</td><td>Preboste</td><td>Matemáticas</td><td>Intelecto</td><td>Cordura</td></tr><tr><td>72</td><td>Dramaturgo</td><td>Leer y escribir</td><td>Intelecto</td><td>Miedo</td></tr><tr><td>73</td><td>Fraile</td><td>Religión</td><td>Intelecto</td><td>Fe</td></tr><tr><td>74</td><td>Monje</td><td>Leer y escribir</td><td>Fuerza</td><td>Fe</td></tr><tr><td>75</td><td>Cantor</td><td>Arte (cantar)</td><td>Presencia</td><td>Fe</td></tr><tr><td>76</td><td>Sacristán</td><td>Regatear</td><td>Intelecto</td><td>Fe</td></tr><tr><td>77</td><td>Obispo</td><td>Religión o cortesía</td><td>Presencia</td><td>Fe</td></tr><tr><td>78</td><td>Vicario</td><td>Leer y escribir</td><td>Presencia</td><td>Fe</td></tr><tr><td>79</td><td>Arquero</td><td>Tiro con arco</td><td>Combate</td><td>Cuerpo</td></tr><tr><td>80</td><td>Grabador</td><td>Leer y escribir</td><td>Agilidad</td><td>Cordura</td></tr><tr><td>81</td><td>Portaantorchas</td><td>Saber local</td><td>Agilidad</td><td>Cuerpo</td></tr><tr><td>82</td><td>Carbonero</td><td>Saber local</td><td>Fuerza</td><td>Cuerpo</td></tr><tr><td>83</td><td>Fundidor</td><td>Manitas</td><td>Fuerza</td><td>Cuerpo</td></tr><tr><td>84</td><td>Arquitecto</td><td>Arte</td><td>Intelecto</td><td>Cordura</td></tr><tr><td>85</td><td>Cazador de ratas</td><td>Soltura</td><td>Agilidad</td><td>Cuerpo</td></tr><tr><td>86</td><td>Pregonero</td><td>Saber local</td><td>Presencia</td><td>Miedo</td></tr><tr><td>87</td><td>Conductor de carromato</td><td>Pilotar (tierra)</td><td>Agilidad</td><td>Cuerpo</td></tr><tr><td>88</td><td>Alguacil</td><td>Entrenamiento con armas</td><td>Presencia</td><td>Miedo</td></tr><tr><td>89</td><td>Herrero de reliquias</td><td>Herrería</td><td>Agilidad</td><td>Resolución</td></tr><tr><td>90</td><td>Grabador de reliquias</td><td>Artesanía</td><td>Agilidad</td><td>Fe</td></tr><tr><td>91</td><td>Desarticulador de reliquias</td><td>Artesanía</td><td>Fuerza</td><td>Fe</td></tr><tr><td>92</td><td>Guardia de caravana</td><td>E. armas o Tiro con arco</td><td>Combate</td><td>Cuerpo</td></tr><tr><td>93</td><td>Peregrino</td><td>Saber local</td><td>A elegir</td><td>Resolución</td></tr><tr><td>94</td><td>Quesero</td><td>Artesanía</td><td>Fuerza</td><td>Resolución</td></tr><tr><td>95</td><td>Inscriptor de oraciones</td><td>Artesanía</td><td>Intelecto</td><td>Fe</td></tr><tr><td>96</td><td>Flagelante</td><td>Primeros auxilios</td><td>Salud</td><td>Fe</td></tr><tr><td>97</td><td>Sacerdote guerrero</td><td>Entrenamiento con armas</td><td>Combate</td><td>Fe</td></tr><tr><td>98</td><td>Perseguidor de demonios</td><td>Religión</td><td>Intelecto</td><td>Resolución</td></tr><tr><td>99</td><td>Inquisidor</td><td>Religión</td><td>A elegir</td><td>Fe</td></tr></tbody></table><h3>Trasfondo e historias</h3><table><thead><tr><th>1d20</th><th>Trasfondo</th><th>Beneficio</th><th>Defecto</th></tr></thead><tbody><tr><td>1</td><td>Te abandonaron en los bosques de niño.</td><td>Habilidad de supervivencia</td><td>-5 a Presencia</td></tr><tr><td>2</td><td>Asesinaste a un amigo de la infancia por accidente.</td><td>+5 a Resolución y Cordura</td><td>+1 al Pesar mínimo</td></tr><tr><td>3</td><td>Te pillaron robando y te pusieron en el cepo.</td><td>+5 a Agilidad y Resolución</td><td>Tatuaje de ladrón en una oreja</td></tr><tr><td>4</td><td>Fuiste expulsado del clero por tus ideas y enseñanzas heréticas.</td><td>+5 a Intelecto y Fe</td><td>La inquisición te busca</td></tr><tr><td>5</td><td>Te hiciste bandido para poder sobrevivir.</td><td>+5 a Fuerza y Agilidad</td><td>Algunos saben que fuiste un bandido</td></tr><tr><td>6</td><td>Eres un noble caído en desgracia por las maniobras políticas de una familia rival.</td><td>+10 a Presencia</td><td>Esa familia sigue confabulando</td></tr><tr><td>7</td><td>Uno de tus padres fue un caballero de la iglesia.</td><td>+10 a Combate</td><td>Un demonio te conoce</td></tr><tr><td>8</td><td>Dejaste tu familia de joven para ser aprendiz.</td><td>Una habilidad de artesanía se incrementa a oficial.</td><td>-5 a Miedo</td></tr><tr><td>9</td><td>Te encerraron por un crimen que quizá cometiste o no.</td><td>+5 a Combate y Miedo</td><td>Algunos saben que fuiste un convicto</td></tr><tr><td>10</td><td>Tus padres eran profesiones.</td><td>+10 a Intelecto</td><td>-5 a Cuerpo</td></tr><tr><td>11</td><td>Fuiste poseído o exorcizado previamente.</td><td>+5 a Fuerza y Miedo</td><td>-5 a Cuerpo</td></tr><tr><td>12</td><td>Te criaron actores ambulantes.</td><td>+5 a Presencia y Agilidad</td><td>-5 a Cordura</td></tr><tr><td>13</td><td>Eres un sectario o sacerdote oscuro reformado.</td><td>Sabes información de sectas esotéricas</td><td>Algunos saben que fuiste un sectario</td></tr><tr><td>14</td><td>Uno de tus padres era sirviente de una familia noble.</td><td>Empiezas con 100 monedas más</td><td>Se rumorea que robabais</td></tr><tr><td>15</td><td>Unos bandido mataron a tu cónyuge o familia.</td><td>+5 a Miedo y Resolución</td><td>+1 al Pesar mínimo</td></tr><tr><td>16</td><td>Fuiste el escudero de un caballero famoso.</td><td>+5 a Combate y Cuerpo</td><td>-5 a Presencia</td></tr><tr><td>17</td><td>Sobreviviste a una plaga.</td><td>Inmune a las plagas.</td><td>-5 a Cuerpo</td></tr><tr><td>18</td><td>De niño sobreviviste a una hambruna.</td><td>+5 a Resolución y Fe</td><td>-5 de Fuerza</td></tr><tr><td>19</td><td>Eres veterano de la guerra de la Resurgencia (debes ser mayor de 35).</td><td>+5 a Combate y Miedo</td><td>+1 al Pesar mínimo</td></tr><tr><td>20</td><td>Fuiste testigo de la posesión demoníaca de un familiar.</td><td>+5 a Intelecto y Fe</td><td>-5 a Cordura</td></tr></tbody></table></div>"
+      },
+      "sort": 6000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.jY68mFA0L2Etk2vP"
+    },
+    {
+      "_id": "Kts4OTbPdhDbAYZj",
+      "name": "Kits",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><h3>Guerrero</h3><table><thead><tr><th>1d5</th><th>Kit</th></tr></thead><tbody><tr><td>1</td><td>Espada (1d10), escudo (PA 1), armadura de cuero (PA 3), odre, mirrosh (1)</td></tr><tr><td>2</td><td>Arco largo (1d10), armadura de cuero (PA 3), vendas (3), daga (1d5), mochila</td></tr><tr><td>3</td><td>Lanza (1d5), honda (1d5), cota de malla (PA 5), capa encerada (1), libro andrajoso</td></tr><tr><td>4</td><td>Hacha de batalla (1d10), cota de malla (PA 5), capa encerada (1), antorchas (2), anillo de plata</td></tr><tr><td>5</td><td>Maza (1d10), armadura de cuero (PA 3), escudo (PA 1), relicario (simple)</td></tr></tbody></table><h3>Mercader</h3><table><thead><tr><th>1d5</th><th>Kit</th></tr></thead><tbody><tr><td>1</td><td>Chaleco de calidad (PA 1), carrillo de mano, gorra de cuero (4), guantes de cuero (5)</td></tr><tr><td>2</td><td>Ropa de lino (PA 1), burro, mochila, gancho metálico decorativo (14)</td></tr><tr><td>3</td><td>Armadura de cuero (PA 3), carro, burro, urnas de barro grandes (4), cofre pequeño</td></tr><tr><td>4</td><td>Ropa de viaje (PA 1), estatuillas de santos de hueso (11), mochila, saco</td></tr><tr><td>5</td><td>Túnicas (PA 1), flauta de madera, bastón (1d5), vasijas de cobre (8), mochila</td></tr></tbody></table><h3>Erudito</h3><table><thead><tr><th>1d5</th><th>Kit</th></tr></thead><tbody><tr><td>1</td><td>Túnica de calidad (PA 1), lupa, cuaderno de bocetos, lápiz</td></tr><tr><td>2</td><td>Túnica de viaje (PA 1), balanza y pesas, libro de poemas</td></tr><tr><td>3</td><td>Ropa raída (PA 1), esfera armilar, telescopio</td></tr><tr><td>4</td><td>Ropa de lana (PA 1), catalejo, pergaminos en blanco, velas (3)</td></tr><tr><td>5</td><td>Ropa bonita (PA 1), cuadrante, tinta y pluma, cuaderno</td></tr></tbody></table><h3>Clérigo</h3><table><thead><tr><th>1d5</th><th>Kit</th></tr></thead><tbody><tr><td>1</td><td>Túnica de viaje (PA 1), frasco de agua bendita (1), relicario (simple)</td></tr><tr><td>2</td><td>Vestimentas (PA 1), libro de destierro, incienso purificador (3)</td></tr><tr><td>3</td><td>Hábito (PA 1), burro, bastón (1d5), filosueño (1), censura simple</td></tr><tr><td>4</td><td>Vestimentas (PA 1), incensario simple, bastón (1d5), mirrosh (1)</td></tr><tr><td>5</td><td>Túnicas de calidad (PA 1), libro de cánticos, incienso ceremonial (3)</td></tr></tbody></table><h3>Campesino</h3><table><thead><tr><th>1d5</th><th>Kit</th></tr></thead><tbody><tr><td>1</td><td>Vasijas de encurtidos (2), cuerda de 15 metros, túnica de cáñamo (PA 1), látigo (1d5)</td></tr><tr><td>2</td><td>3 kilos de patatas, delantal de cuero (PA 3), pala (1d5), yesca y pedernal</td></tr><tr><td>3</td><td>2 kilos de nabos, pala (1d5), ropa tosca (PA 1), daga (1d5)</td></tr><tr><td>4</td><td>Rueda de queso de 5 kilos, chaleco de lana (PA 2), azada (1d10)</td></tr><tr><td>5</td><td>Salchichas secas (10), bastón (1d5), ropa de lana (PA 1)</td></tr></tbody></table><h3>Bandido*</h3><table><thead><tr><th>1d5</th><th>Kit</th></tr></thead><tbody><tr><td>1</td><td>Armadura de cuero (PA 3), ganzúas, ballesta (1d10), polvo de carbón</td></tr><tr><td>2</td><td>Armadura de cuero (PA 3), gancho de agarre, cuerda de 50 pies, daga (1d5)</td></tr><tr><td>3</td><td>Cota de malla (1d5), herramientas de ladrón, sacos (3), daga (1d5), garrote (1d5)</td></tr><tr><td>4</td><td>Ropa negra (PA 1), kit de disfraz, espada (1d10), túnica de sacerdote</td></tr><tr><td>5</td><td>Ropa negra (PA 1), lima de metal, palanca (1d5), kit de trampa</td></tr></tbody></table><h3>Iniciado de los Secretos</h3><table><thead><tr><th>1d5</th><th>Kit</th></tr></thead><tbody><tr><td>1</td><td>Espada (1d10), armadura acolchada (PA 2), bálsamo dulce (2), vale de tatuaje (300 monedas)</td></tr><tr><td>2</td><td>Daga (1d5), cuero (PA 3), raíz de coágulo (3), raciones (2), agua bendita (1)</td></tr><tr><td>3</td><td>Hacha de batalla (1d10), sobreveste (PA 1), armadura acolchada (PA 2), incienso de resina de savia áspera (2)</td></tr><tr><td>4</td><td>Espada (1d10), túnica negra (PA 1), armadura acolchada (PA 2), turíbulo, incienso purificador (2)</td></tr><tr><td>5</td><td>Espada (1d10), sobreveste (PA 1), armadura acolchada (PA 2), incienso de susurros de tumba (1), incensario</td></tr></tbody></table><h3>Entrenador de animales</h3><table><thead><tr><th>1d5</th><th>Kit</th></tr></thead><tbody><tr><td>1</td><td>Látigo (1d5), cuero (PA 3), golosinas (5), collar y correa, perro (pequeño), saco</td></tr><tr><td>2</td><td>Garrote (1d5), cuero (PA 3), trampa de lazo (2), herramientas de oficio, halcón, raciones (4)</td></tr><tr><td>3</td><td>Daga (1d5), cuero (PA 3), golosinas (3), flauta de pan, ratas (3), abrojos, mochila</td></tr><tr><td>4</td><td>Bastón (1d5), cuero (PA 3), carne curada (3), felino (pequeño), plumas</td></tr><tr><td>5</td><td>Cayado (1d5), cuero (PA 3), saco de grano (2), cuerda (15 m), poni, odre</td></tr></tbody></table><h3>Actor, Prestidigitador y Titiritero</h3><table><thead><tr><th>1d5</th><th>Kit</th></tr></thead><tbody><tr><td>1</td><td>Daga (1d5), atuendo llamativo (PA 1), cartas (adivinación), rollo de tela (2), incensario</td></tr><tr><td>2</td><td>Garrote (1d5), túnica (PA 1), ropa de gala (PA 1), herramientas de oficio, raciones (3)</td></tr><tr><td>3</td><td>Espada de atrezo, disfraz (3, PA 1), maquillaje, velas (3), agua bendita, dados</td></tr><tr><td>4</td><td>Honda (1d5), túnica (PA 1), herramientas de oficio, maquillaje, libro de obras de teatro</td></tr><tr><td>5</td><td>Dardos (8, 1d5), ropa (PA 1), libro de trucos, cartas (juego), canicas (25)</td></tr></tbody></table><h3>Músico</h3><table><thead><tr><th>1d5</th><th>Kit</th></tr></thead><tbody><tr><td>1</td><td>Ropa de calidad (PA 1), capa de viaje (PA 1), zanfona, cuenco de barro</td></tr><tr><td>2</td><td>Ropa tosca (PA 1), laúd, cartas (juego), libro de himnos, frasco de aceite</td></tr><tr><td>3</td><td>Atuendo llamativo (PA 1), flauta y tamboril, cascabeles de tobillo, saco grande, linterna</td></tr><tr><td>4</td><td>Ropa gastada (PA 1), capa manchada (PA 1), caramillo, flauta, tela negra</td></tr><tr><td>5</td><td>Daga (1d5), cuero (PA 1), capa colorida (PA 1), gaita, antorchas (4)</td></tr></tbody></table><h3>Malabarista, Acróbata y Bufón</h3><table><thead><tr><th>1d5</th><th>Kit</th></tr></thead><tbody><tr><td>1</td><td>Pelotas (6, cuero y corcho), atuendo llamativo (PA 1), cuerda (15 m), yesquero, cascabeles</td></tr><tr><td>2</td><td>Pelotas (5, piedra pulida, 1d5), ropa colorida (PA 1), cuerno, antorchas (2), saco</td></tr><tr><td>3</td><td>Dagas (4, de malabares, 1d5), cuero (PA 3), frasco de aceite (2), gancho de escalada</td></tr><tr><td>4</td><td>Mazas (3, 1d5), ropa manchada (PA 1), tambor (sencillo), pandereta, dados (3)</td></tr><tr><td>5</td><td>Túnica colorida (PA 1), anillas (pequeñas, 5), aros (grandes, 2), pértiga (3 m), flauta</td></tr></tbody></table><p>*Tira en la tabla de bandido si un kit de bandido tiene sentido en base a la historia, otras tiradas o las preferencias del jugador.</p><p><em>Los kits de Iniciado de los Secretos y de juglares proceden de Chain Censer #1.</em></p></div>"
+      },
+      "sort": 7000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.Kts4OTbPdhDbAYZj"
+    },
+    {
+      "_id": "Rw1HV9adxM2VVzc0",
+      "name": "Armas",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><p>Uñas santas, reliquias sagradas, relicarios, plegarias e incensarios adornan el armamento, otorgando poderes adicionales en la guerra contra los demonios y otras criaturas impías.</p><table><thead><tr><th>Arma</th><th>Daño</th><th>Alcance</th><th>Coste</th><th>Herida</th><th>Especial</th></tr></thead><tbody><tr><td>Arco largo*</td><td>1d10</td><td>Piedra - Flecha</td><td>60</td><td>Perforante</td><td>A distancia. Ignora 3 de PA.</td></tr><tr><td>Arma de asta*</td><td>1d10d5</td><td>Adyacente</td><td>30</td><td>Cortante</td><td>(D) en tiradas de Agilidad en combate. Ignora 2 de PA.</td></tr><tr><td>Ballesta*</td><td>1d10</td><td>Piedra - Flecha</td><td>75</td><td>Perforante</td><td>A distancia. Ignora 2 de PA. No es necesaria la habilidad Tiro con arco.</td></tr><tr><td>Bastón*</td><td>1d5</td><td>Adyacente</td><td>10</td><td>Contundente</td><td>(V) en tiradas de Agilidad en combate.</td></tr><tr><td>Daga</td><td>1d5</td><td>Adyacente - Piedra</td><td>10</td><td>Cortante o perforante</td><td>Cuerpo a cuerpo y a distancia. Explota: si sale un 5, vuelve a tirar el daño.</td></tr><tr><td>Dardo (5)</td><td>1d5</td><td>Piedra</td><td>8</td><td>Perforante</td><td>Se rompe si hace daño máximo.</td></tr><tr><td>Espada (cortante)*</td><td>1d10</td><td>Adyacente</td><td>35</td><td>Cortante</td><td>+1 de daño.</td></tr><tr><td>Espada (perforante)</td><td>1d10</td><td>Adyacente</td><td>40</td><td>Perforante</td><td>Ignora 1 de PA.</td></tr><tr><td>Garrote</td><td>1d5</td><td>Adyacente</td><td>3</td><td>Contundente</td><td>Se rompe si hace daño máximo.</td></tr><tr><td>Guadaña de guerra*</td><td>1d10d5</td><td>Adyacente</td><td>25</td><td>Cortante</td><td>(D) en tiradas de Agilidad en combate. Ignora 1 de PA.</td></tr><tr><td>Hacha de batalla*</td><td>1d10</td><td>Adyacente</td><td>35</td><td>Cortante</td><td>Ignora 2 de PA.</td></tr><tr><td>Hacha de mano</td><td>1d10</td><td>Adyacente</td><td>25</td><td>Cortante</td><td>Ignora 1 de PA.</td></tr><tr><td>Honda</td><td>1d5</td><td>Piedra - Flecha</td><td>2</td><td>Contundente</td><td>N/A</td></tr><tr><td>Lanza de caballería**</td><td>2d10</td><td>Adyacente</td><td>10</td><td>Perforante</td><td>Descabalga: el oponente debe pasar una tirada de Combate o cae. 50 % de posibilidades de romperse al golpear.</td></tr><tr><td>Lanza</td><td>1d5 / 1d10</td><td>Adyacente - Piedra</td><td>15</td><td>Perforante</td><td>Cuerpo a cuerpo y a distancia. Se puede preparar contra un oponente que cargue para causarle 1d5 de daño adicional. A una mano si se usa con escudo.</td></tr><tr><td>Látigo</td><td>1d5</td><td>Piedra</td><td>20</td><td>Cortante</td><td>El objetivo cae si falla una tirada de Agilidad. 1 asalto para levantarse.</td></tr><tr><td>Martillo de guerra</td><td>1d10</td><td>Adyacente</td><td>45</td><td>Contundente o perforante</td><td>-1 de PA extra al golpear o ignora 2 PA.</td></tr><tr><td>Maza</td><td>1d10</td><td>Adyacente</td><td>30</td><td>Contundente</td><td>-1 de PA extra al golpear.</td></tr></tbody></table><p>* Arma de dos manos. ** 50 % de posibilidades de romperse al golpear. *** A una mano si se usa con escudo.</p><p><em>Alcances: Adyacente (0-5 pasos), Piedra = a tiro de piedra (5-30 pasos), Flecha = a tiro de arco (30-280 pasos).</em></p></div>"
+      },
+      "sort": 8000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.Rw1HV9adxM2VVzc0"
+    },
+    {
+      "_id": "0eH2wXCIVDeCu92y",
+      "name": "Armaduras y equipo",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><h3>Armaduras</h3><table><thead><tr><th>Armadura</th><th>Coste</th><th>Protección de Armadura*</th><th>Modificador de Agilidad</th></tr></thead><tbody><tr><td>Ropa</td><td>1+</td><td>1</td><td>N/A</td></tr><tr><td>Cuero</td><td>65</td><td>3</td><td>N/A</td></tr><tr><td>Malla</td><td>120</td><td>5</td><td>(D) en tiradas de natación. Ruidosa.</td></tr><tr><td>Placas</td><td>200</td><td>8</td><td>(D) en tiradas de natación. Ruidosa. Lleva un asalto más moverse entre alcances.</td></tr><tr><td>Escudo</td><td>15</td><td>1**</td><td>N/A</td></tr></tbody></table><p>*Cada golpe exitoso reduce la PA de la armadura en 1 a menos que la descripción del arma especifique otra cosa. La armadura con 0 PA no otorga protección hasta que se repare.</p><p>**Está hecho para recibir daño y no pierde PA con normalidad a menos que se decida absorber todo el daño de un ataque. Esto convierte el escudo en una pila de astillas.</p><h3>Equipo</h3><table><thead><tr><th>Objeto</th><th>Coste</th></tr></thead><tbody><tr><td>Abrojos (bolsa)</td><td>10</td></tr><tr><td>Antorchas (5)</td><td>2</td></tr><tr><td>Bolsa de monedas</td><td>1</td></tr><tr><td>Capa encerada</td><td>5</td></tr><tr><td>Cepo de oso</td><td>10</td></tr><tr><td>Cofre pequeño</td><td>10</td></tr><tr><td>Cuerda (15 m)</td><td>10</td></tr><tr><td>Gancho de escalada</td><td>15</td></tr><tr><td>Herramientas de ladrón</td><td>35</td></tr><tr><td>Herramientas de oficio</td><td>15+</td></tr><tr><td>Incensario, elaborado</td><td>100</td></tr><tr><td>Incensario, sencillo</td><td>10</td></tr><tr><td>Instrumento (de cuerda)</td><td>25</td></tr><tr><td>Instrumento (flauta simple)</td><td>2</td></tr><tr><td>Instrumento (tambor)</td><td>8</td></tr><tr><td>Kit de trampas</td><td>30</td></tr><tr><td>Libro en blanco (bueno)</td><td>30</td></tr><tr><td>Libro en blanco (elaborado)</td><td>120</td></tr><tr><td>Libro en blanco (sencillo)</td><td>6</td></tr><tr><td>Linterna (básica)</td><td>15</td></tr><tr><td>Linterna (ojo de buey)</td><td>45</td></tr><tr><td>Mochila</td><td>15</td></tr><tr><td>Odre (agua)</td><td>1</td></tr><tr><td>Odre (vino o cerveza barata)</td><td>5</td></tr><tr><td>Odre (vino o cerveza buena)</td><td>15</td></tr><tr><td>Pértiga (3 m)</td><td>2</td></tr><tr><td>Pluma, tintero, pergamino</td><td>8</td></tr><tr><td>Raciones (7)</td><td>25</td></tr><tr><td>Relicario (bueno)</td><td>125</td></tr><tr><td>Relicario (elaborado)</td><td>300</td></tr><tr><td>Relicario (sencillo)</td><td>50</td></tr><tr><td>Saco</td><td>1</td></tr><tr><td>Trampa de lazo</td><td>2</td></tr><tr><td>Turíbulo</td><td>25</td></tr><tr><td>Velas (5)</td><td>6</td></tr><tr><td>Yesca y pedernal</td><td>1</td></tr></tbody></table><h3>Incienso</h3><table><thead><tr><th>Incienso</th><th>Coste</th><th>Efecto</th></tr></thead><tbody><tr><td>Incienso ceremonial</td><td>5</td><td>Un incienso ceremonial de aroma placentero.</td></tr><tr><td>Incienso filosueño</td><td>80</td><td>El usuario entra en un profundo sueño reparador durante 3d5 horas, reduce su Pesar en 2 y recupera 2d10 de Salud.</td></tr><tr><td>Incienso de polvo de semilla roja</td><td>120</td><td>(V) en tiradas de Fuerza y Combate durante 1d5 asaltos.*</td></tr><tr><td>Incienso purificador</td><td>70</td><td>Se usa durante los exorcismos.</td></tr><tr><td>Incienso de resina de savia áspera</td><td>100</td><td>(V) en tiradas contra ataques de vil cacofonía durante 1d5 asaltos.*</td></tr><tr><td>Incienso de rielamenta</td><td>200</td><td>Otorga (V) a tiradas de Intelecto durante 2d10 minutos.</td></tr><tr><td>Incienso de susurros de tumba</td><td>120</td><td>El usuario entra en un estado trascendental durante 1d5 horas y tiene (V) a las salvaciones de Fe y Resolución, pero falla automáticamente las salvaciones de Miedo y Cordura.</td></tr></tbody></table><p>*Puede usarse durante el combate con un turíbulo. Puede requerir una tirada de Agilidad para que el humo llegue cerca de los aliados y mantenerlo lejos de los enemigos.</p><h3>Untos y óleos</h3><table><thead><tr><th>Unto/Óleo</th><th>Coste</th><th>Efecto</th></tr></thead><tbody><tr><td>Óleo matademonios (×5)</td><td>100</td><td>Ignora la invulnerabilidad de un demonio y añade 1d5 extra al daño cuando se aplica al arma. Dura todo un combate.</td></tr><tr><td>Hasot (×5)</td><td>150</td><td>Causa 1d5 de daño, pero detiene inmediatamente el sangrado sin una tirada de habilidad.</td></tr><tr><td>Mirrosh (×5)</td><td>100</td><td>Se aplica a las vendas. Evita la infección y restaura 2d5 de salud.</td></tr></tbody></table><h3>Animales y vehículos</h3><table><thead><tr><th>Animal/Vehículo</th><th>Coste</th><th>Estadísticas</th></tr></thead><tbody><tr><td>Bova de tiro</td><td>50</td><td>C: 55 cuernos 1d10 daño PA: 0 I: 50 H: 2(15) Embestida</td></tr><tr><td>Bova de monta</td><td>75</td><td>C: 35 cuernos 1d10 daño PA: 0 I: 60 H: 2(15) Embestida</td></tr><tr><td>Bova de guerra</td><td>150</td><td>C: 65 cuernos 1d10 daño PA: 3 I: 65 H: 3(15) Embestida</td></tr><tr><td>Burro</td><td>20</td><td>C: 45 mordisco 1d5 daño PA: 5 I: 60 H: 2(10)</td></tr><tr><td>Caballo</td><td>120</td><td>C: 40 cascos 1d5 daño PA: 0 I: 50 H: 2(15)</td></tr><tr><td>Carro</td><td>120</td><td>N/A</td></tr><tr><td>Carreta</td><td>200</td><td>N/A</td></tr><tr><td>Carrillo de mano</td><td>35</td><td>N/A</td></tr></tbody></table><h3>Carga</h3><p>Usa el sentido común para determinar cuánto se puede llevar. Si hace falta una regla, puedes cargar cómodamente tantos objeto grandes (espada, armadura, una mochila llena, etc.) como el valor de Fuerza dividido entre 10. Coger objetos que vayan en una mochila o bolsa y no estén listos para poder usarlos lleva al menos un asalto.</p></div>"
+      },
+      "sort": 9000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.0eH2wXCIVDeCu92y"
+    },
+    {
+      "_id": "5MZfmjQUjglKDd3l",
+      "name": "Tatuajes de poder",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><p>Hay tatuadores en las grandes ciudades que hacen un buen negocio poniendo arte en la piel. Sin embargo, hay pocos artistas que conozcan el secreto de los tatuajes de poder. Los poderes de los tatuajes del mismo tipo no se acumulan. «Llamada a las huestes» otorgará el bonificador a la invocación a un ángel diferente por cada tatuaje. Si un tatuaje lleva varias sesiones, el precio se aplica a cada sesión (por ejemplo, «Aproximación diferida» costará en total 1000 monedas).</p><table><thead><tr><th>Nombre</th><th>Efecto</th><th>Coste</th><th>Sesiones</th><th>Apariencia</th></tr></thead><tbody><tr><td>Aproximación diferida</td><td>Los demonios que puedan ver el tatuaje tiran con (D) cuando ataquen al objetivo.</td><td>250</td><td>4</td><td>Formas sobrepuestas, extrañas letras y runas en la espalda, el pecho los hombros y los brazos.</td></tr><tr><td>Llamada a las huestes</td><td>+5 cuando invoque al tipo de ángel escogido.</td><td>175</td><td>2</td><td>Representación de un tipo de ángel específico.</td></tr><tr><td>Sigilo de vínculo</td><td>Ata a un demonio en tu interior, manteniéndolo contenido e incapacitado.</td><td>300</td><td>1</td><td>Runas de vinculación en un glifo de protección.</td></tr><tr><td>Custodia sangrante</td><td>Cancela sangrado (1) con una salvación de Cuerpo exitosa.</td><td>200</td><td>1</td><td>Runas rodeando la representación de sangre que fluye.</td></tr><tr><td>Custodia acerada</td><td>Evita 1d5 de daño una vez por día.</td><td>150</td><td>2</td><td>Un complicado patrón de espadas solapadas que forman un glifo de protección.</td></tr><tr><td>Sigilo de fortuna</td><td>Una vez por día puedes hacer una tirada con (V).</td><td>150</td><td>2</td><td>La runa de «suerte» sobre la runa de «destino».</td></tr><tr><td>Runas de repudio</td><td>Vuelve a tirar un resultado de posesión una vez por día.</td><td>350</td><td>1</td><td>Una red de runas conectadas por líneas geométricas.</td></tr><tr><td>Runas de discernimiento</td><td>+5 a un atributo o salvación mental a tu elección.</td><td>350</td><td>1</td><td>Una runa en capas de concentración e intelecto.</td></tr><tr><td>Custodia contra enfermedad</td><td>Vuelve a tirar un resultado de enfermedad una vez por día.</td><td>200</td><td>1</td><td>Runas de constitución.</td></tr><tr><td>Runas de poder y fuerza</td><td>+5 a un atributo o salvación física una vez por día.</td><td>350</td><td>1</td><td>Runa entrelazada de piedra y olas.</td></tr><tr><td>Salud bendita</td><td>3 puntos de Salud extras.</td><td>175</td><td>2</td><td>Un sigilo de salud protector.</td></tr><tr><td>Ojo de Arevadah</td><td>Haz una tirada de salvación para ver lo invisible una vez por día.</td><td>650</td><td>1</td><td>Uno o varios ojos angélicos en la frente.</td></tr></tbody></table></div>"
+      },
+      "sort": 10000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.5MZfmjQUjglKDd3l"
+    },
+    {
+      "_id": "MWZknn7HFyJKtbe1",
+      "name": "Reglas del juego",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><p>Se puede intentar cualquier acción y se tiran dados para determinar el éxito. Pasas la tirada con un resultado igual o menor que tu atributo o salvación. Cualquier resultado por encima es un fallo, lo que te añade al menos 1 punto de Pesar. Si sacas un resultado doble, es un crítico o una pifia, dependiendo de si la tirada es un éxito o un fallo.</p>\n<p>Un crítico debería dar un bonificador, mientras que una pifia es generalmente catastrófica.</p>\n<p>Cada pifia que saques implica una tirada de desesperación en la que tienes que sacar igual o más en 1d20 que tu Pesar actual. Si sacas por debajo, fallas y ocurre el resultado de la tabla de desesperación del número que saliera. El Maestresala también puede pedir una tirada cuando lo vea necesario, incluyendo:</p>\n<ul><li>Ver a un compañero morir.</li><li>Cuando más de un compañero falle una tirada de desesperación.</li><li>Encontrar a un demonio especialmente horrible o un escenario dantesco.</li><li>Cuando sacas una pifia.</li><li>Cuando pierdes toda esperanza y la muerte es inminente.</li><li>Cuando un jugador así lo desee.</li><li>Cuando una fuente de luz se apaga de improviso.</li></ul>\n<p><em>Sobre las tiradas:</em> Si hay muy poco riesgo o beneficio potencial, y no hay peligros ni motivos para darse prisa, se debería considerar que el personaje tiene éxito. Si quiere forjar un arma sencilla y tiene las herramientas, se puede considerar un éxito. Si están tratando de crear una espada de calidad hecha de metales demoníacos o con una reliquia sagrada, muchas cosas pueden salir mal y sería necesaria una tirada.</p>\n<h3>Dados y resultados</h3>\n<p>La mayoría de tiradas en Peregrinos de la Ruina usan dos dados de 10 caras para generar un resultado porcentual. Los sets de dados suelen venir con un dado con decenas (00 a 90) y uno con unidades (0 a 9). Ambos se usan en conjunto para generar un resultado entre 00 y 99. También puede generarse con dos dados de unidades si uno es de diferente color y se designa como el dado de las unidades.</p>\n<p>A continuación mostramos algunas de las formas en que los dados pueden usarse en este juego:</p>\n<ul><li>1d100 = tira un dado porcentual (dos dados de 10 caras).</li><li>Xd10 = tira tantos dados de 10 caras como la x y suma los resultados.</li><li>xd5 = tira dados de 5 caras (o de diez divididos entre 2) y súmalos.</li><li>xd20 = tira ese número de dados de 20 caras y súmalos.</li>\n<li>Ventaja = tira dos veces y quédate con el mejor resultado. Se indica con (V).</li><li>Desventaja = tira dos veces y quédate con el peor resultado. Se indica con (D).</li></ul>\n<h3>Ventaja y desventaja</h3><p>El Maestresala debería dar ventaja cuando los jugadores usan soluciones creativas, emplean la herramienta adecuada o incluso cuando se ayudan entre sí en una tarea específica. Esto puede marcar la diferencia entre una sesión desalentadora y una memorable. Por otro lado, si no tienen cuidado, siéntete libre de hacer que tiren con desventaja.</p>\n<p><em>En este sistema, el resultado del d100 de Foundry se lee de 00 a 99 (el «100» del dado cuenta como 00). Los dobles son 00, 11, 22… 99.</em></p></div>"
+      },
+      "sort": 11000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.MWZknn7HFyJKtbe1"
+    },
+    {
+      "_id": "HOjqb574hO09gJeZ",
+      "name": "Tabla de desesperación",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><table><thead><tr><th>1d20</th><th>Resultado</th><th>Efecto</th></tr></thead><tbody><tr><td>1</td><td>Fuerzas recobradas</td><td>(V) a todas las tiradas los siguientes 2d10 minutos. Reduce tu Pesar en 1d5.</td></tr><tr><td>2</td><td>Intranquilo</td><td>Recibes 1 de Pesar.</td></tr><tr><td>3</td><td>Histérico</td><td>Recibes 2 de Pesar. Los aliados próximos reciben 1 de Pesar.</td></tr><tr><td>4</td><td>Neurótico</td><td>Todas las acciones tienen (D) los próximos 1d10 minutos. Tu mínimo de Pesar sube en 1 permanentemente.</td></tr><tr><td>5</td><td>Profecía</td><td>Recibes 1d5 de Pesar y Fe.</td></tr><tr><td>6</td><td>Crisis de fe</td><td>No puedes beneficiarte de plegarias pronunciadas.*</td></tr><tr><td>7</td><td>Enfermo</td><td>Recibes una enfermedad, tira en la tabla de enfermedades.</td></tr><tr><td>8</td><td>Pérdida de confianza</td><td>Pierdes el bonificador de una habilidad de tu elección.*</td></tr><tr><td>9</td><td>Marcado</td><td>Un diablillo incitador se te engancha durante los siguientes 1d5 días y empieza a torcer tu mente.</td></tr><tr><td>10</td><td>Desesperado</td><td>Todos los críticos se convierten en pifias.*</td></tr><tr><td>11</td><td>Agotado</td><td>Recibes el estado exhausto.</td></tr><tr><td>12</td><td>Pérdida de resolución</td><td>Todas las salvaciones de Resolución tienen (D).*</td></tr><tr><td>13</td><td>Pérdida de fe</td><td>Todas las salvaciones de Fe tienen (D).*</td></tr><tr><td>14</td><td>Melancolía</td><td>No respondes y te derrumbas durante 2d10 minutos. Reduce tu Pesar en 1d10.</td></tr><tr><td>15</td><td>Mala conciencia</td><td>Haz una salvación de Miedo cada asalto durante una aparición angélica.*</td></tr><tr><td>16</td><td>Atribulado</td><td>Haces las tiradas de desesperación con (D).*</td></tr><tr><td>17</td><td>Vicio adicional</td><td>Tira en la tabla de vicios y recibes uno nuevo que no tuvieras ya.*</td></tr><tr><td>18</td><td>Te conocen</td><td>Es más probable que atraigas demonios porque ahora saben tu nombre.*</td></tr><tr><td>19</td><td>Ataque al corazón</td><td>Tus Heridas máximas se reducen en 1, quedas exhausto y tu Pesar mínimo aumenta permanentemente en 1.</td></tr><tr><td>20</td><td>Poseído</td><td>Una presencia maligna se retuerce en tu cuerpo, mente y alma. Es necesario un exorcismo en los siguientes 1d5 días.</td></tr></tbody></table><p>*Se cura estando convaleciente y usando el tratamiento que tenga más sentido (consulta «Curación y convalecencia» en las reglas).</p><blockquote class=\"pdr-lore\">¿Por qué están estas tierras bendecidas con un Dios que, como el legendario fénix, vive, muere y renace de nuevo en este mundo? Arevadah nunca se ha pronunciado sobre esto, aunque es un tema del que se habla largo y tendido en los estudios de la academia eclesiástica. Lo que sabemos es esto: el Renacido ha hollado estas tierras en distintos cuerpos. A veces el Todopoderoso recuerda vidas pasadas y a veces no tiene recuerdos. Así es su camino. Por tanto, tiene muchos nombres: Líder, Maestro, Arquitecto, Salvador, Traidor, Místico, Consolador, Erudito, Emperador, Viajero, Usurpador, Conquistador, Alquimista y Cruzado. Cada ciclo presenta un nuevo aspecto de El que muere y renace. Aguardamos su siguiente encarnación.</blockquote></div>"
+      },
+      "sort": 12000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.HOjqb574hO09gJeZ"
+    },
+    {
+      "_id": "o1CXJqZgwutOa9qv",
+      "name": "Combate",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><h3>Iniciativa</h3><p>Haz una tirada de Agilidad. Los que tengan éxito pueden atacar antes que el enemigo, los que fallen, van después.</p>\n<h3>Sorpresa</h3><p>Algunos enemigos, o incluso personajes, son especialmente sigilosos. A discreción del Maestresala, un lado potencialmente sorprendido (o incluso ambos) debería hacer una tirada de Miedo. Si fallan, se considera que los han sorprendido y esos combatientes no serán capaces de actuar durante el primer asalto de combate.</p>\n<h3>Ataque y daño</h3><p>Cada atacante hace una tirada de Combate, tirando el daño de su arma si tienen éxito. Resta la Protección de Armadura del daño antes de aplicárselo a la Salud del enemigo. Cada vez que un ataque golpee con éxito a un combatiente con armadura, esta pierde 1 de protección hasta que la reparen.</p>\n<p>El enemigo ataca en el orden establecido anteriormente y hace daño como un personaje.</p>\n<h3>Acciones de combate</h3><p><strong>Aguantar ataque:</strong> Atacan primero en el siguiente asalto como si hubieran pasado la prueba de Agilidad.</p><p><strong>Apuntar:</strong> Da ventaja a una tirada de Combate a distancia el siguiente asalto.</p>\n<p><strong>Otras acciones:</strong></p><ul><li>Atender a heridos (detener sangrado).</li><li>Interactuar con un objeto.</li><li>Recargar un arma.</li><li>Buscar un objeto.</li><li>Mecer un turíbulo con incienso sagrado.</li><li>Etc.</li></ul>\n<p><em>Nota: Algunos enemigos son especialmente horribles y pueden causar salvaciones de Miedo o Cordura cuando se les encuentra.</em></p>\n<h3>Localización de golpe</h3><p>Si al grupo le gusta llevar la cuenta de dónde cae cada golpe y qué parte de la armadura resulta dañada, puedes tirar 1d10 para establecer la localización. Un 1 caería la cabeza, 2-6 en el torso, 7 en el brazo izquierdo, 8 en el brazo derecho, 9 en la pierna izquierda y 10 en la derecha. Esto aumentará la vida útil de la armadura al repartir el daño, pero también permite usar un sistema de piezas de armadura. Un guerrero podría llevar una coraza de placas en el pecho (PA 8) y cuero (PA 3) en brazos o piernas.</p></div>"
+      },
+      "sort": 13000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.o1CXJqZgwutOa9qv"
+    },
+    {
+      "_id": "hymTrOZTH3PVQzqo",
+      "name": "Heridas y muerte",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><h3>Golpes críticos</h3><p>Los críticos tienen efectos extra en combate. Tira 1d5 en la tabla de Heridas y aplica ese resultado al adversario.</p>\n<h3>Recibir una Herida</h3><p>Cuando tu salud llega a 0, recibes una Herida. Tira 1d10 en la tabla de Heridas y usa la columna del tipo de daño que te hizo caer a 0.</p>\n<p>Hay distintos grados de gravedad que se corresponden con la tirada del dado. Anota la gravedad y úsalo como una pauta aproximada de cuántas semanas de curación harán falta. Siempre es mejor recuperarse en un hospital o convento.</p>\n<h3>Heridas y muerte</h3><p>Los personajes pueden tener un número distinto de Heridas máximas. Si no puede recibir más Heridas, debe tirarse en la tabla de muerte a continuación.</p>\n<h3>Muerte y tiradas de muerte</h3><p>Si un resultado requiere una tirada de muerte, se tira 1d10 en secreto. Cuando un aliado pase un asalto atendiendo al herido, el resultado puede ser revelado y aplicado a la tabla de muerte.</p><table><thead><tr><th>1d10</th><th>Resultado</th></tr></thead><tbody><tr><td>1</td><td>Recuperas la consciencia en 2d10 minutos.</td></tr><tr><td>2-6</td><td>Haz una salvación de Cuerpo.<br><strong>Crítico:</strong> Recuperas la consciencia en 1d10 minutos. Tu Salud máxima se reduce en 1 permanentemente.<br><strong>Éxito:</strong> Recuperas la consciencia en 2d10 minutos. Tu Salud máxima se reduce en 1d5 permanentemente.<br><strong>Fallo:</strong> Morirás en 1d5 asaltos si no te ayudan.<br><strong>Pifia:</strong> Sangrientos estertores de muerte.</td></tr><tr><td>7-10</td><td>Sangrientos estertores de muerte.</td></tr></tbody></table><h3>Tabla de Heridas y críticos</h3><table><thead><tr><th>1d10</th><th>Gravedad*</th><th>Contundente</th><th>Cortante</th><th>Perforante/Disparo</th><th>Fuego y explosivos</th><th>Masivo</th></tr></thead><tbody><tr><td>1</td><td>N/A</td><td>Derribado.</td><td>La sangre resbala: se te caen los objetos de las manos.</td><td>Derribado.</td><td>Derribado.</td><td>Náuseas: (D) en la siguiente acción.</td></tr><tr><td>2</td><td>Menor</td><td>Sin aliento: (D) a las acciones hasta pasar una salvación de Cuerpo.</td><td>Cegado por la sangre: (D) en combate hasta limpiarse.</td><td>Punción: sangrado (1).</td><td>Quemadura de 1.er grado: +1 Pesar.</td><td>Esguince: (D) al usar esa extremidad 1d5+2 días.</td></tr><tr><td>3</td><td>Menor</td><td>Moratones: (D) al usar esa extremidad 1d5 días.</td><td>Laceración: sangrado (1).</td><td>Punción: sangrado (2).</td><td>Quemadura de 2.º grado: +2 Pesar.</td><td>Dedo roto y sangrado (2).</td></tr><tr><td>4</td><td>Menor</td><td>Dedo(s) roto(s).</td><td>Laceración: sangrado (2).</td><td>Punción en el ojo: sangrado (2).</td><td>Quemadura de 2.º grado en extremidad: (D) al usarlo 1d5 días.</td><td>Extremidad rota y sangrado (3).</td></tr><tr><td>5</td><td>Mayor</td><td>Mano o pie roto.</td><td>Laceración: sangrado (2).</td><td>Punción: sangrado (3) y fragmentos.</td><td>Quemadura de 3.er grado del 25 %: (D) a todas las tiradas de Cuerpo y Agilidad hasta curarte.</td><td>Extremidad rota y sangrado (4).</td></tr><tr><td>6</td><td>Mayor</td><td>Extremidad rota.</td><td>Mano o pie cercenado: sangrado (3).</td><td>Punción sucia: sangrado (3) e infección.</td><td>Quemadura de 3.er grado del 50 %: (D) a las acciones físicas hasta curarte.</td><td>Daño interno: sangrado (5).</td></tr><tr><td>7</td><td>Mayor</td><td>Contusión: (D) en tiradas mentales.</td><td>Laceración y fractura: sangrado (4).</td><td>Punción y extremidad fracturada: sangrado (4).</td><td>Quemadura de 3.er grado del 75 %: (D) a las acciones físicas hasta curarte.</td><td>Extremidad cercenada: sangrado (6).</td></tr><tr><td>8</td><td>Letal (tirada de muerte en 1d10 minutos)</td><td>Costillas rotas y órganos dañados.</td><td>Extremidad cercenada: sangrado (5).</td><td>Punción profunda y costillas rotas: sangrado (5).</td><td>En llamas: 2d10.</td><td>Empalamiento: sangrado (7).</td></tr><tr><td>9</td><td>Letal (tirada de muerte en 1d10 minutos)</td><td>Hemorragia interna.</td><td>Laceración arterial: sangrado (6).</td><td>Punción pulmonar: sangrado (6).</td><td>En llamas: 3d10.</td><td>Evisceración: sangrado (8).</td></tr><tr><td>10</td><td>Mortal (tirada de muerte)</td><td>Fractura de columna o cráneo.</td><td>Laceración en pecho o cabeza.</td><td>Punción en corazón o cráneo.</td><td>Quemaduras de 3.er grado en 100 %.</td><td>Daño corporal masivo: ¡muerto!</td></tr></tbody></table><p>*La gravedad y el resultado del d10 pueden usarse como una pauta aproximada de cuántas semanas de recuperación hacen falta. Consulta «Curación y convalecencia» en las reglas.</p><blockquote class=\"pdr-lore\">Hay susurros sobre ritos con carne de Dios y los santos llevados a cabo por miembros del clero de los altos escalafones y las facciones más esotéricas de la Iglesia y las órdenes de caballería. Los beneficios que reporta consumir la carne desecada de venerables hermanos y hermanas de ciclos pasados se mantiene en secreto, ¿pero vale la pena la mácula de caer en uno de los más impíos actos de canibalismo?</blockquote></div>"
+      },
+      "sort": 14000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.hymTrOZTH3PVQzqo"
+    },
+    {
+      "_id": "02951MoxD7YnzrT5",
+      "name": "Supervivencia y exposición",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><h3>Hambre</h3><ul><li>Si no come en 24 horas, un viajero está hambriento y se hace una salvación de Resolución. Si falla, pierde 1 punto de esta salvación.</li><li>A partir del cuarto día sin comer (o muy poco), debe hacer una salvación de Cuerpo diaria. Si falla, pierde 1d5 puntos de Salud, Fuerza y Cuerpo, y todas las tiradas excepto Fe y Resolución se hacen con (D). Estos puntos solo pueden recuperarse estando convaleciente 1d5 semanas. Si un atributo o salvación se reduce a 0, el paciente está comatoso. Cuando el segundo rasgo caiga a 0, el paciente muere.</li></ul>\n<h3>Deshidratación</h3><ul><li>Los viajeros que no puedan beber dos litros de agua por día (o cuatro para alguien que esté haciendo mucho esfuerzo) están deshidratados: (D) a tiradas de Agilidad, Intelecto, Cordura y Cuerpo.</li><li>A partir del tercer día sin agua, se gana una Herida diaria hasta morir. Es posible recuperar las Heridas perdidas por deshidratación con 1d5 de descanso con suficiente líquido.</li></ul>\n<h3>Fatiga y agotamiento</h3><p>La fatiga es acumulativa y tiene niveles sucesivos:</p><ul><li>1.º: (D) a las tiradas de Agilidad.</li><li>2.º: (D) a las tiradas de Intelecto.</li><li>3.º: (D) a las tiradas de Fuerza y Combate.</li><li>4.º: (D) a salvaciones de Cordura.</li><li>5.º: (D) a salvaciones de Cuerpo.</li><li>6.º: (D) a salvaciones de Miedo.</li><li>7.º, exhausto: (D) a todas las tiradas de atributo y salvaciones.</li></ul><p>Se puede retirar un nivel de fatiga por cada día de descanso completo con calma, comida y agua.</p>\n<h3>Insolación</h3><ul><li>3 horas en temperaturas de más de 37 °C sin ropa adecuada, cobijo y agua.</li><li>Las tiradas de atributo y salvaciones tienen (D) salvo Fe y Resolución.</li><li>Los viajeros que sufran de insolación reciben una Herida cada hora hasta que encuentren refugio y provisiones, o mueran.</li></ul>\n<h3>Hipotermia</h3><ul><li>3 horas en temperaturas de menos de 0 °C sin ropa adecuada, cobijo o un fuego.</li><li>Las tiradas de atributo y salvaciones tienen (D) salvo Fe y Resolución.</li><li>Los viajeros que sufran de hipotermia reciben una Herida cada hora hasta que encuentren refugio y provisiones, o mueran.</li></ul>\n<h3>Nadar/Ahogarse</h3><ul><li>Se debe hacer una salvación de Cuerpo cada 10 minutos para seguir nadando. Esta salvación tiene (D) si llevas armadura o ropas pesadas. Una salvación fallida recibe 1d5 de Pesar.</li><li>Una persona que desespere en el agua empieza a ahogarse. Alguien que esté ahogándose pierde una Herida cada minuto.</li></ul>\n<h3>Otros estados</h3>\n<p><strong>Sangrado</strong></p><ul><li>Para detener el sangrado se pueden usar ungüentos, vendas, cauterización, etc.</li><li>En combate, si se indica «sangrado (n)», n es la cantidad de puntos de Salud que se pierden cada asalto.</li><li>Fuera de combate se pierden 1d5 de Salud cada asalto (aproximadamente 10 segundos) a menos que se atienda la herida.</li></ul>\n<p><strong>Huesos rotos</strong></p><ul><li>Un ensalmador tiene que colocar el hueso y mantenerlo bien con vendajes apretados o una escayola.</li><li>Curarse lleva 1d5+4 semanas y las actividades que empleen la extremidad rota tienen (D) al menos hasta la mitad de la recuperación.</li></ul>\n<p><strong>Borracho</strong></p><ul><li>Cuando tomes más de dos copas en una hora, haz una salvación de Cuerpo. Si fallas, se te considera borracho: (D) a todas las tiradas de atributo físicas y (V) a las salvaciones de Miedo y Cordura.</li></ul>\n<p><strong>Caídas</strong></p><ul><li>1d5 de daño por cada 3 m.</li></ul><p><strong>Fuego</strong></p><ul><li>1d10 de daño por asalto hasta que se extinga.</li></ul>\n<p><strong>Infección</strong></p><ul><li>Si no se atiende una herida tras el combate, puede infectarse. Si no se intenta limpiar o vendar la herida, haz una salvación de Cuerpo. Un fallo indica que la infección arraiga.</li><li>A una herida infectada le cuesta curarse. Cualquier intento de recuperar Salud requiere una salvación de Cuerpo con (D) durante la infección.</li><li>A los tres días, la fiebre causa (D) en las tiradas y salvaciones mentales.</li><li>A los 5 días, la sepsis causa 1d10 de daño por día.</li></ul><blockquote class=\"pdr-lore\">Según el calendario de la Iglesia, vivimos en el ciclo XV, que sigue al Ciclo de las Cruzadas, cuando los ejércitos del este y el norte marcharon para mandar a la horda demoníaca de vuelta al Espanto. Los caballeros dejaron entonces sus armas y construyeron la muralla que protege estas tierras de los horrores que aún acechan en el Espanto. La muralla del Demonio se extiende desde la cordillera del sur y la bahía Esbelta en el norte. Una vez completa, Arevadah llamó a santos y ángeles para inscribir glifos y sigilos protectores en la muralla, y entonces usó su poder para encantar las esculturas de su crestería para servir como protectores. ¡Esperemos que los ángeles y gárgolas de piedra aún respondan cuando se les llame!</blockquote><blockquote class=\"pdr-lore\">Leviatán gobierna los océanos. Su fétida prole de demonios con escamas, colmillos y agallas acecha en las aguas y no permiten que ningún navío flote en la superficie. Las espuma de las olas transporta huevos y larvas. Los pescadores en las playas temen lo que pueda picar cuando pescan demasiado próximos a la oscuridad de la noche. Pero se ven obligados a pescar cuando la falta de lluvia torna la hierba marrón, diezma los rebaños y deja niños tristes y demacrados. Algunos incluso creen que ha llegado la hora de construir barcos. Quizá Leviatán y sus crías duermen y los mares vuelven a ser seguros para viajar y pescar. Si es cierto, las ciudades costeras antaño saqueadas ahora pueden reconstruirse, podemos volver a comerciar con los pueblos del sur y el mar puede volver a proveernos de sus frutos.</blockquote><blockquote class=\"pdr-lore\">Caballeros de Relyeard: los caballeros de los secretos. <strong>Armamento:</strong> Armadura negra. Sobreveste negra con una capa de púrpura oscuro. Prefieren armas de filo. <strong>Símbolo:</strong> El sigilo de vinculación. Se sabe que los caballeros de los secretos están más interesados en controlar y atar demonios que en exorcizarlos sin más. Se cuenta que tienen mazmorras profundas llenas de artefactos místicos y escrituras prohibidas en todas las lenguas conocidas y desconocidas por el hombre. <strong>Escuderos:</strong> Estudian en las bibliotecas tanto como en el campo de entrenamiento. Son duchos en aprender distintas lenguas e historia. Llevan túnicas púrpura. <strong>Función:</strong> Sus hospitales y abadías se especializan en enfermedades de la mente y posesión.</blockquote></div>"
+      },
+      "sort": 15000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.02951MoxD7YnzrT5"
+    },
+    {
+      "_id": "WcoG1n4Xpo79u6jD",
+      "name": "Enfermedades y plagas",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><h3>Enfermedades y aflicciones</h3><p>Las tierras están llenas de dolencias, desde las producidas por la desnutrición y las condiciones antihigiénicas hasta extrañas plagas extendidas por demonios u otros agentes de dispersión.</p>\n<p>Si te expones al contagio, haz una salvación de Cuerpo para ver si lo evitas. Si fallas, tira en la tabla siguiente. Tira 1d10 para conocer la gravedad y varios d10 para dar nombre al mal. Tira 1d5 para saber cuántos síntomas generar.</p>\n<table><thead><tr><th>1d10</th><th>Síntomas</th><th>Gravedad</th><th>Nombre</th><th>Nombre*</th></tr></thead><tbody>\n<tr><td>1</td><td>Diarrea</td><td>Molestias</td><td>Ampollas</td><td>ardiente</td></tr>\n<tr><td>2</td><td>Dolor corporal</td><td>Molestias</td><td>Fiebre</td><td>azul</td></tr>\n<tr><td>3</td><td>Dolor de cabeza</td><td>Molestias</td><td>Flujo</td><td>corrupto</td></tr>\n<tr><td>4</td><td>Estreñimiento</td><td>Molestias</td><td>Forúnculos</td><td>danzante</td></tr>\n<tr><td>5</td><td>Fiebre</td><td>Seria</td><td>Mal</td><td>negro</td></tr>\n<tr><td>6</td><td>Infección</td><td>Seria</td><td>Muerte</td><td>pulmonar</td></tr>\n<tr><td>7</td><td>Llagas</td><td>Seria</td><td>Sudores</td><td>rojo</td></tr>\n<tr><td>8</td><td>Náuseas</td><td>Debilitante</td><td>Temblores</td><td>sangriento</td></tr>\n<tr><td>9</td><td>Sarpullidos</td><td>Debilitante</td><td>Tos</td><td>sudoroso</td></tr>\n<tr><td>10</td><td>Tos</td><td>Letal</td><td>Viruela</td><td>tembloroso</td></tr></tbody></table>\n<p>*Ajusta el género y el plural/singular en función de la columna anterior.</p>\n<ul><li>Molestias: 1d5+2 días.<ul><li>2 de fatiga y no se cura hasta recuperarse.</li></ul></li>\n<li>Seria: 1d5+5 días.<ul><li>3 de fatiga y no se cura hasta recuperarse.</li></ul></li>\n<li>Debilitante: 2d10+10 días.<ul><li>4 de fatiga y no se cura hasta recuperarse.</li></ul></li>\n<li>Mortal: rápida (70 %) o lenta (30 %).<ul><li>Exhausto, no se cura.</li><li>Rápida: Los atributos y salvaciones se reducen en 20 por día.*</li><li>Lenta: Los atributos y salvaciones se reducen en 1d10 por día.*</li></ul></li></ul>\n<p>*Cuando un atributo o salvación llega a 0, el afligido cae en coma. Cuando dos llegan a 0, el afligido muere.</p><h3>Las plagas</h3><table><thead><tr><th>Plagas</th><th>Efectos</th></tr></thead><tbody><tr><td>Los sarpullidos</td><td>Una extrema fiebre en la sangre que a veces hace que el cuerpo explote por la presión, convirtiéndose en una niebla roja.</td></tr><tr><td>La gran mortandad</td><td>Bubas negras e hinchadas; fiebre, y vómitos sangrientos. O fiebre y toser sangre.</td></tr><tr><td>La podredumbre</td><td>La podredumbre arraiga en los órganos internos llevando a la muerte. Los muertos se alzan y tratan de llenar sus cuerpos vacíos con la carne de los vivos.</td></tr><tr><td>El sueño</td><td>Los afligidos no pueden despertar y en última instancia se consumen si no se les cuida.</td></tr><tr><td>El lamento</td><td>La sangre no se coagula y sale por ojos, orejas, nariz y boca hasta que al enfermo no le queda ni una gota.</td></tr></tbody></table><p>Las plagas se extienden rápido y golpean con fuerza. Los viajeros inteligentes pronto aprenden a evitar exponerse a estas virulentas enfermedades. Muy muy pocos son inmunes y las posibilidades de recuperación no son buenas.</p>\n<table><thead><tr><th>Exposición y contacto</th><th>Contacto con infectado</th><th>Contacto con cadáveres recientes</th><th>Contacto con cuerpos antiguos</th></tr></thead><tbody>\n<tr><td>% de exposición</td><td>90</td><td>70</td><td>30</td></tr>\n<tr><td>Evitar el contagio</td><td>Crítico en salvación de Cuerpo</td><td>Salvación de Cuerpo con (D)</td><td>Salvación de Cuerpo</td></tr></tbody></table>\n<table><thead><tr><th>1d100</th><th>Mortalidad*</th><th>Días restantes</th></tr></thead><tbody>\n<tr><td>00-70</td><td>80 %</td><td>1d5+3</td></tr><tr><td>71-86</td><td>90 %</td><td>1d5+2</td></tr><tr><td>87-95</td><td>95 %</td><td>1d5+1</td></tr><tr><td>96-99</td><td>99 %</td><td>1d5</td></tr></tbody></table>\n<p>*Puede evitarse en un santuario o con una reliquia especial.</p><blockquote class=\"pdr-lore\">Hay pocos registros del Quinto Ciclo y Reencarnación de nuestro Dios. Se le llama el Ciclo Oscuro o el Tiempo de la Traición, cuando los secuaces del príncipe demonio del este, Ashmedal, descubrieron a nuestro Dios recién encarnado, secuestraron al niño y lo criaron en los más oscuros pozos de los Infiernos. El quinto Arevadah fue corrompido y se convirtió en el Dios Oscuro, Arevmalgeth, que inspiró a los ejércitos del submundo a unirse y emerger. El vertido de los Infiernos resultante fue una ola negra de muerte, enfermedad y destrucción. Algunos de los horrores liberados en este mundo aún rondan en la oscuridad y muchas de las bocas del Infierno creadas entonces siguen escupiendo su inmundicia sobre las tierras de las buenas gentes. —Historia de los ciclos, Hermana Melysse</blockquote><blockquote class=\"pdr-lore\">¿De dónde vienen las plagas? Se asume que ciertos demonios se deleitan en crear estas enfermedades nocivas y muy contagiosas, para luego traerlas a nuestros hermosos dominios a fin de extender la miseria y la muerte. Nuestros eruditos y doctores a menudo pueden rastrear el movimiento de nuevas cepas de estas dolencias letales de aldeas a pueblos y luego a centros de población mayores. Algunas parecen viajar por una única ruta, mientras que otras explotan desde un único epicentro. Mi teoría es que todo está en el plan de estas horribles aflicciones y algunas se crean para ser controladas, mientras que otras se dispersan por el ganado, las alimañas y los humanos.</blockquote></div>"
+      },
+      "sort": 16000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.WcoG1n4Xpo79u6jD"
+    },
+    {
+      "_id": "Pb3FS2esCby21vRS",
+      "name": "Curación y prótesis",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><h3>Curación</h3><p>Muchos hospitales de los caminos ofrecen un amplio abanico de servicios debido a las largas cruzadas y batallas contra fuerzas demoníacas. Estos hospitales, mantenidos por las distintas órdenes militantes, también ofrecen los aspectos más tradicionales de recuperarse en la gran paz de un monasterio o abadía.</p><table><thead><tr><th>Tratamiento</th><th>Coste</th><th>Descripción</th></tr></thead><tbody><tr><td>Recuperación de heridas</td><td>550</td><td>Se recupera 1 Herida al cabo de 1d5 semanas.</td></tr><tr><td>Colocar huesos</td><td>75</td><td>Recolocan el hueso y lo fijan con vendajes ceñidos.</td></tr><tr><td>Cirugía</td><td>125*</td><td>Abrir el cuerpo para curar daño interno o fracturas expuestas. Requiere convalecencia tras el procedimiento.</td></tr><tr><td>Meditación</td><td>80</td><td>La contemplación pacífica y la horticultura reducen el Pesar en 2d10 al cabo de 1d5+2 días.</td></tr><tr><td>Convalecencia</td><td>100**</td><td>Recuperación de enfermedades, cirugía, dolencias o heridas. Las puntuaciones de atributos recuperan 2d5 por semana.</td></tr><tr><td>Profundo estudio religioso</td><td>300**</td><td>Intenso estudio, asesoramiento y oración que permiten un aumento de la Fe en 1d5 si se pasan sendas salvaciones de Resolución y Fe al cabo de una semana.</td></tr><tr><td>Convalecencia (mental)</td><td>200**</td><td>Tratamiento de enfermedades mentales que prosigue hasta que el paciente se marche (sin curarse) o hasta que pase 2 salvaciones contra Miedo y/o Cordura al cabo de la semana.</td></tr></tbody></table><p>*Por nivel de gravedad. **Por semana.</p><h3>Prótesis</h3><p>La brutalidad y confusión del combate deja a muchos sin dedos, manos, pies, brazos y piernas. Sin embargo, esto no significa el fin de una carrera de aventuras: la Iglesia necesita a todas las persona dispuestas a servir. Un herrero de aldea, con algunos diagramas y la ayuda de una persona con la habilidad «manitas», debería ser capaz de diseñar y fabricar un miembro prostético de nivel bajo. Para cualquier nivel de calidad más allá del básico es necesario consultar con un maestro herrero y un ingeniero, pero solo se encuentran en grandes ciudades. Acostumbrarse a la prótesis puede llevar 1d5+2 semanas y puede hacerse mientras se está convaleciente en una abadía u hospital. Las prótesis son mecanismos complicados e intrincados que podrían dañarse y necesitan reparaciones si las golpean en combate.</p><table><thead><tr><th>Calidad</th><th>Coste</th><th>Especial</th></tr></thead><tbody><tr><td>Básica</td><td>200</td><td>Buen equilibrio, pero nada del otro mundo.</td></tr><tr><td>Buena</td><td>500</td><td>Muy bien hecha. Puede incluir 1 añadido.</td></tr><tr><td>Excepcional</td><td>1000</td><td>Artesanía perfecta. Puede incluir hasta 3 añadidos.</td></tr></tbody></table><h3>Añadidos a las prótesis</h3><table><thead><tr><th>Artículo</th><th>Coste</th><th>Daño</th></tr></thead><tbody><tr><td>Aceite incendiario</td><td>15</td><td>1d10 + llamas (cono) 1d5 asaltos</td></tr><tr><td>Compartimento oculto</td><td>25</td><td>N/A</td></tr><tr><td>Cuchilla con resorte</td><td>150</td><td>1d10 de daño cortante</td></tr><tr><td>Cuchilla visible</td><td>85</td><td>1d5 de daño cortante</td></tr><tr><td>Lanzadardos (6)</td><td>45</td><td>1d5 de daño perforante</td></tr></tbody></table><blockquote class=\"pdr-lore\">Caballeros de Atloriad: Orden de la Llama Roja. <strong>Armamento:</strong> Acero oscuro con reflejos rojizos. Sobreveste roja y capa negra. Prefieren los martillos de guerra. <strong>Símbolo:</strong> Una llama roja saliendo de una boca abierta. Los caballeros de la llama roja se dedican a la curación y la cirugía. Esta orden apareció en un principio como guardias contratados por las monjas y monjes de san Binjeer para protegerlos mientras iban a los campos de batalla en busca de supervivientes que necesitaran ayuda. <strong>Escuderos:</strong> A menudo versados en las artes curativas, ya que parte de su entrenamiento es asistir a cirujanos. Llevan túnicas rojas. <strong>Funciones:</strong> Sus hospitales y abadías se especializan en cirugía y en cuidar a los convalecientes.</blockquote><blockquote class=\"pdr-lore\">Caballeros del Espanto. <strong>Armamento:</strong> Placas blancas brillantes. Una sobreveste sencilla y una capa, o armadura de cuero con una capa parda con capucha. Prefieren la espada, la lanza y el arco. El Espanto es ahora un yermo y la orden fue creada originalmente para recorrer su ruta comercial y mantenerla libre de bandidos y demonios. Ha evolucionado hasta tener un gran número de exploradores diestros con el arco y la flecha, con equipo ligero y expertos en sobrevivir en entornos hostiles. <strong>Símbolo:</strong> Una gota de agua brillante colgando de la punta de una lanza. <strong>Escuderos:</strong> Túnicas de un marrón claro. Entrenan en exploración, supervivencia y arquería. <strong>Función:</strong> Sus hospitales y abadías se especializan en medicina de supervivencia y prótesis.</blockquote></div>"
+      },
+      "sort": 17000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.Pb3FS2esCby21vRS"
+    },
+    {
+      "_id": "1sLYH4pauHuUcouU",
+      "name": "Santuarios de los santos patrones",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><p>Cuando se visitan los santuarios sagrados de santos patrones y se ora en ellos, los efectos positivos permanecen mientras se lleve a cabo un ritual diario. Esto puede ser una práctica privada propia de cada devoto o un ritual estandarizado. Visitar diferentes santuarios de tu patrón ofrece distintos bonificadores acumulativos.</p>\n<p>Si el rito no puede completarse debido a la falta de material, de un pergamino o libro, de luz para leer, o de tiempo por una emergencia, no se pierden los bonificadores, pero no tendrán efecto hasta que se retome la devoción.</p>\n<p><em>Nota: Pide a un jugador que tire en las tablas de tipo de ritual y bonificadores del santuario para tener resultados únicos, o tíralas con antelación y asigna rituales y bonificadores a cada santuario.</em></p>\n<p><em>Nota sobre ambientación y aventuras: Además de lo indicado en esta lista, los santuarios también pueden ser fuente de milagros y sanación portentosa. Enfermedades o plagas incurables, posesiones contumaces, heridas mortales y cuerpos gravemente destrozados son algunas de las cosas que un santuario secreto u oculto podría curar. Si un grupo lo necesita, podrían enviarles ángeles para darles instrucciones u orientación.</em></p>\n<p>Las tablas de tipo de ritual y de bonificadores del santuario están en el compendio de tablas.</p></div>"
+      },
+      "sort": 18000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.1sLYH4pauHuUcouU"
+    },
+    {
+      "_id": "DcvUxikBjblajPcs",
+      "name": "Alcance, asaltos y viajes",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><p>Hay cuatro alcances aproximados, que se miden en pasos y que son relevantes para el combate y el movimiento.</p>\n<p><strong>Adyacente: de 0 a 5 pasos.</strong> Justo en frente, al alcance de la mano o de un arma cuerpo a cuerpo. Demasiado cerca para que las armas de proyectiles sean efectivas a menos que se indique en la descripción. Si susurras a esta distancia, pueden oírte.</p>\n<p><strong>A tiro de piedra: de 5 a 30 pasos.</strong> Demasiado lejos para llegar con la mano, pero lo bastante cerca para arrojar cosas. Puedes moverte fácilmente a este alcance y llevar a cabo una acción. Si hablas a volumen normal, pueden oírte a esta distancia. Las armas arrojadizas (dagas, hachas de mano, etc.) pueden emplearse con efectividad.</p>\n<p><strong>A tiro de arco: de 30 a 280 pasos.</strong> Demasiado lejos para armas arrojadizas o hablar a volumen normal, pero dentro del alcance de un arco. Lleva al menos un asalto moverse hasta alcance adyacente, y 2 o 3 si estás muy lejos. A esta distancia te pueden oír si gritas. Todo lo que no sea una flecha o virote no tiene efecto.</p>\n<p><strong>Fuera de alcance: más de 280 pasos.</strong> Ningún proyectil común puede llegar tan lejos. Los gritos son difíciles de entender a esta distancia. Llevaría al menos 3 asaltos llegar a alcance adyacente.</p>\n<p><em>Nota: Peregrinos de la Ruina usa pasos como medida de movimiento. Se corresponde aproximadamente con un metro y vamos a decir que «nos vale» y a no preocuparnos demasiado de si es 0,75 m más o menos. Si alguien en tu mesa empieza con «en realidad…» y saca una calculadora, no pasa nada, pero ¿quién tiene tiempo para eso? Llámalo un paso para darle sabor y pásatelo bien jugando.</em></p>\n<h3>Asaltos y tiempo</h3><p>Los asaltos, también conocidos como asaltos de combate, duran 10 segundos. Es una buena forma de dividir las acciones en el caos del combate. Otros segmentos de tiempo empleados son minutos, horas, días, semanas, meses y años.</p>\n<h3>Distancia de viaje</h3><p>Un grupo puede decidir cuántos kilómetros viaja al día. A veces es mejor ir un poco más rápido para llegar a un lugar seguro antes que arriesgarse a dormir al raso. Las velocidades por encima de lo normal exigen que todo el mundo haga una salvación de Cuerpo. Si se falla, consulta la tabla de complicaciones para ver qué problemas ocasionan las prisas. La velocidad de viaje máxima será la del viajero más lento de todos.</p><table><thead><tr><th>Paso</th><th>A pie</th><th>En carro</th><th>En carreta</th><th>Montando</th></tr></thead><tbody><tr><td>Normal</td><td>13</td><td>12</td><td>16</td><td>20</td></tr><tr><td>Rápido*</td><td>18</td><td>16</td><td>22</td><td>25</td></tr><tr><td>Intenso**</td><td>23</td><td>20</td><td>28</td><td>35</td></tr></tbody></table><p>*Tira 1d5 en la tabla de complicaciones y recibes 1 nivel de fatiga si fallas la salvación de Cuerpo. **Tira 1d10 en la tabla de complicaciones y recibes 2 niveles de fatiga si fallas la salvación de Cuerpo.</p><p>Las tablas de complicaciones están en el compendio de tablas.</p></div>"
+      },
+      "sort": 19000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.DcvUxikBjblajPcs"
+    },
+    {
+      "_id": "b4TFbuhrmeiDiqEh",
+      "name": "Actividades de descanso",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><p>El descanso es cualquier periodo de tiempo que no se esté de aventuras. Puede ocurrir cuando se acampe por la noche, reposando debido a una enfermedad o baja Salud, o recuperándose de estados en una abadía u hospital.</p>\n<p>El número de acciones que pueden intentarse normalmente está limitado por el tiempo. Os animamos a usar la creatividad y el sentido común, pero el Maestresala siempre tiene la última palabra. A veces el descanso durará días si un compañero se está recuperando de una enfermedad o proceso quirúrgico.</p>\n<p>Se pueden intentar muchas cosas durante el descanso para mejorar la salud y el humor en general del grupo. Los cazadores pueden cazar, los herboristas pueden recoger hierbas u otras plantas comestibles. Cualquiera puede recoger frutas, nueces u hongos. Es un buen momento para reparar equipo, estudiar o incluso rezar para pedir guía. Los lazos entre miembros del grupo y terceros pueden incluso reforzarse en estos periodos compartiendo historias.</p>\n<p><em>Nota: El descanso puede incluir a otras personas que encuentren en el camino. La camaradería y reforzar lazos entre el grupo y con los PNJ puede añadir verosimilitud al mundo y enriquecer la historia. Tener un trasfondo similar puede dar un bonificador a las tiradas de Presencia para establecer confianza y amistades, lo que a veces pueden inclinar la balanza cuando las cosas se salgan de madre. Un miembro de otro grupo podría decidir cambiar de bando en el momento de la verdad.</em></p>\n<h3>Recuperar salud</h3><p>Recuperas 1d5 de Salud por cada 6 horas de sueño al despertar al día siguiente. Si alguien tiene la habilidad apropiada, pueden preparar té, hacer compresas, practicar primeros auxilios, etc. para que recupere 1d5 de Salud adicional. Si las condiciones no son ideales (con prisa, acampando bajo la lluvia o la nieve sin una tienda, etc.), hace falta una salvación de Cuerpo para ver si cualquier tipo de curación tiene éxito.</p>\n<h3>Reducir Pesar</h3><p>Para reducir el Pesar, los viajeros deben aligerar su carga. A continuación hay algunas acciones que rebajarán el Pesar. El Maestresala puede ser flexible con el tipo de habilidades o actividades que se propongan, pero tiene la última palabra.</p>\n<ul><li>Actuar (cantar, tocar, narrar).</li><li>Rezar o proclamar un sermón o discurso inspirador.</li><li>Cocinar o comer una gran comida.</li><li>Compartir una bebida fuerte o relajarse fumando.</li><li>Sexo consensuado.</li></ul>\n<p>Cada persona del grupo puede escoger una acción y, si se aplica, llevar a cabo la tirada de habilidad adecuada para determinar si todos los implicados pierden un punto de Pesar (o 2 con un crítico). Las pifias pueden añadir Pesar a decisión del Maestresala.</p>\n<p>Cualquier Pesar reducido se convierte en puntos de experiencia que pueden usarse para mejorar cualquiera de los atributos y salvaciones del personaje en cuanto suba de nivel.</p>\n<h3>Mejorar la Resolución</h3><p>La Resolución puede mejorarse, pero solo si ignoras todas las demás acciones de descanso y te entregas por completo al estudio, meditación, oración o práctica. Hace falta pasar una tirada de atributo a elección del jugador para aumentar la Resolución en 1 punto (2 con un crítico, pero -1 con una pifia).</p>\n<p><em>Nota: Cada personaje puede trabajar para mejorar su Resolución de la forma que le parezca adecuada. Un guerrero probablemente entrenaría y usaría su Combate o Fuerza para hacer una tirada de atributo. Los eruditos y clérigos pueden estudiar tomos, meditar o rezar. Los mercaderes pueden trabajar sus tácticas de venta e interacción usando Presencia.</em></p>\n<h3>Mejorar la Fe</h3><p>La Fe puede mejorarse del mismo modo, pero a condición de que debe intentarse en una abadía, santuario, capilla u otro lugar sagrado similar.</p>\n<h3>Reparar equipo</h3><p>Si un personaje tiene la habilidad de artesanía apropiada (herrería, curtiduría, carpintería, alfarería, etc.), pueden intentar reparar equipo o crear artículos. Si las condiciones son ideales (herramientas adecuadas, una forja, un banco de trabajo, etc.), no hace falta una tirada y el resultado es un éxito automático. Si se trata de una armadura, esto permite repararla en 1d5 puntos.</p>\n<p>Si hay materiales a mano, puede fabricarse un nuevo objeto como una cesta, cántaro, remedio herbal, etc. Bajo condiciones ideales, no hace falta ninguna tirada, mientras que sí habrá que hacerla si las condiciones no son tan ideales, por ejemplo, si no se tienen herramientas adecuadas, hay prisa, se está en un lugar impracticable, etc.</p>\n<p><em>Nota: Obviamente nadie va por ahí con una forja o un taller a cuestas. Se asume que las herramientas de oficio son una bolsa que incluye opciones transportables para la mayoría de profesiones sin ocupar demasiado espacio o ser muy pesadas.</em></p>\n<h3>Lazos y amistad</h3><p>Al viajar y acampar con otros, se puede intentar establecer lazos con ellos por medio de una tirada de Presencia. Se puede romper el hielo haciendo pequeños regalos, teniendo trasfondos similares, ayudando a entrenar o intercambiando chistes. Un éxito abre la puerta a futuros bonificadores y ayuda.</p><blockquote class=\"pdr-lore\">Caballeros Lustrados. <strong>Armamento:</strong> Cobre y oro brillantes en una armadura de acero pulido. Sobrevestes verdes y capas de oro y cobre. Prefieren los mazos. <strong>Símbolo:</strong> Una linterna que contiene un ojo del que mana luz. La leyenda dice que los Caballeros Lustrados fueron bibliotecarios que huían con carros y sacos de libros cuando la biblioteca de Seckored fue reducida a cenizas. Esos bibliotecarios fueron aclamados por la Iglesia y nombrados caballeros, con lo que formaron una orden alrededor del conocimiento y la historia. <strong>Escuderos:</strong> Túnicas blancas. <strong>Función:</strong> Son el principal brazo inquisitorial de la Iglesia. A menudo trabajan codo con codo junto a la Orden de los Secretos con sus buscadores y conocimiento demoníaco.</blockquote></div>"
+      },
+      "sort": 20000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.b4TFbuhrmeiDiqEh"
+    },
+    {
+      "_id": "WkXxLdeIxX2vWTrn",
+      "name": "Subir de nivel",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><p>Cuando se reduce el Pesar, cada punto se convierte en un punto de experiencia (PX de ahora en adelante). Cuando los PX acumulados llegan a cierto punto, el personaje puede subir al siguiente nivel y obtener la cantidad de puntos de mejora (PM) indicados.</p><table><thead><tr><th>Nivel</th><th>Cantidad de PX</th><th>Número de PM</th></tr></thead><tbody><tr><td>1</td><td>0</td><td>0</td></tr><tr><td>2</td><td>20</td><td>20</td></tr><tr><td>3</td><td>40</td><td>20</td></tr><tr><td>4</td><td>60</td><td>20</td></tr><tr><td>5</td><td>85</td><td>21</td></tr><tr><td>6</td><td>110</td><td>22</td></tr><tr><td>7</td><td>135</td><td>23</td></tr><tr><td>8</td><td>165</td><td>24</td></tr><tr><td>9</td><td>195</td><td>25</td></tr><tr><td>10</td><td>225</td><td>26</td></tr></tbody></table><h3>¿Qué se puede hacer con puntos de mejora?</h3><ul>\n<li>Puedes usar 1 PM para aumentar el valor de un atributo o salvación en 1 hasta un máximo de cinco puntos por nivel. La Resolución y la Fe no pueden mejorarse de este modo. Los valores de atributo nunca pueden pasar de 90 y las salvaciones no pueden pasar de 80.</li>\n<li>Puedes usar 10 PM para ganar un segmento de una habilidad. Puedes tener varias habilidades en progreso al mismo tiempo.</li>\n<li>Para aprender habilidades de aprendiz hacen falta 2 segmentos (20 PM).</li>\n<li>Para aprender habilidades de oficial hacen falta el prerrequisito y 2 segmentos (20 PM).</li>\n<li>Para aprender habilidades de maestro hacen falta el prerrequisito y 4 segmentos (40 PM).</li>\n<li>Puedes usar 5 PM para aumentar la Salud máxima 2 puntos más de lo que obtuviste al crear el personaje.</li></ul>\n<p><em>Sobre aprender habilidades y subir de nivel: Conseguir habilidades debería tener cierto sentido más allá de pagar los puntos de mejora. Aprender una nueva habilidad se basa en la simulación de prueba y error que supone convertir Pesar en PX y estos en PM, como se detalla en esta página. Más allá de eso surgen las siguientes preguntas: ¿tienes un entrenador o un manual? ¿Cuánto tiempo extra deberías dedicarle al entrenamiento? ¿Podría un ángel de los misterios ayudarte a aprender más rápido? ¿Cuántas monedas deberías gastar en un entrenador? Haz que tenga sentido para tu grupo y la forma en que queréis jugarlo.</em></p></div>"
+      },
+      "sort": 21000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.WkXxLdeIxX2vWTrn"
+    },
+    {
+      "_id": "5neKzDatAskEDQHV",
+      "name": "Poderes de los fieles",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><p>Aquellos con una fe fuerte pueden aprovechar la fuerza indomable que normalmente solo poseen santos y ángeles. Normalmente el clero, instruido en los principios de la religión, es quien granjea el mayor éxito en estos empeños.</p>\n<h3>Exorcismos</h3><p>El exorcismo se debe ejecutar de forma altamente ritualizada y hay muchas cosas que pueden salir mal si el exorcista no se ha preparado adecuadamente. En esta batalla mental, los siguientes elementos pueden servir de ayuda.</p><table><thead><tr><th>Elemento</th><th>Efecto</th></tr></thead><tbody><tr><td>Libro de destierro</td><td>Permite exorcizar al espíritu.</td></tr><tr><td>Incienso purificador</td><td>Permite hacer tiradas de desesperación con normalidad y (V) a cualquier tirada de posesión que sea necesaria.</td></tr><tr><td>Agua bendita</td><td>(V) a 1 prueba de Fuerza.</td></tr><tr><td>Conocer su verdadero nombre</td><td>(V) a tiradas para exorcizar al demonio.</td></tr><tr><td>Vestiduras de exorcismo</td><td>(V) a las salvaciones de Miedo.</td></tr></tbody></table><p>Se usan salvaciones de Fe para llevar a cabo ataques mentales (oraciones o pasajes de un libro sagrado) y se necesita un número de éxitos para que el exorcismo funcione (se indica en el bestiario como EE). Si alguien implicado en el exorcismo tiene que hacer una tirada de desesperación, el resultado es el 20: posesión.</p>\n<p>Los demonios atacarán con viles cacofonías y, cuando vayan perdiendo, tratarán de liberarse y escapar del cuerpo del huésped. Si no hay estrategias indicadas en el bestiario para el tipo de ataque que lleva a cabo el demonio durante un exorcismo, tira en la siguiente tabla.</p><table><thead><tr><th>1d5</th><th>Tipo de ataque</th></tr></thead><tbody><tr><td>1</td><td>Viles cacofonías contra Miedo</td></tr><tr><td>2</td><td>Viles cacofonías contra Cordura</td></tr><tr><td>3</td><td>Viles cacofonías contra Resolución</td></tr><tr><td>4</td><td>Tirada de Fuerza contra quien le sujete las extremidades</td></tr><tr><td>5</td><td>Tirada de Fuerza contra quien le sujete la cabeza</td></tr></tbody></table><p><em>En este sistema, la ficha de criatura lleva un contador de éxitos de exorcismo (EE).</em></p><h3>Plegarias escritas</h3><p>Algunas plegarias sirven para la devoción y el sosiego, mientras que otras son armas poderosas contra las huestes demoníacas. Las plegarias escritas se pueden usar con armas y armaduras para infligir daño adicional y añadir protección. Estas plegarias se inscriben en scriptoriums sagrados sobre pergaminos benditos y cintas con tintas sagradas y tintes preparados en secreto. Los demonios enviados al Infierno por estas plegarias recuerdan las palabras, las retuercen y se burlan de ellas, haciendo en que pierdan su poder con el tiempo. Cada vez que se usa el poder de una plegaria escrita, tira 1d100: si el resultado es 99, la plegaria se consume en fuego y queda destruida. La mayoría de las plegarias escritas están activas hasta que son destruidas.</p><table><thead><tr><th>Pergamino</th><th>Efecto</th><th>Coste</th></tr></thead><tbody><tr><td>Firme</td><td>Resta 1 de las tiradas de desesperación.</td><td>300</td></tr><tr><td>Poder</td><td>Inflige 1d5 puntos de daño extra a los demonios.</td><td>200</td></tr><tr><td>Bendito</td><td>Suma 5 a Fe.</td><td>350</td></tr><tr><td>Habilidad</td><td>Mejora una habilidad en 5 puntos.</td><td>250</td></tr><tr><td>Protección</td><td>+1 a PA a menos que la cinta sea destruida.</td><td>200</td></tr><tr><td>Reliquia</td><td>Contiene los poderes de la reliquia por la que se intercambió.</td><td>Gratis</td></tr><tr><td>Salud</td><td>Ventaja en una tirada de enfermedad.</td><td>250</td></tr><tr><td>Sagrado</td><td>Permite infligir daño a un demonio.</td><td>50</td></tr></tbody></table><p>La mayoría de lugares ofrecen plegarias inscritas a cambio de reliquias venerables por el poder que estas emiten. La resonancia atrae la atención de las entidades poderosas y hambrientas de este mundo. El terreno consagrado protege estas reliquias sagradas de la mirada de fantasmas, espíritus y demonios, por lo que guardarlas en capillas y conventos es preferible a vagar por los caminos con objetos de poder, y la Iglesia siempre busca recuperar las reliquias perdidas de ciclos pasados.</p><h3>Plegarias habladas</h3><p>Las plegarias habladas se aprenden durante el extenso entrenamiento que recibe el clero. Deben ser pronunciadas con precisión además de oídas para surtir efecto. El clero puede elevar estas plegarias con una tirada exitosa de Fe.</p><table><thead><tr><th>Nombre de la plegaria</th><th>Longitud de la plegaria</th><th>Efecto</th><th>Duración</th></tr></thead><tbody><tr><td>No hay motivo para temer</td><td>Mientras se recita</td><td>Da ventaja a las salvaciones de Miedo.</td><td>Mientras se recite</td></tr><tr><td>No caigáis en el pesar</td><td>1 asalto</td><td>Con una salvación de Fe exitosa evita recibir Pesar.</td><td>1 hora</td></tr><tr><td>Recios eran sus corazones</td><td>2 asaltos</td><td>+10 temporal a la Resolución.</td><td>1 hora</td></tr><tr><td>Hay solaz en la calidez de las escrituras</td><td>3 asaltos</td><td>Un objetivo que se ofrezca cae en un profundo sueño toda una noche (+5 a Salud).</td><td>8 horas</td></tr><tr><td>Fuertes de manos y corazón</td><td>2 asaltos</td><td>+10 temporal a Combate.</td><td>2d5 asaltos</td></tr><tr><td>Auxilio en la palabra sagrada</td><td>3 asaltos</td><td>+10 temporal a Fe.</td><td>½ hora</td></tr><tr><td>Abundante en sabiduría y conocimiento</td><td>3 asaltos</td><td>+10 temporal a Intelecto.</td><td>½ hora</td></tr><tr><td>Una mente hábil es una herramienta santa</td><td>2 asaltos</td><td>+10 temporal a una habilidad conocida.</td><td>1 hora</td></tr><tr><td>Que esta luz sea un faro de verdad</td><td>3 asaltos</td><td>Muestra entidades invisibles y suma 1d5 niveles de fatiga a quien la recite.</td><td>½ hora</td></tr></tbody></table><blockquote class=\"pdr-lore\">En las profundas mazmorras bajo sus fortalezas, los Caballeros de Relyeard crean buscadores de demonios conocidos como «husmeadores», «buscadores» o «sabuesos». Un demonio menor se vincula a un huésped, dejándolo incapacitado, pero aún capaz de sentir a otros demonios ocultos en cuerpos. Los buscadores son criaturas retorcidas, cambiadas, a menudo más parecidas a algo entre canino y humano. Su gruesa piel, cubierta de pelo hirsuto, está marcada con sigilos de vinculación y control. Los inquisidores de los Caballeros Lustrados usan los sabuesos buscadores junto con entrenadores de Relyeard para rastrear la corrupción y posesión demoníaca. La Orden de los Lustrados siempre tiene el ojo puesto en los caballeros de los secretos, para asegurarse de que no caigan en desgracia.</blockquote><blockquote class=\"pdr-lore\">Mynn era la discípula más amada de Arevadah en su cuarto ciclo. Fue asesinada por los viles sirvientes de la Bestia y su luz sagrada fue robada y escondida en los Infiernos. Arevadah acudió a buscarla a la Tierra de las Sombras y la Bestia lo descubrió. ¡Devuélveme a mi amada, Ser Corrupto! ¡Has roto el acuerdo! Y la Bestia habló así: Deja que me quede a esta mujer, pues es solo una. ¿Por qué te importa tanto una sola? Puedes tener a todas las demás en el más profundo de los pozos. Deliberaron durante años hasta que finalmente Arevadah estuvo de acuerdo con intercambiar su luz por la de Mynn. Eso marcó el fin del ciclo IV, también conocido como el Ciclo del Sacrificio.</blockquote><blockquote class=\"pdr-lore\">Se sabe que las plegarias habladas de la Iglesia, con su cadencia específica y palabras concretas, pueden afectar a aquellos que las oyen. No se sabe si hay verdadera magia contenida en su estructura, pero parecen tener una influencia mayor cuando se habla en la lengua antigua. Estas complejas plegarias solo se enseñan dentro de la Iglesia junto con la lengua antigua, de gran complejidad.</blockquote></div>"
+      },
+      "sort": 22000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.5neKzDatAskEDQHV"
+    },
+    {
+      "_id": "eh9Ok0NO2mbeakDl",
+      "name": "Invocar ángeles",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><p>Una salvación de Fe con éxito permite a un miembro del clero invocar el auxilio de un ángel. Los ángeles tienen un deber y un propósito, y los hay de muchos tipos dispuestos a acudir. Un invocador debe centrar su petición en el tipo de ángel que necesita. Todos los espectadores que se hallen a tiro de arco hacen una salvación de Miedo si su Fe es menor que el requisito y el invocador recibe un nivel de fatiga. Aquellos ajenos al clero pueden ser capaces de invocar ángeles, especialmente si su carrera anterior estaba relacionada con la Iglesia, pero quizá no sean inmunes a la salvación de Miedo y hacen su salvación de Fe para invocarlos con (D).</p>\n<p>Los ángeles están en el compendio de bestiario, en la carpeta «Ángeles».</p>\n<p><em>*Poderes adicionales por nivel del invocador:</em></p><ul><li>Se añade una Herida por cada nivel par.</li><li>La duración de la aparición aumenta un asalto cuando aplique.</li><li>Una acción extra por cada nivel múltiplo de tres.</li><li>Tira 1d10 extra de daño por cada nivel par.</li></ul></div>"
+      },
+      "sort": 23000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.eh9Ok0NO2mbeakDl"
+    },
+    {
+      "_id": "Q49XNz3Cq7yWCb0I",
+      "name": "Santos patrones y reliquias conocidas",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><p>Estos son los santos conocidos por la Iglesia junto con sus reliquias. Muchas se han perdido y muchas más han sido olvidadas.</p><table><thead><tr><th>1d20</th><th>Santo</th><th>Patronazgo</th><th>Reliquia</th><th>Poder</th><th>Resonancia*</th></tr></thead><tbody><tr><td>1</td><td>Binjeer el Benevolente</td><td>Curación</td><td>Sangre victoriosa</td><td>+3d5 de curación por vial</td><td>4</td></tr><tr><td>2</td><td>Peityr el Tallista</td><td>Carpintería</td><td>Falange</td><td>+5 a carpintería</td><td>2</td></tr><tr><td>3</td><td>Merthwyn el Cantor</td><td>Canción</td><td>Lengua</td><td>+5 a canto</td><td>2</td></tr><tr><td>4</td><td>Ulek el Ahogado</td><td>Molineros</td><td>Varios huesos</td><td>+5 a Cuerpo</td><td>3</td></tr><tr><td>5</td><td>Fedalin de Merone</td><td>Lengua escrita</td><td>Húmero (en un cetro metálico)</td><td>+1d5 de daño a los demonios</td><td>2</td></tr><tr><td>6</td><td>Dunast el Herrero</td><td>Herrería</td><td>Mano</td><td>+5 a herrería</td><td>2</td></tr><tr><td>7</td><td>Jendaryn</td><td>Navegación</td><td>Calavera</td><td>+5 a pilotar por mar</td><td>2</td></tr><tr><td>8</td><td>Dyszmare el Inocente</td><td>Peregrinaciones y viajes</td><td>Falanges del pie</td><td>Vuelve a tirar un resultado de viaje</td><td>3</td></tr><tr><td>9</td><td>Canterina la Bella</td><td>Carreteros</td><td>Cincel</td><td>+5 a manitas</td><td>2</td></tr><tr><td>10</td><td>Rakhil de Bufarla</td><td>Lenguaje y verdad</td><td>Huesos carpianos</td><td>+1 a lenguas</td><td>4</td></tr><tr><td>11</td><td>El Bendito Tomarre</td><td>Sacrificio y humildad</td><td>Cuenco de cobre</td><td>+5 a Fe</td><td>4</td></tr><tr><td>12</td><td>Mo-el</td><td>Caza</td><td>Puntas de flecha</td><td>+5 a tiro con arco</td><td>3</td></tr><tr><td>13</td><td>Dalmin</td><td>Cosechas</td><td>Mano derecha</td><td>+5 a agricultura</td><td>2</td></tr><tr><td>14</td><td>Mynn</td><td>Maternidad y nacimiento</td><td>Placenta seca</td><td>+4 a Salud</td><td>2</td></tr><tr><td>15</td><td>C’lara</td><td>Conocimiento</td><td>Cúbito</td><td>+5 a Intelecto</td><td>3</td></tr><tr><td>16</td><td>Scibyn</td><td>Secretos y fórmulas</td><td>Globo ocular en líquido</td><td>+5 a sabiduría antigua</td><td>3</td></tr><tr><td>17</td><td>Tuelan y Tuelash</td><td>Batallas y luchas</td><td>Dientes y mandíbula</td><td>+5 a combate cuerpo a cuerpo</td><td>3</td></tr><tr><td>18</td><td>Gyrsonnat</td><td>Ira</td><td>Pluma negra</td><td>+5 a Fuerza</td><td>4</td></tr><tr><td>19</td><td>Daeghar</td><td>Minas y lugares profundos</td><td>Clavícula</td><td>+5 a una salvación contra Miedo</td><td>3</td></tr><tr><td>20</td><td>Arevadah</td><td>Combate</td><td>Falanges</td><td>+5 a Resolución</td><td>4</td></tr></tbody></table><p>*La resonancia es el poder emitido por las reliquias. Muchos espíritus creen que pueden usar ese poder para trascender el plano mortal que los mantiene atrapados o regresar a una forma física. La resonancia de todas las reliquias que lleve un grupo se suma y se aplica al porcentaje de encontrarse con fantasmas y espíritus en ruinas.</p></div>"
+      },
+      "sort": 24000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.Q49XNz3Cq7yWCb0I"
+    },
+    {
+      "_id": "oIlOe6FTUn9ng29R",
+      "name": "Sueños",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><h3>Sueños de profecía</h3><p>Todos soñamos durante la noche. A veces pueden ser más que meras imágenes que revolotean por la mente reviviendo eventos de nuestra vida mundana. En ocasiones pueden ser sueños proféticos y dar respuestas a las preguntas incesantes de las mentes cansadas o revelar eventos futuros para darnos un vistazo de lo que está por venir.</p>\n<p>Un sueño profético puede estar cubierto de alegoría y misterio, o puede ser un mensaje muy claro. Puede que le lleve algo de esfuerzo al Maestresala, pero algunos grupos pueden disfrutar sueños muy simbólicos, mientras que a otros puede no parecerles tan bien resolver los acertijos oníricos.</p>\n<h3>Sueños de tentación</h3><p>Los demonios aman por encima de todo embaucar, tentar y erosionar poco a poco la bondad, pureza y cordura de la humanidad, a la que odian más que a nada. Los agentes de la Iglesia e incluso los ángeles tratan de ayudar donde y cuando pueden, pero la Divinidad no siempre dispone de todos su poder en el plano físico.</p>\n<p>Los demonios usan estos sueños como herramienta para introducirse poco a poco en la mente subconsciente y carcomer la fuerza interior del durmiente. Estos sueños son difíciles de distinguir de la vigilia y puede ocurrir que todo el grupo los comparta. Las fuerzas demoníacas usan los vicios de los durmientes contra el grupo: los tientan, los incitan y tratan de crear discordia entre compañeros. Con suerte se percatarán de que es solo un sueño, pero los más desafortunados a veces comienzan la condena de sus mismas almas, con una decisión necia tras otra en este mundo de mentiras.</p>\n<p>Mientras se experimenta un sueño, los personajes pueden hacer una salvación de Cordura si sospechan que están durmiendo.</p>\n<p>Normalmente el daño y otras reducciones de atributos no se trasladan a la vigilia, pero hay excepciones. El Pesar que se reciba soñando casi siempre se traslada.</p><blockquote class=\"pdr-lore\">Lejos al este, más allá de la Ruta del Demonio, y luego al norte, se hayan los zigurats de los príncipes de los demonios no muertos: vastas necrópolis que yacen bajo cielos siempre oscuros, ajándose, susurrando y tramando. ¿Cuánto tiempo han estado ahí? Demasiados ciclos para recordarlos. Otrora fue un orgulloso reino, pero cayó por la vanagloria de sus líderes y la soberbia de sus sabios, consejeros y magos, que abrieron puertas que debían permanecer cerradas. Los demonios acudieron y se mezclaron con la línea real. Se apoderaron de los cuerpos e invocaron a más de su ralea hasta que la nación al completo estaba formada por esclavos que se sacudían y gemían mientras marchaban a la guerra. Y aún perviven.</blockquote></div>"
+      },
+      "sort": 25000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.oIlOe6FTUn9ng29R"
+    },
+    {
+      "_id": "yh1I9K5HD7LFlrC9",
+      "name": "Mercenarios y otros empleados",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><p><strong>Paga:</strong> Se abona al comienzo de cada mes. Las tareas especialmente peligrosas, terroríficas o arduas exigen un extra.</p>\n<p><strong>Combate:</strong> Normalmente solo los mercenarios se unirán al combate.</p>\n<p><strong>Instinto:</strong> Se usa en lugar de varios atributos y salvaciones (salvo Fe y Resolución). Puede generarse con 3d5.</p>\n<p><strong>Heridas máximas:</strong> Los empleados solo tienen Heridas. Un impacto les causa una Herida.</p>\n<p><strong>Lealtad:</strong> Una salvación generada tirando 2d10+10 y que se usa cuando un empleado tiene que decidir entre lo que más le beneficia a él o a su contratante. La salvación de Lealtad puede aumentarse en 1 estableciendo lazos o amistad durante el descanso (tira en la tabla de trasfondo por cada uno), o en 1d5 si se les da una parte mayor del botín o si el empleador les salva la vida.</p>\n<p><strong>Motivación/Secreto:</strong> Esta tirada es opcional, pero añade algo de profundidad.</p>\n<p>Los empleados deberían ser controlados por el jugador que los contrató a menos que otro jugador haya perdido a su personaje. También se les puede convertir en un personaje de pleno derecho pasándolos por las tablas de generación de personaje para completarlos.</p>\n<p><em>En este sistema existe un tipo de actor «Empleado» con estos campos.</em></p></div>"
+      },
+      "sort": 26000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.yh1I9K5HD7LFlrC9"
+    },
+    {
+      "_id": "VcDaeLTajXjlZLXH",
+      "name": "Bocas del Infierno y encuentros",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><h3>Bocas del Infierno</h3><p>Las bocas del Infierno son principalmente una ruta entre los varios niveles del Infierno y el plano mortal. Hay leyes y propiedades a las que deben ceñirse:</p>\n<ul><li>Empiezan siendo pequeñas, pero crecen con el tiempo, permitiendo que pasen demonios más poderosos.</li><li>Los demonios solo pueden existir en cuerpos materiales a cierta distancia de una boca del Infierno (véase la tabla de niveles de poder de los demonios). Pueden ignorar esta limitación poseyendo a humanos.</li><li>Puede ser cualquier cosa: desde un objeto físico hasta una fisura, el cuerpo de una criatura viviente o un sueño.</li><li>Todas llevan a partes diferentes del Infierno y hay que viajar a través de distintas ilusiones para recorrerlas.</li><li>Todas están construidas de distintos materiales.</li><li>Para abrir algunas en ambas direcciones hace falta una llave de algún tipo.</li><li>Para cerrar algunas hace falta una acción o herramienta especial.</li></ul>\n<p>Las tablas «¿Qué mantiene la boca abierta?» y «¿Qué se ve en el interior?» están en el compendio de tablas.</p>\n<h3>Encuentros</h3><p>La cantidad de encuentros depende de la hora del día, la ubicación geográfica y el tipo de lugar. Si un resultado de la tabla está demasiado fuera de lugar, puedes sustituirlo por un encuentro que sea más lógico. El Maestresala no tiene que inyectar ningún supuesto realismo, a veces estos encuentros aleatorios acaban siendo enlazados en la «historia» por los jugadores. Estas son algunas pautas y tablas que puedes usar.</p>\n<p>Para generar un encuentro, tira 1d100 para ver el tipo de adversario. Ciertas cosas aumentarán las posibilidades de que ocurran encuentros, como la resonancia de las reliquias de los santos, que aumentan las posibilidades de atraer espíritus, o estar marcado, lo que aumenta las posibilidades de atraer demonios.</p>\n<p>Una vez se sabe el tipo de enemigo, añade modificadores a una tirada de 1d100 para saber las posibilidades de encuentro. Pon el encuentro fuera de alcance si el grupo puede ver a lo lejos; a tiro de arco si están rodeados de árboles, arbustos o edificios; o a tiro de piedra si los sorprenden.</p><table><thead><tr><th></th><th>Cavernas</th><th>Ruinas</th><th>Mazmorras</th><th>Ruinas consagradas</th><th>Boca del Infierno</th></tr></thead><tbody><tr><td>Animal</td><td>00-24</td><td>00-14</td><td>00-14</td><td>00-09</td><td>N/A</td></tr><tr><td>Bandido</td><td>25-54</td><td>15-45</td><td>15-25</td><td>10-24</td><td>00-04</td></tr><tr><td>Demonio</td><td>55-59</td><td>N/A</td><td>26-40</td><td>25-34</td><td>05-44</td></tr><tr><td>Espíritu</td><td>60-74</td><td>46-88</td><td>41-56</td><td>35-54</td><td>45-54</td></tr><tr><td>Soldado</td><td>75-79</td><td>N/A</td><td>57-68</td><td>55-69</td><td>55-89</td></tr><tr><td>No muerto</td><td>80-99</td><td>89-99</td><td>69-99</td><td>70-99</td><td>90-99</td></tr></tbody></table><table><thead><tr><th>¿Dónde?</th><th>Día</th><th>Noche</th><th>¿Qué?</th></tr></thead><tbody><tr><td>Ciudad</td><td>35 %</td><td>15 %</td><td>Gente vendiendo, viviendo, necesitando o robando</td></tr><tr><td>Camino</td><td>25 %</td><td>20 %</td><td>Viajeros + Cavernas (arriba)</td></tr><tr><td>Aldea</td><td>15 %</td><td>10 %</td><td>Gente viviendo vidas sencillas</td></tr><tr><td>Campos</td><td>15 %</td><td>20 %</td><td>Usa cavernas (arriba)</td></tr><tr><td>Territorios salvajes</td><td>30 %</td><td>30 %</td><td>Usa mazmorras (arriba)</td></tr></tbody></table><blockquote class=\"pdr-lore\">El Espanto es un desierto lleno de antiguas bocas del Infierno aún activas que permiten que se derrame su retorcida inmundicia. Se asume que muchas datan del ciclo V, el Ciclo de la Traición. La región fue antaño fértil y rica hasta que se crearon las bocas del Infierno. Los demonios llegaron y dejaron las tierras yermas. Ahora es un territorio de clima extraño donde el viento arrastra arena por doquier. Muchos estudian los augurios y piensan que se acerca la hora de reclamar el Espanto. Podrán repararse los fuertes, torres y destacamentos a lo largo de la Ruta del Demonio para así retomar el comercio con ciudades perdidas desde antiguo. El Gremio de Mercaderes está listo para apoyar a los caballeros de la Iglesia en esta empresa.</blockquote></div>"
+      },
+      "sort": 27000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.VcDaeLTajXjlZLXH"
+    },
+    {
+      "_id": "KnESQNUbysb7OGvF",
+      "name": "Bestiario: cómo usar las estadísticas",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><h3>Cómo usar las estadísticas de monstruos</h3>\n<p><strong>C</strong> = Combate, seguido del tipo de ataque y la cantidad de daño, y a veces un poder especial.</p>\n<p><strong>PA</strong> = Protección de Armadura, tanto gracias a defensas naturales como agilidad.</p>\n<p><strong>I</strong> = Instinto, un rasgo misceláneo usado para saber cuándo retirarse, etc.</p>\n<p><strong>H</strong> = Heridas, y el número entre paréntesis es la cantidad de Salud en cada Herida. Cuando pierden toda la Salud de una Herida, estas se reducen en uno. Si el monstruo pierde algo de la Salud, pero se retira, se habrá recuperado en el siguiente encuentro.</p>\n<p><strong>EE</strong> = Éxitos de Exorcismo necesarios para expulsar a un demonio de un huésped.</p>\n<h3>Demonios y sus poderes</h3><p>Los demonios son legión en cuanto a forma, fuerza y capacidades. Se han escrito tomos enteros sobre su aspecto, deseos y hábitos. Este es un resumen rápido.</p>\n<p><strong>Invulnerabilidad:</strong> A los demonios no se les puede herir con armas comunes, sino que deben mejorarse con reliquias sagradas, cintas de oración, inscripciones santificadas o metales especiales. También hay óleos y untos que pueden aplicárseles, pero solo durarán un combate.</p>\n<p><strong>Posesión:</strong> Todos los demonios son capaces de poseer personas, animales u objetos. Siempre intentarán controlarlo de la forma más profana para lograr el máximo efecto. Los demonios posesores son expertos y pueden poseer a varios objetos y seres vivos.</p>\n<p><strong>Viles cacofonías:</strong> Un ataque mental, físico y espiritual combinado en un único envite psíquico. Las viles cacofonías pueden hacer daño a la Salud, el Intelecto, la Resolución o incluso la Fe dependiendo de lo que se indique en la entrada del bestiario.</p>\n<h3>Niveles de poder</h3><p>La anarquía y el caos dominan por lo general en los Infiernos, pero hay una jerarquía que se puede emplear para indicar lo resistente que es un demonio y el número de poderes especiales que puede tener.</p>\n<p><strong>Demonio básico:</strong> Usa esta plantilla junto con la tabla de más abajo. C: 50 2d10 de daño PA: 3 I: 55 H: 3(20) EE: 2 y poderes.</p><table><thead><tr><th>Título</th><th>Nivel</th><th>Mejora de estadísticas*</th><th>Poderes**</th><th>Distancia***</th></tr></thead><tbody><tr><td>Vasallo</td><td>1</td><td>N/A</td><td>P, I</td><td>1,5 km</td></tr><tr><td>Soldado</td><td>2</td><td>C: 10 I: 10 PA: 1 EE: 1</td><td>P, I, VC</td><td>8 km</td></tr><tr><td>Senescal</td><td>3</td><td>1d10 de daño H: 1 EE: 1</td><td>P, I, VC, +1</td><td>16 km</td></tr><tr><td>Mariscal</td><td>4</td><td>C: 10 PA: 1 EE: 1</td><td>P, I, VC, +2</td><td>24 km</td></tr><tr><td>Duque</td><td>5</td><td>C: 10 1d10 de daño H: 1 EE: 1</td><td>P, I, VC, +3</td><td>40 km</td></tr><tr><td>Príncipe</td><td>6</td><td>I: 20 PA: 1 H: 1 EE: 1</td><td>P, I, VC, +4</td><td>56 km</td></tr><tr><td>Rey</td><td>7</td><td>C: 10 1d10 de daño PA: 1 H: 1 EE: 2</td><td>P, I, VC, +5</td><td>80 km</td></tr></tbody></table><p>*Los demonios van ganando de forma acumulativa todas estas estadísticas. **P=Posesión, I=Invulnerabilidad, VC=Vil Cacofonía. En el bestiario se citan algunos poderes, ¡pero deberías crear nuevos para que los demonios sigan siendo sorprendentes y peligrosos! ***La distancia a la que pueden alejarse de una boca del Infierno con forma corpórea.</p><h3>Señales físicas de posesión demoníaca</h3><table><thead><tr><th>1d10</th><th>Localización</th><th>Nueva</th><th>Progresando</th><th>Avanzada</th></tr></thead><tbody><tr><td>1</td><td>Ojos</td><td>Inyectados en sangre</td><td>Pupilas de cabra</td><td>Rezuman un líquido negro</td></tr><tr><td>2</td><td>Boca</td><td>Abierta como la de una rana</td><td>Estirándose como la de una serpiente</td><td>Imposiblemente amplia y llena de colmillos</td></tr><tr><td>3</td><td>Nariz</td><td>Larga, brillante</td><td>Alargada y ganchuda</td><td>Aplastada como la de un murciélago</td></tr><tr><td>4</td><td>Orejas</td><td>Apuntadas</td><td>Peludas</td><td>Enormes, con cuernos</td></tr><tr><td>5</td><td>Manos</td><td>Uñas gordas y afiladas</td><td>Manos ennegrecidas con forma de garra</td><td>Demasiadas falanges</td></tr><tr><td>6</td><td>Brazos</td><td>Articulación adicional</td><td>Escamado como la pata de un ave</td><td>Prensil y tentaculado</td></tr><tr><td>7</td><td>Pies</td><td>Dedos abiertos y uñas duras</td><td>Arco del pie alargado</td><td>Pezuña partida</td></tr><tr><td>8</td><td>Piernas</td><td>Articulaciones que se doblan de forma antinatural</td><td>Longitud extraña</td><td>Escamadas como un lagarto</td></tr><tr><td>9</td><td>Pecho</td><td>Repleto de llagas supurantes</td><td>Retorcido y abultado</td><td>Piel repleta de cortezas y quemada</td></tr><tr><td>10</td><td>Espalda</td><td>Pelo grueso crece a parches</td><td>Espinas protuberantes</td><td>Alas de murciélago</td></tr></tbody></table><p>Los poderes demoníacos están en el compendio «Poderes demoníacos».</p></div>"
+      },
+      "sort": 28000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!Y6Zom2tmDtELbPwg.KnESQNUbysb7OGvF"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "categories": [],
+  "_key": "!journal!Y6Zom2tmDtELbPwg"
+}

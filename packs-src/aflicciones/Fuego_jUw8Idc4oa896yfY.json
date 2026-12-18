@@ -1,0 +1,68 @@
+{
+  "_id": "jUw8Idc4oa896yfY",
+  "name": "Fuego",
+  "type": "afliccion",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "tipo": "estado",
+    "gravedad": "",
+    "efecto": "1d10 de daño por asalto hasta que se extinga.",
+    "duracion": "",
+    "activa": true,
+    "desventajas": [],
+    "criticosAPifias": false,
+    "desesperacionConD": false,
+    "descripcion": "<ul><li>1d10 de daño por asalto hasta que se extinga.</li></ul>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "danoPropio",
+        "etiqueta": "Arder este asalto: 1d10",
+        "formula": "1d10",
+        "clave": "fuego",
+        "nombre": "",
+        "texto": "",
+        "objetivo": "propio",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "spTqj5WpGRhsd7MS",
+  "sort": 9,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!jUw8Idc4oa896yfY"
+}

@@ -1,0 +1,83 @@
+{
+  "_id": "YpjgsSRWnpdPYs2w",
+  "name": "Tabla de muerte",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "Si un resultado requiere una tirada de muerte, se tira 1d10 en secreto. Cuando un aliado pase un asalto atendiendo al herido, el resultado puede ser revelado y aplicado a la tabla de muerte.",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "VIa26PVdlYsyvgW9",
+      "type": "text",
+      "name": "",
+      "description": "Recuperas la consciencia en 2d10 minutos.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!YpjgsSRWnpdPYs2w.VIa26PVdlYsyvgW9"
+    },
+    {
+      "_id": "cVXelYnkQo8dfuyI",
+      "type": "text",
+      "name": "",
+      "description": "Haz una salvación de Cuerpo. Crítico: recuperas la consciencia en 1d10 minutos; tu Salud máxima se reduce en 1 permanentemente. Éxito: recuperas la consciencia en 2d10 minutos; tu Salud máxima se reduce en 1d5 permanentemente. Fallo: morirás en 1d5 asaltos si no te ayudan. Pifia: sangrientos estertores de muerte.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!YpjgsSRWnpdPYs2w.cVXelYnkQo8dfuyI"
+    },
+    {
+      "_id": "CTpSpHxvZP2Gk6iB",
+      "type": "text",
+      "name": "",
+      "description": "Sangrientos estertores de muerte.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!YpjgsSRWnpdPYs2w.CTpSpHxvZP2Gk6iB"
+    }
+  ],
+  "folder": "MBrUflXxNcCH01r4",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!YpjgsSRWnpdPYs2w"
+}

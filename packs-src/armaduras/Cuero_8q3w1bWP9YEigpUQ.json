@@ -1,0 +1,48 @@
+{
+  "_id": "8q3w1bWP9YEigpUQ",
+  "name": "Cuero",
+  "type": "armadura",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "pa": {
+      "value": 3,
+      "max": 3
+    },
+    "coste": "65",
+    "especial": "",
+    "escudo": false,
+    "equipada": false,
+    "origen": "basico",
+    "descripcion": "<p><strong>Protección de Armadura:</strong> 3 · <strong>Coste:</strong> 65</p><p>N/A</p><p><em>Cada golpe exitoso reduce la PA de la armadura en 1 a menos que la descripción del arma especifique otra cosa. La armadura con 0 PA no otorga protección hasta que se repare.</em></p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 1,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!8q3w1bWP9YEigpUQ"
+}

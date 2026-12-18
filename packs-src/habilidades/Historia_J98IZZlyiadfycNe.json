@@ -1,0 +1,26 @@
+{
+  "_id": "J98IZZlyiadfycNe",
+  "name": "Historia",
+  "type": "habilidad",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "nivel": "oficial",
+    "docta": false,
+    "segmentos": 0,
+    "origen": "basico",
+    "descripcion": "<p>Un conocimiento más profundo de los hechos históricos y las gentes de un área mayor.</p>"
+  },
+  "effects": [],
+  "folder": "i0eXne6GWejJdifv",
+  "sort": 2,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!J98IZZlyiadfycNe"
+}

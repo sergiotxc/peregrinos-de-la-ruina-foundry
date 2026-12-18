@@ -1,0 +1,20 @@
+{
+  "_id": "cPGeUgIYxOWtaEOQ",
+  "name": "Tabla de Heridas (perforante)",
+  "type": "script",
+  "command": "game.peregrinos.tablaHeridas(\"perforante\", \"1d10\");",
+  "img": "icons/svg/blood.svg",
+  "scope": "global",
+  "folder": null,
+  "sort": 12,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!macros!cPGeUgIYxOWtaEOQ"
+}

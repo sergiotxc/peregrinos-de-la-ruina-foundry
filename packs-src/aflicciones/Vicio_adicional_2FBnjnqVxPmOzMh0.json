@@ -1,0 +1,47 @@
+{
+  "_id": "2FBnjnqVxPmOzMh0",
+  "name": "Vicio adicional",
+  "type": "afliccion",
+  "img": "icons/svg/terror.svg",
+  "system": {
+    "tipo": "desesperacion",
+    "gravedad": "",
+    "efecto": "Tira en la tabla de vicios y recibes uno nuevo que no tuvieras ya.*",
+    "duracion": "",
+    "activa": true,
+    "desventajas": [],
+    "criticosAPifias": false,
+    "desesperacionConD": false,
+    "descripcion": "<p><strong>17. Vicio adicional:</strong> Tira en la tabla de vicios y recibes uno nuevo que no tuvieras ya.*</p><p><em>*Se cura estando convaleciente y usando el tratamiento que tenga más sentido (consulta «Curación y convalecencia» en las reglas).</em></p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "lPrbgJv9NqQQggWc",
+  "sort": 17,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!2FBnjnqVxPmOzMh0"
+}

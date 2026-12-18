@@ -1,0 +1,56 @@
+{
+  "_id": "2AD9reh33b82aGO3",
+  "name": "Hipotermia",
+  "type": "afliccion",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "tipo": "estado",
+    "gravedad": "",
+    "efecto": "3 horas en temperaturas de menos de 0 °C sin ropa adecuada, cobijo o un fuego.  Las tiradas de atributo y salvaciones tienen (D) salvo Fe y Resolución.  Los viajeros que sufran de hipotermia reciben u",
+    "duracion": "",
+    "activa": true,
+    "desventajas": [
+      "fuerza",
+      "agilidad",
+      "intelecto",
+      "combate",
+      "presencia",
+      "cuerpo",
+      "miedo",
+      "cordura"
+    ],
+    "criticosAPifias": false,
+    "desesperacionConD": false,
+    "descripcion": "<ul><li>3 horas en temperaturas de menos de 0 °C sin ropa adecuada, cobijo o un fuego.</li><li>Las tiradas de atributo y salvaciones tienen (D) salvo Fe y Resolución.</li><li>Los viajeros que sufran de hipotermia reciben una Herida cada hora hasta que encuentren refugio y provisiones, o mueran.</li></ul>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "spTqj5WpGRhsd7MS",
+  "sort": 3,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!2AD9reh33b82aGO3"
+}

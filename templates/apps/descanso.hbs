@@ -1,0 +1,62 @@
+<div class="pdr-descanso-cuerpo">
+  <p class="pdr-estado-descanso">Salud {{system.salud.value}}/{{system.salud.max}} · Pesar {{system.pesar.value}} (mín. {{system.pesar.min}}) · PX {{system.px}} · Fatiga {{system.fatiga}} · Resolución {{system.resolucion.value}} · Fe {{system.fe.value}}</p>
+
+  {{#unless hayDescanso}}
+  <p class="pdr-aviso">No hay ningún descanso en curso. Lo empieza el Maestresala desde el visor (botón «Descanso»){{#if esGM}} o desde aquí, solo para este personaje{{/if}}.</p>
+  {{#if esGM}}<a class="pdr-boton" data-action="empezar"><i class="fa-solid fa-campground"></i> Empezar descanso para {{actor.name}}</a>{{/if}}
+  {{else}}{{#unless dentro}}
+  <p class="pdr-aviso">{{actor.name}} no participa en el descanso en curso.</p>
+  {{else}}
+  <p class="pdr-pista">Acciones en este descanso: {{#if acciones.length}}{{#each acciones}}{{this}}{{#unless @last}}; {{/unless}}{{/each}}{{else}}ninguna todavía{{/if}}. Dormir no cuenta como acción. Toda tirada fallida suma 1 de Pesar.</p>
+
+  <fieldset><legend>Recuperar salud</legend>
+    <label>Bloques de 6 horas de sueño <input type="number" name="bloques" value="1" min="1"></label>
+    <label class="check"><input type="checkbox" name="ideal" checked> Condiciones ideales (si no, salvación de Cuerpo para que la curación tenga éxito)</label>
+    <label>Le cuida (+1d5) <select name="cuidador"><option value="">Nadie</option>{{#each cuidadores}}<option value="{{id}}">{{nombre}} ({{habs}})</option>{{/each}}</select></label>
+    <a class="pdr-boton" data-action="dormir"><i class="fa-solid fa-bed"></i> Dormir</a>
+  </fieldset>
+
+  <fieldset><legend>Reducir Pesar (cada punto reducido se convierte en 1 PX)</legend>
+    {{#if bloqueo.pesar}}<p class="pdr-aviso">{{bloqueo.pesar}}</p>{{else}}
+    <select name="actividad">{{#each actividades}}<option>{{this}}</option>{{/each}}</select>
+    <div class="pdr-descanso-participantes"><span>Implicados (pierden el Pesar si la tirada tiene éxito):</span>
+      <label class="check"><input type="checkbox" checked disabled> {{actor.name}}</label>
+      {{#each companeros}}<label class="check"><input type="checkbox" name="participante" value="{{id}}" checked> {{nombre}}</label>{{/each}}
+    </div>
+    <label class="check"><input type="checkbox" name="sinTirada"> Sin tirada (no se aplica ninguna habilidad)</label>
+    <a class="pdr-boton" data-action="pesar"><i class="fa-solid fa-mug-hot"></i> Reducir Pesar</a>
+    {{/if}}
+  </fieldset>
+
+  <fieldset><legend>Mejorar Resolución o Fe</legend>
+    <p class="pdr-pista">Solo si ignoras todas las demás acciones de descanso. Tirada de atributo a elección: +1 (+2 con crítico, −1 con pifia).</p>
+    {{#if bloqueo.resolucion}}<p class="pdr-aviso">{{bloqueo.resolucion}}</p>{{else}}
+    <a class="pdr-boton" data-action="resolucion"><i class="fa-solid fa-fist-raised"></i> Mejorar Resolución</a>
+    <label class="check"><input type="checkbox" name="lugarSagrado"> Estamos en una abadía, santuario, capilla u otro lugar sagrado</label>
+    <a class="pdr-boton" data-action="fe"><i class="fa-solid fa-cross"></i> Mejorar Fe</a>
+    {{/if}}
+  </fieldset>
+
+  <fieldset><legend>Reparar equipo</legend>
+    {{#if bloqueo.reparar}}<p class="pdr-aviso">{{bloqueo.reparar}}</p>{{else}}
+    {{#if habReparar}}<p class="pdr-pista">Habilidad de artesanía: {{habReparar}}.</p>{{else}}<p class="pdr-aviso">Hace falta una habilidad de artesanía apropiada (herrería, metalurgia, artesanía, manitas o construcción).</p>{{/if}}
+    {{#if armaduras.length}}
+    <select name="armadura">{{#each armaduras}}<option value="{{id}}">{{name}} ({{system.pa.value}}/{{system.pa.max}})</option>{{/each}}</select>
+    <label class="check"><input type="checkbox" name="idealReparar" checked> Condiciones ideales: herramientas, forja, banco de trabajo (sin tirada)</label>
+    <a class="pdr-boton" data-action="reparar"><i class="fa-solid fa-hammer"></i> Reparar (1d5 PA)</a>
+    {{else}}<p class="pdr-pista">No hay armaduras dañadas.</p>{{/if}}
+    {{/if}}
+  </fieldset>
+
+  <fieldset><legend>Lazos y amistad</legend>
+    {{#if bloqueo.lazos}}<p class="pdr-aviso">{{bloqueo.lazos}}</p>{{else}}
+    <label>Con quién <input type="text" name="lazosCon" placeholder="Un compañero o un PNJ"></label>
+    <a class="pdr-boton" data-action="lazos"><i class="fa-solid fa-handshake"></i> Tirada de Presencia</a>
+    {{/if}}
+  </fieldset>
+
+  <fieldset><legend>Fatiga</legend>
+    <a class="pdr-boton" data-action="fatiga"><i class="fa-solid fa-sun"></i> Día de descanso completo (−1 fatiga)</a>
+  </fieldset>
+  {{/unless}}{{/unless}}
+</div>

@@ -1,0 +1,66 @@
+{
+  "_id": "Xh0x0ABsTcSCnGds",
+  "name": "Vendas",
+  "type": "equipo",
+  "img": "icons/svg/regen.svg",
+  "system": {
+    "categoria": "general",
+    "cantidad": 1,
+    "coste": "—",
+    "efecto": "Permiten detener el sangrado con una tirada de Primeros auxilios.",
+    "caracteristica": "",
+    "origen": "basico",
+    "descripcion": "<p><strong>Efecto:</strong> Permiten detener el sangrado con una tirada de Primeros auxilios.</p><p><strong>Coste:</strong> —</p>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "sangrado",
+        "etiqueta": "",
+        "formula": "detener",
+        "clave": "",
+        "nombre": "",
+        "texto": "",
+        "objetivo": "objetivos",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 3,
+      "max": 3
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "agilidad",
+      "habilidad": "Primeros auxilios",
+      "umbral": 0,
+      "etiqueta": "Primeros auxilios"
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!Xh0x0ABsTcSCnGds"
+}

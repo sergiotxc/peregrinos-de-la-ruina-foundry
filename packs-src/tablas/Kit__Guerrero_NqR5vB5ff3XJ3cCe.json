@@ -1,0 +1,123 @@
+{
+  "_id": "NqR5vB5ff3XJ3cCe",
+  "name": "Kit: Guerrero",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d5",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "kDzqyTSnVZYuAP5A",
+      "type": "text",
+      "name": "",
+      "description": "Espada (1d10), escudo (PA 1), armadura de cuero (PA 3), odre, mirrosh (1)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!NqR5vB5ff3XJ3cCe.kDzqyTSnVZYuAP5A"
+    },
+    {
+      "_id": "lkQ22xd9mBtTFfyZ",
+      "type": "text",
+      "name": "",
+      "description": "Arco largo (1d10), armadura de cuero (PA 3), vendas (3), daga (1d5), mochila",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!NqR5vB5ff3XJ3cCe.lkQ22xd9mBtTFfyZ"
+    },
+    {
+      "_id": "UVMOVYlNUFwjc1eK",
+      "type": "text",
+      "name": "",
+      "description": "Lanza (1d5), honda (1d5), cota de malla (PA 5), capa encerada (1), libro andrajoso",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!NqR5vB5ff3XJ3cCe.UVMOVYlNUFwjc1eK"
+    },
+    {
+      "_id": "0B8nzZ9OJ2IIwXWE",
+      "type": "text",
+      "name": "",
+      "description": "Hacha de batalla (1d10), cota de malla (PA 5), capa encerada (1), antorchas (2), anillo de plata",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!NqR5vB5ff3XJ3cCe.0B8nzZ9OJ2IIwXWE"
+    },
+    {
+      "_id": "XMYG4k4P71l0seJ1",
+      "type": "text",
+      "name": "",
+      "description": "Maza (1d10), armadura de cuero (PA 3), escudo (PA 1), relicario (simple)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!NqR5vB5ff3XJ3cCe.XMYG4k4P71l0seJ1"
+    }
+  ],
+  "folder": "pdoPGk60OMAUEq2H",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!NqR5vB5ff3XJ3cCe"
+}

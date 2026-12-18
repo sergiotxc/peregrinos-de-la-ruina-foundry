@@ -1,0 +1,58 @@
+{
+  "_id": "DxqpdH0dXfoePyhY",
+  "name": "Guerrero",
+  "type": "clase",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "bonos": {
+      "combate": 20,
+      "cuerpo": 10,
+      "miedo": 20
+    },
+    "libre": -10,
+    "heridas": 1,
+    "textoBonos": [
+      "+20 a Combate",
+      "-10 a un atributo de su elección",
+      "+10 a Cuerpo",
+      "+20 a Miedo",
+      "+1 Herida"
+    ],
+    "iniciales": "Entrenamiento marcial o Tiro con arco",
+    "inicialesOpciones": [
+      [
+        "Entrenamiento con armas",
+        "Tiro con arco"
+      ]
+    ],
+    "extra": "3 habilidades más a su elección a nivel aprendiz",
+    "monedas": "1d10*10",
+    "monedasTexto": "1d10 x 10",
+    "tituloPorQue": "¿Por qué cambiaste de oficio?",
+    "porQue": [
+      "Encontraste armas y armadura en un cadáver y te las quedaste.",
+      "Se convirtió en tu sueño tras oír demasiados cuentos de gloria.",
+      "Siempre quisiste pelear y se te daba bastante bien.",
+      "Necesitabas vengar el asesinato de un ser querido. ¿Quién fue?",
+      "Te reclutaron."
+    ],
+    "kit": "Guerrero",
+    "nota": "",
+    "origen": "basico",
+    "pagina": "6",
+    "descripcion": "<p>Estos estoicos guerreros están entrenados para combatir, ya sea formalmente o por necesidad, y pueden centrarse en el combate cerrado o la lucha a distancia.</p><p>Suman los siguientes bonificadores a sus atributos y salvaciones:</p><ul><li>+20 a Combate</li><li>-10 a un atributo de su elección</li><li>+10 a Cuerpo</li><li>+20 a Miedo</li><li>+1 Herida</li></ul><p><strong>Habilidades iniciales:</strong> Entrenamiento marcial o Tiro con arco</p><p><strong>Habilidades extra:</strong> 3 habilidades más a su elección a nivel aprendiz</p><p><strong>Monedas iniciales:</strong> 1d10 x 10</p><h3>¿Por qué cambiaste de oficio?</h3><table><thead><tr><th>1d5</th><th>¿Por qué cambiaste de oficio?</th></tr></thead><tbody><tr><td>1</td><td>Encontraste armas y armadura en un cadáver y te las quedaste.</td></tr><tr><td>2</td><td>Se convirtió en tu sueño tras oír demasiados cuentos de gloria.</td></tr><tr><td>3</td><td>Siempre quisiste pelear y se te daba bastante bien.</td></tr><tr><td>4</td><td>Necesitabas vengar el asesinato de un ser querido. ¿Quién fue?</td></tr><tr><td>5</td><td>Te reclutaron.</td></tr></tbody></table>"
+  },
+  "effects": [],
+  "folder": "wZ5Lygaj3pf0wdv2",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!DxqpdH0dXfoePyhY"
+}

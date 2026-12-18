@@ -1,0 +1,223 @@
+{
+  "_id": "p2TMccAdnPPOBqO3",
+  "name": "Heridas: Cortante",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "Recibir una Herida: 1d10 en la columna del tipo de daño. Golpe crítico: 1d5. La gravedad y el resultado del d10 pueden usarse como una pauta aproximada de cuántas semanas de recuperación hacen falta. Consulta «Curación y convalecencia» en las reglas.",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "549wPUliaRnmUWdU",
+      "type": "text",
+      "name": "",
+      "description": "<strong>N/A:</strong> La sangre resbala: se te caen los objetos de las manos.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!p2TMccAdnPPOBqO3.549wPUliaRnmUWdU"
+    },
+    {
+      "_id": "9V3nIZZsiCEZaXeM",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Menor:</strong> Cegado por la sangre: (D) en combate hasta limpiarse.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!p2TMccAdnPPOBqO3.9V3nIZZsiCEZaXeM"
+    },
+    {
+      "_id": "ECsk2B9F0QFvil9X",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Menor:</strong> Laceración: sangrado (1).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!p2TMccAdnPPOBqO3.ECsk2B9F0QFvil9X"
+    },
+    {
+      "_id": "fvIOWl0U9C2wbhNh",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Menor:</strong> Laceración: sangrado (2).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!p2TMccAdnPPOBqO3.fvIOWl0U9C2wbhNh"
+    },
+    {
+      "_id": "G8TMGFBzlnEjlW3o",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mayor:</strong> Laceración: sangrado (2).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!p2TMccAdnPPOBqO3.G8TMGFBzlnEjlW3o"
+    },
+    {
+      "_id": "oRmVNMpF2srs95QK",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mayor:</strong> Mano o pie cercenado: sangrado (3).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!p2TMccAdnPPOBqO3.oRmVNMpF2srs95QK"
+    },
+    {
+      "_id": "jEMO4gknkVUHFmGR",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mayor:</strong> Laceración y fractura: sangrado (4).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!p2TMccAdnPPOBqO3.jEMO4gknkVUHFmGR"
+    },
+    {
+      "_id": "v7u8nEEvD1QXByLy",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Letal (tirada de muerte en 1d10 minutos):</strong> Extremidad cercenada: sangrado (5).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!p2TMccAdnPPOBqO3.v7u8nEEvD1QXByLy"
+    },
+    {
+      "_id": "6ZMI0K23UTa7Q7GY",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Letal (tirada de muerte en 1d10 minutos):</strong> Laceración arterial: sangrado (6).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!p2TMccAdnPPOBqO3.6ZMI0K23UTa7Q7GY"
+    },
+    {
+      "_id": "X1qRVZvq1W8SZaJt",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mortal (tirada de muerte):</strong> Laceración en pecho o cabeza.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!p2TMccAdnPPOBqO3.X1qRVZvq1W8SZaJt"
+    }
+  ],
+  "folder": "DgfxkZmPQ4UJYyCP",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!p2TMccAdnPPOBqO3"
+}

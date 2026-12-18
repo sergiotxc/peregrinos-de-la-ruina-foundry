@@ -1,0 +1,223 @@
+{
+  "_id": "3c6iUgE5IwQvFY4S",
+  "name": "Aguafiestas: ansia",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "H9cn3y0GtZR0vWR6",
+      "type": "text",
+      "name": "",
+      "description": "Sangre",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!3c6iUgE5IwQvFY4S.H9cn3y0GtZR0vWR6"
+    },
+    {
+      "_id": "GkwGJP4Oxm4KimQD",
+      "type": "text",
+      "name": "",
+      "description": "Bichos y gusanos",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!3c6iUgE5IwQvFY4S.GkwGJP4Oxm4KimQD"
+    },
+    {
+      "_id": "p8RNf0upGINISNZN",
+      "type": "text",
+      "name": "",
+      "description": "Tiza y tierra",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!3c6iUgE5IwQvFY4S.p8RNf0upGINISNZN"
+    },
+    {
+      "_id": "V0uypiUtOhjfoHmw",
+      "type": "text",
+      "name": "",
+      "description": "Heces y orina",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!3c6iUgE5IwQvFY4S.V0uypiUtOhjfoHmw"
+    },
+    {
+      "_id": "pKs0fie1gSB297Xm",
+      "type": "text",
+      "name": "",
+      "description": "Uñas de manos y pies",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!3c6iUgE5IwQvFY4S.pKs0fie1gSB297Xm"
+    },
+    {
+      "_id": "9dUYHM9rWIyavhWe",
+      "type": "text",
+      "name": "",
+      "description": "Carne",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!3c6iUgE5IwQvFY4S.9dUYHM9rWIyavhWe"
+    },
+    {
+      "_id": "OvYJfdUIPVdw4nAM",
+      "type": "text",
+      "name": "",
+      "description": "Pelo y pelaje",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!3c6iUgE5IwQvFY4S.OvYJfdUIPVdw4nAM"
+    },
+    {
+      "_id": "XBMCg2hZZh4tpZsL",
+      "type": "text",
+      "name": "",
+      "description": "Papel",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!3c6iUgE5IwQvFY4S.XBMCg2hZZh4tpZsL"
+    },
+    {
+      "_id": "mVgHsv1SovUju6wv",
+      "type": "text",
+      "name": "",
+      "description": "Metales preciosos",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!3c6iUgE5IwQvFY4S.mVgHsv1SovUju6wv"
+    },
+    {
+      "_id": "hInIJy2UemX2oNXs",
+      "type": "text",
+      "name": "",
+      "description": "Reliquias",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!3c6iUgE5IwQvFY4S.hInIJy2UemX2oNXs"
+    }
+  ],
+  "folder": "tC09hQ8dJHRS6qGi",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!3c6iUgE5IwQvFY4S"
+}

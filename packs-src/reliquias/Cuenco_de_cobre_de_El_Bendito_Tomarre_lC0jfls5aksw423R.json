@@ -1,0 +1,54 @@
+{
+  "_id": "lC0jfls5aksw423R",
+  "name": "Cuenco de cobre de El Bendito Tomarre",
+  "type": "reliquia",
+  "img": "icons/svg/holy-shield.svg",
+  "system": {
+    "santo": "El Bendito Tomarre",
+    "patronazgo": "Sacrificio y humildad",
+    "poder": "+5 a Fe",
+    "resonancia": 4,
+    "descripcion": "<p><strong>Santo:</strong> El Bendito Tomarre · <strong>Patronazgo:</strong> Sacrificio y humildad</p><p><strong>Reliquia:</strong> Cuenco de cobre · <strong>Poder:</strong> +5 a Fe · <strong>Resonancia:</strong> 4</p><p><em>La resonancia es el poder emitido por las reliquias. Muchos espíritus creen que pueden usar ese poder para trascender el plano mortal que los mantiene atrapados o regresar a una forma física. La resonancia de todas las reliquias que lleve un grupo se suma y se aplica al porcentaje de encontrarse con fantasmas y espíritus en ruinas.</em></p>",
+    "mods": [
+      {
+        "clave": "fe",
+        "valor": 5,
+        "modo": "bono",
+        "habilidad": "",
+        "condicion": "",
+        "soloCuerpo": false,
+        "danoDemonios": "",
+        "hiereDemonios": false
+      }
+    ],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 10,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!lC0jfls5aksw423R"
+}

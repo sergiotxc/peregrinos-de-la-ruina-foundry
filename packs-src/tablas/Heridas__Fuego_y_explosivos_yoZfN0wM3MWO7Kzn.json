@@ -1,0 +1,223 @@
+{
+  "_id": "yoZfN0wM3MWO7Kzn",
+  "name": "Heridas: Fuego y explosivos",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "Recibir una Herida: 1d10 en la columna del tipo de daño. Golpe crítico: 1d5. La gravedad y el resultado del d10 pueden usarse como una pauta aproximada de cuántas semanas de recuperación hacen falta. Consulta «Curación y convalecencia» en las reglas.",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "6AApLN8TIQ18Ahfi",
+      "type": "text",
+      "name": "",
+      "description": "<strong>N/A:</strong> Derribado.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!yoZfN0wM3MWO7Kzn.6AApLN8TIQ18Ahfi"
+    },
+    {
+      "_id": "f7w3TXeCYcA4wiSF",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Menor:</strong> Quemadura de 1.er grado: +1 Pesar.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!yoZfN0wM3MWO7Kzn.f7w3TXeCYcA4wiSF"
+    },
+    {
+      "_id": "zcP4NUql6JMqIGo3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Menor:</strong> Quemadura de 2.º grado: +2 Pesar.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!yoZfN0wM3MWO7Kzn.zcP4NUql6JMqIGo3"
+    },
+    {
+      "_id": "xee0QQTNCPGLvxUH",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Menor:</strong> Quemadura de 2.º grado en extremidad: (D) al usarlo 1d5 días.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!yoZfN0wM3MWO7Kzn.xee0QQTNCPGLvxUH"
+    },
+    {
+      "_id": "S0Fffy7WhZSMpxkl",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mayor:</strong> Quemadura de 3.er grado del 25 %: (D) a todas las tiradas de Cuerpo y Agilidad hasta curarte.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!yoZfN0wM3MWO7Kzn.S0Fffy7WhZSMpxkl"
+    },
+    {
+      "_id": "RPf3nc7AG02CtgWp",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mayor:</strong> Quemadura de 3.er grado del 50 %: (D) a las acciones físicas hasta curarte.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!yoZfN0wM3MWO7Kzn.RPf3nc7AG02CtgWp"
+    },
+    {
+      "_id": "RA3JsDsXw3uYcRM7",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mayor:</strong> Quemadura de 3.er grado del 75 %: (D) a las acciones físicas hasta curarte.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!yoZfN0wM3MWO7Kzn.RA3JsDsXw3uYcRM7"
+    },
+    {
+      "_id": "dh7SeWcCfNcadNjX",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Letal (tirada de muerte en 1d10 minutos):</strong> En llamas: 2d10.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!yoZfN0wM3MWO7Kzn.dh7SeWcCfNcadNjX"
+    },
+    {
+      "_id": "JWiLZeyUnw4gKgXZ",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Letal (tirada de muerte en 1d10 minutos):</strong> En llamas: 3d10.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!yoZfN0wM3MWO7Kzn.JWiLZeyUnw4gKgXZ"
+    },
+    {
+      "_id": "rNi2IRpak1bs3JRK",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mortal (tirada de muerte):</strong> Quemaduras de 3.er grado en 100 %.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!yoZfN0wM3MWO7Kzn.rNi2IRpak1bs3JRK"
+    }
+  ],
+  "folder": "DgfxkZmPQ4UJYyCP",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!yoZfN0wM3MWO7Kzn"
+}

@@ -1,0 +1,65 @@
+{
+  "_id": "s9IzibB5ci49d7JH",
+  "name": "Runas de repudio",
+  "type": "tatuaje",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "efecto": "Vuelve a tirar un resultado de posesión una vez por día.",
+    "coste": "350",
+    "sesiones": 1,
+    "apariencia": "Una red de runas conectadas por líneas geométricas.",
+    "origen": "basico",
+    "descripcion": "<p><strong>Efecto:</strong> Vuelve a tirar un resultado de posesión una vez por día.</p><p><strong>Coste:</strong> 350 por sesión · <strong>Sesiones:</strong> 1</p><p><strong>Apariencia:</strong> Una red de runas conectadas por líneas geométricas.</p><p><em>Hay tatuadores en las grandes ciudades que hacen un buen negocio poniendo arte en la piel. Sin embargo, hay pocos artistas que conozcan el secreto de los tatuajes de poder. Los poderes de los tatuajes del mismo tipo no se acumulan. «Llamada a las huestes» otorgará el bonificador a la invocación a un ángel diferente por cada tatuaje. Si un tatuaje lleva varias sesiones, el precio se aplica a cada sesión (por ejemplo, «Aproximación diferida» costará en total 1000 monedas).</em></p>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "nota",
+        "etiqueta": "Usar: volver a tirar un resultado de posesión",
+        "formula": "",
+        "clave": "",
+        "nombre": "",
+        "texto": "Vuelve a tirar el resultado de posesión (una vez al día).",
+        "objetivo": "propio",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": true,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 6,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!s9IzibB5ci49d7JH"
+}

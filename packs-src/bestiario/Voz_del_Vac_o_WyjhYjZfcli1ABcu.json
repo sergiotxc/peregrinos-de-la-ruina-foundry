@@ -1,0 +1,215 @@
+{
+  "_id": "WyjhYjZfcli1ABcu",
+  "name": "Voz del Vacío",
+  "type": "criatura",
+  "img": "icons/svg/skull.svg",
+  "folder": "5wT3tVmG6CcMzcox",
+  "sort": 79,
+  "system": {
+    "grupo": "Juramentados del Vicio",
+    "combate": 80,
+    "instinto": 50,
+    "pa": {
+      "value": 5,
+      "max": 5
+    },
+    "heridas": {
+      "value": 0,
+      "max": 3
+    },
+    "salud": {
+      "value": 15,
+      "max": 15
+    },
+    "ee": {
+      "value": 0,
+      "max": 0
+    },
+    "nivelDemonio": 0,
+    "feEspectadores": 0,
+    "heridasExtra": "",
+    "pagina": "CC 29",
+    "origen": "chain",
+    "descripcion": "<p class=\"pdr-stat\"><strong>C: 80 · PA: 5 · I: 50 · H: 3(15)</strong></p><p><em>Caballeros vencidos por la tentación. Bandidos que se revuelcan en el libertinaje. Mercenarios que han vendido su alma además de su espada… Estos hombres y mujeres de armas han sucumbido a su vicio y han jurado sus vidas y almas al servicio de su pecado.</em></p><p><strong>Vicio:</strong> Blasfemia</p><p>El látigo de este juramentado se mueve con una inquietante consciencia propia, retorciéndose y contorsionándose en su mano. Aunque la Voz del Vacío siente un placer perverso al pronunciar blasfemias, su objetivo final es mucho más oscuro: obligar a otros a maldecir a Arevadah. Cada golpe se asesta con precisión, pensado para quebrar la fe de su víctima hasta que de sus labios escapen palabras amargas.</p><blockquote>La Congregación de los Desollados es la historia de un sacerdote caído que se convirtió en uno de los juramentados. Como Voz del Vacío, fue corrompiendo poco a poco a su congregación: primero susurrando, sembrando una palabra blasfema aquí y allá, y finalmente convocándolos con un repique de campanas a altas horas de la noche. Su congregación acudió a la llamada y se sentó en los bancos. Sus esbirros demoníacos mantuvieron cerradas las puertas mientras él empezaba a predicar y a azotar, gritando y golpeando, exigiendo blasfemias sin fin con cada horrible latigazo hasta que a su rebaño le arrancaron por completo la piel del cuerpo. Él y sus esbirros demoníacos retozaron entonces en los pasillos de piel y sangre mientras la gente agonizaba. Si oyes las campanas a altas horas de la noche, ¡no acudas a su llamada!</blockquote><p><strong>Ataques:</strong> Látigo 1d5</p><p><strong>Palabra maldita:</strong> El Maestresala elige en secreto una palabra cualquiera y la anota. Durante el combate, cada vez que un jugador pronuncia esa palabra en voz alta (dentro o fuera del personaje), la Voz del Vacío juega un turno inmediatamente y ataca a ese PJ.</p><p><strong>Palabra segura:</strong> Durante el turno o el ataque de la Voz del Vacío, si un jugador jura o dice algo blasfemo (dentro o fuera del personaje), la Voz del Vacío no atacará a su PJ.</p><p><em>Fuente: Chain Censer #1 (traducción).</em></p>",
+    "demonio": false
+  },
+  "items": [
+    {
+      "_id": "RKgGDfAStdma92Pl",
+      "name": "Látigo",
+      "type": "ataque",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "tirada": "combate",
+        "modo": "",
+        "herida": "cortante",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "1d5",
+        "especial": "",
+        "descripcion": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!WyjhYjZfcli1ABcu.RKgGDfAStdma92Pl"
+    },
+    {
+      "_id": "E1EkLwXMCaiLEWVZ",
+      "name": "Palabra maldita",
+      "type": "poder",
+      "img": "icons/svg/fire.svg",
+      "system": {
+        "tirada": "",
+        "modo": "",
+        "herida": "",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "",
+        "descripcion": "<p>El Maestresala elige en secreto una palabra cualquiera y la anota. Durante el combate, cada vez que un jugador pronuncia esa palabra en voz alta (dentro o fuera del personaje), la Voz del Vacío juega un turno inmediatamente y ataca a ese PJ.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!WyjhYjZfcli1ABcu.E1EkLwXMCaiLEWVZ"
+    },
+    {
+      "_id": "KACu2id0OgMM0z28",
+      "name": "Palabra segura",
+      "type": "poder",
+      "img": "icons/svg/fire.svg",
+      "system": {
+        "tirada": "",
+        "modo": "",
+        "herida": "",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "",
+        "descripcion": "<p>Durante el turno o el ataque de la Voz del Vacío, si un jugador jura o dice algo blasfemo (dentro o fuera del personaje), la Voz del Vacío no atacará a su PJ.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!WyjhYjZfcli1ABcu.KACu2id0OgMM0z28"
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "prototypeToken": {
+    "name": "Voz del Vacío",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "bar2": {
+      "attribute": "heridas"
+    },
+    "texture": {
+      "src": "icons/svg/skull.svg"
+    },
+    "width": 1,
+    "height": 1,
+    "sight": {
+      "enabled": false
+    }
+  },
+  "_key": "!actors!WyjhYjZfcli1ABcu"
+}

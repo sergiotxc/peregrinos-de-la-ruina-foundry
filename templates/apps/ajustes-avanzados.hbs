@@ -1,0 +1,9 @@
+<div class="pdr-generadores-cuerpo">
+  <p class="pdr-pista">El «Nivel de automatización» fija estos ajustes de golpe; aquí puedes afinarlos uno a uno.</p>
+  <fieldset><legend>Automatización</legend>
+    {{#each ajustes}}
+    <label class="check" data-tooltip="{{pista}}"><input type="checkbox" name="{{clave}}" {{#if valor}}checked{{/if}}> {{nombre}}</label>
+    {{/each}}
+  </fieldset>
+  <button type="submit" class="pdr-boton"><i class="fa-solid fa-floppy-disk"></i> Guardar</button>
+</div>

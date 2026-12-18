@@ -1,0 +1,25 @@
+{
+  "TYPES": {
+    "Actor": {
+      "personaje": "Personaje",
+      "empleado": "Empleado",
+      "criatura": "Criatura"
+    },
+    "Item": {
+      "arma": "Arma",
+      "armadura": "Armadura",
+      "equipo": "Equipo",
+      "habilidad": "Habilidad",
+      "clase": "Clase",
+      "plegaria": "Plegaria",
+      "tatuaje": "Tatuaje de poder",
+      "reliquia": "Reliquia",
+      "afliccion": "Aflicción",
+      "poder": "Poder",
+      "ataque": "Ataque"
+    }
+  },
+  "PDR": {
+    "Sistema": "Peregrinos de la Ruina"
+  }
+}

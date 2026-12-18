@@ -1,0 +1,103 @@
+{
+  "_id": "OTctD5X9BbGWq5ZZ",
+  "name": "Enfermedad: gravedad",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "uP0EObSRJcyCDa82",
+      "type": "text",
+      "name": "",
+      "description": "Molestias: 1d5+2 días. 2 de fatiga y no se cura hasta recuperarse.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!OTctD5X9BbGWq5ZZ.uP0EObSRJcyCDa82"
+    },
+    {
+      "_id": "eFNBK6L9Aqf4aU5c",
+      "type": "text",
+      "name": "",
+      "description": "Seria: 1d5+5 días. 3 de fatiga y no se cura hasta recuperarse.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!OTctD5X9BbGWq5ZZ.eFNBK6L9Aqf4aU5c"
+    },
+    {
+      "_id": "PBOJuNWXfsrAKzwc",
+      "type": "text",
+      "name": "",
+      "description": "Debilitante: 2d10+10 días. 4 de fatiga y no se cura hasta recuperarse.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!OTctD5X9BbGWq5ZZ.PBOJuNWXfsrAKzwc"
+    },
+    {
+      "_id": "pcE4QXwQuQ9nJ3Ku",
+      "type": "text",
+      "name": "",
+      "description": "Letal: rápida (70 %) o lenta (30 %). Exhausto, no se cura. Rápida: los atributos y salvaciones se reducen en 20 por día. Lenta: se reducen en 1d10 por día.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!OTctD5X9BbGWq5ZZ.pcE4QXwQuQ9nJ3Ku"
+    }
+  ],
+  "folder": "dG7h9bkNj1fAQlE4",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!OTctD5X9BbGWq5ZZ"
+}

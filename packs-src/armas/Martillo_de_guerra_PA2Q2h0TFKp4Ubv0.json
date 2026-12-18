@@ -1,0 +1,87 @@
+{
+  "_id": "PA2Q2h0TFKp4Ubv0",
+  "name": "Martillo de guerra",
+  "type": "arma",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "modos": [
+      {
+        "nombre": "Contundente (-1 PA extra)",
+        "dano": "1d10",
+        "herida": "contundente",
+        "ignoraPA": 0,
+        "paExtra": 1,
+        "distancia": false,
+        "sangrado": 0,
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        }
+      },
+      {
+        "nombre": "Perforante (ignora 2 PA)",
+        "dano": "1d10",
+        "herida": "perforante",
+        "ignoraPA": 2,
+        "paExtra": 0,
+        "distancia": false,
+        "sangrado": 0,
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        }
+      }
+    ],
+    "alcance": "Adyacente",
+    "coste": "45",
+    "especial": "-1 de PA extra al golpear o ignora 2 PA.",
+    "dosManos": false,
+    "cantidad": 1,
+    "equipada": false,
+    "categoria": "arma",
+    "origen": "basico",
+    "descripcion": "<p><strong>Daño:</strong> 1d10 · <strong>Alcance:</strong> Adyacente · <strong>Coste:</strong> 45 · <strong>Herida:</strong> contundente</p><p><strong>Especial:</strong> -1 de PA extra al golpear o ignora 2 PA.</p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": "Lm3C3A9Ldi0gg6Ik",
+  "sort": 16,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!PA2Q2h0TFKp4Ubv0"
+}

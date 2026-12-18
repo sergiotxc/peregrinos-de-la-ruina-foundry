@@ -1,0 +1,119 @@
+{
+  "_id": "cO5vVP0VLrgyOepx",
+  "name": "Bárbaro (líder)",
+  "type": "criatura",
+  "img": "icons/svg/mystery-man.svg",
+  "folder": "LkG1xrKNu4xuS8Zo",
+  "sort": 24,
+  "system": {
+    "grupo": "Gente",
+    "combate": 70,
+    "instinto": 60,
+    "pa": {
+      "value": 3,
+      "max": 3
+    },
+    "heridas": {
+      "value": 0,
+      "max": 3
+    },
+    "salud": {
+      "value": 10,
+      "max": 10
+    },
+    "ee": {
+      "value": 0,
+      "max": 0
+    },
+    "nivelDemonio": 0,
+    "feEspectadores": 0,
+    "heridasExtra": "",
+    "pagina": "63",
+    "origen": "basico",
+    "descripcion": "<p class=\"pdr-stat\"><strong>C: 70 · PA: 3 · I: 60 · H: 3(10)</strong></p><p><strong>Ataques:</strong> Arma como su arma+1d10 (Daño como su arma +1d10.)</p>",
+    "demonio": false
+  },
+  "items": [
+    {
+      "_id": "xg0RorLk6VhElJFE",
+      "name": "Arma",
+      "type": "ataque",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "tirada": "combate",
+        "modo": "",
+        "herida": "",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "@arma+1d10",
+        "especial": "Daño como su arma +1d10.",
+        "descripcion": "<p>Daño como su arma +1d10.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!cO5vVP0VLrgyOepx.xg0RorLk6VhElJFE"
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "prototypeToken": {
+    "name": "Bárbaro (líder)",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "bar2": {
+      "attribute": "heridas"
+    },
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "width": 1,
+    "height": 1,
+    "sight": {
+      "enabled": false
+    }
+  },
+  "_key": "!actors!cO5vVP0VLrgyOepx"
+}

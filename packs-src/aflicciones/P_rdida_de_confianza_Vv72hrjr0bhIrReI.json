@@ -1,0 +1,47 @@
+{
+  "_id": "Vv72hrjr0bhIrReI",
+  "name": "Pérdida de confianza",
+  "type": "afliccion",
+  "img": "icons/svg/terror.svg",
+  "system": {
+    "tipo": "desesperacion",
+    "gravedad": "",
+    "efecto": "Pierdes el bonificador de una habilidad de tu elección.*",
+    "duracion": "",
+    "activa": true,
+    "desventajas": [],
+    "criticosAPifias": false,
+    "desesperacionConD": false,
+    "descripcion": "<p><strong>8. Pérdida de confianza:</strong> Pierdes el bonificador de una habilidad de tu elección.*</p><p><em>*Se cura estando convaleciente y usando el tratamiento que tenga más sentido (consulta «Curación y convalecencia» en las reglas).</em></p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "lPrbgJv9NqQQggWc",
+  "sort": 8,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!Vv72hrjr0bhIrReI"
+}

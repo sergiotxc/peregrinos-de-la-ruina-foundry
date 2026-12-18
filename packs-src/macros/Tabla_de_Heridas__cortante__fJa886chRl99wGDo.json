@@ -1,0 +1,20 @@
+{
+  "_id": "fJa886chRl99wGDo",
+  "name": "Tabla de Heridas (cortante)",
+  "type": "script",
+  "command": "game.peregrinos.tablaHeridas(\"cortante\", \"1d10\");",
+  "img": "icons/svg/blood.svg",
+  "scope": "global",
+  "folder": null,
+  "sort": 11,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!macros!fJa886chRl99wGDo"
+}

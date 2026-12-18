@@ -1,0 +1,26 @@
+{
+  "_id": "RfrIirUIGsd0ydwO",
+  "name": "Astronomía",
+  "type": "habilidad",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "nivel": "maestro",
+    "docta": true,
+    "segmentos": 0,
+    "origen": "basico",
+    "descripcion": "<p>Conocimiento de las estrellas, cuerpos celestes y sus movimientos.</p><p><em>Habilidad docta (D).</em></p>"
+  },
+  "effects": [],
+  "folder": "8l3KYetR20Tpj7Ke",
+  "sort": 3,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!RfrIirUIGsd0ydwO"
+}

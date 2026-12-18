@@ -1,0 +1,20 @@
+{
+  "_id": "X2IcssnpO9S2ffxh",
+  "name": "Tirada de desesperación",
+  "type": "script",
+  "command": "game.peregrinos.desesperacion();",
+  "img": "icons/svg/terror.svg",
+  "scope": "global",
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!macros!X2IcssnpO9S2ffxh"
+}

@@ -1,0 +1,311 @@
+{
+  "_id": "aqLWxOtQffiaAiuy",
+  "name": "Demonio básico (plantilla)",
+  "type": "criatura",
+  "img": "icons/svg/terror.svg",
+  "folder": "Ebmhdb0qCZHcCW6H",
+  "sort": 31,
+  "system": {
+    "grupo": "Demonios",
+    "combate": 50,
+    "instinto": 55,
+    "pa": {
+      "value": 3,
+      "max": 3
+    },
+    "heridas": {
+      "value": 0,
+      "max": 3
+    },
+    "salud": {
+      "value": 20,
+      "max": 20
+    },
+    "ee": {
+      "value": 0,
+      "max": 2
+    },
+    "nivelDemonio": 0,
+    "feEspectadores": 0,
+    "heridasExtra": "",
+    "pagina": "64",
+    "origen": "basico",
+    "descripcion": "<p class=\"pdr-stat\"><strong>C: 50 · PA: 3 · I: 55 · H: 3(20) · EE: 2</strong></p><p>Usa esta plantilla junto con la tabla de niveles de poder. Los demonios van ganando de forma acumulativa todas las mejoras de estadísticas de su nivel.</p><p><strong>Ataques:</strong> Ataque 2d10</p><p><strong>Poderes:</strong> P = Posesión, I = Invulnerabilidad, VC = Vil cacofonía, más los poderes que indique su nivel.</p>",
+    "demonio": true
+  },
+  "items": [
+    {
+      "_id": "GMEUVbO1QgMvH7UA",
+      "name": "Ataque",
+      "type": "ataque",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "tirada": "combate",
+        "modo": "",
+        "herida": "",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "2d10",
+        "especial": "",
+        "descripcion": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!aqLWxOtQffiaAiuy.GMEUVbO1QgMvH7UA"
+    },
+    {
+      "_id": "Q5iShyzEpbUybxPF",
+      "name": "Poderes",
+      "type": "poder",
+      "img": "icons/svg/fire.svg",
+      "system": {
+        "tirada": "",
+        "modo": "",
+        "herida": "",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "",
+        "descripcion": "<p>P = Posesión, I = Invulnerabilidad, VC = Vil cacofonía, más los poderes que indique su nivel.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!aqLWxOtQffiaAiuy.Q5iShyzEpbUybxPF"
+    },
+    {
+      "_id": "dZ5pkL6Pv5jHYZv2",
+      "name": "Posesión",
+      "type": "poder",
+      "img": "icons/svg/fire.svg",
+      "system": {
+        "tirada": "",
+        "modo": "",
+        "herida": "",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "",
+        "descripcion": "<p>Todos los demonios son capaces de poseer personas, animales u objetos. Siempre intentarán controlarlo de la forma más profana para lograr el máximo efecto. Los demonios posesores son expertos y pueden poseer a varios objetos y seres vivos.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!aqLWxOtQffiaAiuy.dZ5pkL6Pv5jHYZv2"
+    },
+    {
+      "_id": "XaFyjK9dQR1A2cIY",
+      "name": "Invulnerabilidad",
+      "type": "poder",
+      "img": "icons/svg/fire.svg",
+      "system": {
+        "tirada": "",
+        "modo": "",
+        "herida": "",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "",
+        "descripcion": "<p>A los demonios no se les puede herir con armas comunes, sino que deben mejorarse con reliquias sagradas, cintas de oración, inscripciones santificadas o metales especiales. También hay óleos y untos que pueden aplicárseles, pero solo durarán un combate.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 201,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!aqLWxOtQffiaAiuy.XaFyjK9dQR1A2cIY"
+    },
+    {
+      "_id": "hFqM1AS486CZDk7Z",
+      "name": "Vil cacofonía",
+      "type": "poder",
+      "img": "icons/svg/fire.svg",
+      "system": {
+        "tirada": "",
+        "modo": "",
+        "herida": "",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "",
+        "descripcion": "<p>Un ataque mental, físico y espiritual combinado en un único envite psíquico. Las viles cacofonías pueden hacer daño a la Salud, el Intelecto, la Resolución o incluso la Fe dependiendo de lo que se indique en la entrada del bestiario.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 202,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!aqLWxOtQffiaAiuy.hFqM1AS486CZDk7Z"
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "prototypeToken": {
+    "name": "Demonio básico (plantilla)",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "bar2": {
+      "attribute": "heridas"
+    },
+    "texture": {
+      "src": "icons/svg/terror.svg"
+    },
+    "width": 1,
+    "height": 1,
+    "sight": {
+      "enabled": false
+    }
+  },
+  "_key": "!actors!aqLWxOtQffiaAiuy"
+}

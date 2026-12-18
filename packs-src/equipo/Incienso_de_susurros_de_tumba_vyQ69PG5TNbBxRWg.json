@@ -1,0 +1,107 @@
+{
+  "_id": "vyQ69PG5TNbBxRWg",
+  "name": "Incienso de susurros de tumba",
+  "type": "equipo",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "categoria": "incienso",
+    "cantidad": 1,
+    "coste": "120",
+    "efecto": "El usuario entra en un estado trascendental durante 1d5 horas y tiene (V) a las salvaciones de Fe y Resolución, pero falla automáticamente las salvaciones de Miedo y Cordura.",
+    "caracteristica": "",
+    "origen": "basico",
+    "descripcion": "<p><strong>Efecto:</strong> El usuario entra en un estado trascendental durante 1d5 horas y tiene (V) a las salvaciones de Fe y Resolución, pero falla automáticamente las salvaciones de Miedo y Cordura.</p><p><strong>Coste:</strong> 120</p>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "efecto",
+        "etiqueta": "",
+        "formula": "",
+        "clave": "",
+        "nombre": "Susurros de tumba",
+        "texto": "",
+        "objetivo": "propio",
+        "duracion": "1d5 horas",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [
+          {
+            "clave": "fe",
+            "valor": 0,
+            "modo": "ventaja",
+            "habilidad": "",
+            "condicion": "",
+            "soloCuerpo": false,
+            "danoDemonios": "",
+            "hiereDemonios": false
+          },
+          {
+            "clave": "resolucion",
+            "valor": 0,
+            "modo": "ventaja",
+            "habilidad": "",
+            "condicion": "",
+            "soloCuerpo": false,
+            "danoDemonios": "",
+            "hiereDemonios": false
+          },
+          {
+            "clave": "miedo",
+            "valor": 0,
+            "modo": "fallo",
+            "habilidad": "",
+            "condicion": "",
+            "soloCuerpo": false,
+            "danoDemonios": "",
+            "hiereDemonios": false
+          },
+          {
+            "clave": "cordura",
+            "valor": 0,
+            "modo": "fallo",
+            "habilidad": "",
+            "condicion": "",
+            "soloCuerpo": false,
+            "danoDemonios": "",
+            "hiereDemonios": false
+          }
+        ],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 1,
+      "max": 1
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!vyQ69PG5TNbBxRWg"
+}

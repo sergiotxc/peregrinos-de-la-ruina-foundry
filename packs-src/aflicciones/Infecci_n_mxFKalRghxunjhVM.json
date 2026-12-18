@@ -1,0 +1,88 @@
+{
+  "_id": "mxFKalRghxunjhVM",
+  "name": "Infección",
+  "type": "afliccion",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "tipo": "estado",
+    "gravedad": "",
+    "efecto": "Si no se atiende una herida tras el combate, puede infectarse. Si no se intenta limpiar o vendar la herida, haz una salvación de Cuerpo. Un fallo indica que la infección arraiga.  A una herida infecta",
+    "duracion": "",
+    "activa": true,
+    "desventajas": [],
+    "criticosAPifias": false,
+    "desesperacionConD": false,
+    "descripcion": "<ul><li>Si no se atiende una herida tras el combate, puede infectarse. Si no se intenta limpiar o vendar la herida, haz una salvación de Cuerpo. Un fallo indica que la infección arraiga.</li><li>A una herida infectada le cuesta curarse. Cualquier intento de recuperar Salud requiere una salvación de Cuerpo con (D) durante la infección.</li><li>A los tres días, la fiebre causa (D) en las tiradas y salvaciones mentales.</li><li>A los 5 días, la sepsis causa 1d10 de daño por día.</li></ul>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "salvacionPropia",
+        "etiqueta": "Salvación de Cuerpo: ¿arraiga la infección?",
+        "formula": "",
+        "clave": "cuerpo",
+        "nombre": "",
+        "texto": "",
+        "objetivo": "propio",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": "La infección arraiga."
+      },
+      {
+        "tipo": "danoPropio",
+        "etiqueta": "Sepsis (a partir del 5.º día): 1d10",
+        "formula": "1d10",
+        "clave": "",
+        "nombre": "",
+        "texto": "",
+        "objetivo": "propio",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "spTqj5WpGRhsd7MS",
+  "sort": 10,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!mxFKalRghxunjhVM"
+}

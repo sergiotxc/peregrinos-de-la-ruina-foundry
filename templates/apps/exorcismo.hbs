@@ -1,0 +1,15 @@
+<div class="pdr-generadores-cuerpo">
+  <p class="pdr-pista"><strong>{{demonio}}</strong> · EE {{ee}}/{{eeMax}}{{#if activo}} · <strong>exorcismo en curso</strong>{{/if}}</p>
+  <fieldset><legend>Participantes</legend>
+    {{#each participantes}}<label>{{nombre}} <select data-rol="{{id}}">{{#each ../roles}}<option value="{{@key}}" {{#if (eq @key ../rol)}}selected{{/if}}>{{this}}</option>{{/each}}</select></label>{{/each}}
+  </fieldset>
+  <fieldset><legend>Elementos</legend>
+    {{#each elementos}}<label class="check" data-tooltip="{{e}}"><input type="checkbox" data-elemento="{{k}}" {{#if marcado}}checked{{/if}}> {{n}}</label>{{/each}}
+  </fieldset>
+  <div class="pdr-botones">
+    <a class="pdr-boton" data-action="empezar"><i class="fa-solid fa-book-bible"></i> Empezar</a>
+    <a class="pdr-boton" data-action="fe"><i class="fa-solid fa-cross"></i> Ataques de Fe</a>
+    <a class="pdr-boton" data-action="demonio"><i class="fa-solid fa-skull"></i> Ataque del demonio</a>
+    <a class="pdr-boton" data-action="terminar"><i class="fa-solid fa-flag-checkered"></i> Terminar</a>
+  </div>
+</div>

@@ -1,0 +1,57 @@
+<div class="pdr-pm-cuerpo">
+  <p class="pdr-estado-descanso"><strong>{{pm}} PM</strong> disponibles · nivel {{nivel}}</p>
+  <div class="pdr-pm-scroll">
+    <fieldset><legend>Atributos y salvaciones (1 PM = +1)</legend>
+      <p class="pdr-pista">Hasta 5 puntos por nivel en cada uno. Atributos hasta 90, salvaciones hasta 80. La Resolución y la Fe no se mejoran así.</p>
+      <div class="pdr-pm-rejilla">
+        {{#each atributos}}
+        <div class="pdr-pm-stat"><span>{{nombre}}</span><b>{{valor}}</b><small>{{hechas}}/5</small>
+          {{#if motivo}}<span class="pdr-pm-no" data-tooltip="{{motivo}}"><i class="fa-solid fa-ban"></i></span>{{else}}<a class="pdr-boton peque" data-action="atributo" data-clave="{{clave}}">+1</a>{{/if}}</div>
+        {{/each}}
+        {{#each salvaciones}}
+        <div class="pdr-pm-stat salv"><span>{{nombre}}</span><b>{{valor}}</b><small>{{hechas}}/5</small>
+          {{#if motivo}}<span class="pdr-pm-no" data-tooltip="{{motivo}}"><i class="fa-solid fa-ban"></i></span>{{else}}<a class="pdr-boton peque" data-action="atributo" data-clave="{{clave}}">+1</a>{{/if}}</div>
+        {{/each}}
+      </div>
+    </fieldset>
+
+    <fieldset><legend>Salud máxima (5 PM = +2)</legend>
+      <p>Salud máxima: <b>{{salud.max}}</b>. Se puede comprar varias veces.</p>
+      {{#if salud.motivo}}<p class="pdr-pista">{{salud.motivo}}.</p>{{else}}<a class="pdr-boton" data-action="salud"><i class="fa-solid fa-heart"></i> +2 Salud máxima (5 PM)</a>{{/if}}
+    </fieldset>
+
+    <fieldset><legend>Habilidades (10 PM = 1 segmento)</legend>
+      <p class="pdr-pista">Aprendiz: 2 segmentos. Oficial: prerrequisito y 2 segmentos. Maestro: prerrequisito y 4 segmentos. Una habilidad nueva no se puede usar hasta completar sus segmentos.</p>
+      {{#if enProgreso.length}}
+      <h4>En progreso</h4>
+      <ul class="pdr-pm-lista">
+        {{#each enProgreso}}
+        <li><span>{{nombre}} → {{nivel}} <small>({{segmentos}}/{{requeridos}} segmentos{{#if nueva}}, aún no se puede usar{{/if}})</small></span>
+          {{#if motivo}}<small>{{motivo}}</small>{{else}}<a class="pdr-boton peque" data-action="segmento" data-id="{{id}}">+1 segmento</a>{{/if}}</li>
+        {{/each}}
+      </ul>
+      {{/if}}
+      {{#if artes.length}}
+      <h4>Subir Arte o Artesanía</h4>
+      <ul class="pdr-pm-lista">
+        {{#each artes}}
+        <li><span>{{nombre}} → {{siguiente}} <small>({{requeridos}} segmentos)</small></span>
+          {{#if motivo}}<small>{{motivo}}</small>{{else}}<a class="pdr-boton peque" data-action="segmento" data-id="{{id}}">Empezar (10 PM)</a>{{/if}}</li>
+        {{/each}}
+      </ul>
+      {{/if}}
+      <h4>Aprender una habilidad nueva</h4>
+      {{#if nuevasOk.length}}
+      <select name="nueva">
+        {{#each nuevasOk}}<option value="{{uuid}}">{{nombre}} · {{nivelTxt}} · {{requeridos}} segmentos{{#if prerreq}} (tiene: {{prerreq}}){{/if}}</option>{{/each}}
+      </select>
+      {{#if puedeAprender}}<a class="pdr-boton" data-action="aprender"><i class="fa-solid fa-book-open"></i> Empezar a aprender (10 PM)</a>{{else}}<p class="pdr-pista">Hacen falta 10 PM.</p>{{/if}}
+      {{else}}<p class="pdr-pista">No hay habilidades disponibles.</p>{{/if}}
+      {{#if nuevasNo.length}}
+      <details><summary>Sin el prerrequisito ({{nuevasNo.length}})</summary>
+        <ul class="pdr-pm-lista">{{#each nuevasNo}}<li><span>{{nombre}} · {{nivelTxt}}</span><small>necesita {{prerreq}}</small></li>{{/each}}</ul>
+      </details>
+      {{/if}}
+    </fieldset>
+  </div>
+</div>

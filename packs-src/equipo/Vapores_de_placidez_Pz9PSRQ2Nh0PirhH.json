@@ -1,0 +1,87 @@
+{
+  "_id": "Pz9PSRQ2Nh0PirhH",
+  "name": "Vapores de placidez",
+  "type": "equipo",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "categoria": "incienso",
+    "cantidad": 1,
+    "coste": "80",
+    "efecto": "(V) en las salvaciones de Cuerpo al domar a un demonio mientras se inhala el humo. Las tiradas de Intelecto se hacen con (D) durante 1 día acumulativo por cada quema.",
+    "caracteristica": "",
+    "origen": "chain",
+    "descripcion": "<p><strong>Efecto:</strong> (V) en las salvaciones de Cuerpo al domar a un demonio mientras se inhala el humo. Las tiradas de Intelecto se hacen con (D) durante 1 día acumulativo por cada quema.</p><p><strong>Coste:</strong> 80</p><p><em>Fuente: Chain Censer #1 (traducción).</em></p>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "efecto",
+        "etiqueta": "",
+        "formula": "",
+        "clave": "",
+        "nombre": "Vapores de placidez",
+        "texto": "",
+        "objetivo": "propio",
+        "duracion": "1 día",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [
+          {
+            "clave": "cuerpo",
+            "valor": 0,
+            "modo": "ventaja",
+            "habilidad": "",
+            "condicion": "al domar a un demonio",
+            "soloCuerpo": false,
+            "danoDemonios": "",
+            "hiereDemonios": false
+          },
+          {
+            "clave": "intelecto",
+            "valor": 0,
+            "modo": "desventaja",
+            "habilidad": "",
+            "condicion": "",
+            "soloCuerpo": false,
+            "danoDemonios": "",
+            "hiereDemonios": false
+          }
+        ],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 1,
+      "max": 1
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!Pz9PSRQ2Nh0PirhH"
+}

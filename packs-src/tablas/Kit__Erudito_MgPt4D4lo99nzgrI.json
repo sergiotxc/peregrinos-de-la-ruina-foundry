@@ -1,0 +1,123 @@
+{
+  "_id": "MgPt4D4lo99nzgrI",
+  "name": "Kit: Erudito",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d5",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "vzInjL0sx906kSi7",
+      "type": "text",
+      "name": "",
+      "description": "Túnica de calidad (PA 1), lupa, cuaderno de bocetos, lápiz",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!MgPt4D4lo99nzgrI.vzInjL0sx906kSi7"
+    },
+    {
+      "_id": "7KyqYzUMfFQjrAp1",
+      "type": "text",
+      "name": "",
+      "description": "Túnica de viaje (PA 1), balanza y pesas, libro de poemas",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!MgPt4D4lo99nzgrI.7KyqYzUMfFQjrAp1"
+    },
+    {
+      "_id": "TyKU4L6jjh5Elkrq",
+      "type": "text",
+      "name": "",
+      "description": "Ropa raída (PA 1), esfera armilar, telescopio",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!MgPt4D4lo99nzgrI.TyKU4L6jjh5Elkrq"
+    },
+    {
+      "_id": "A3Sb3kMRDUhceWva",
+      "type": "text",
+      "name": "",
+      "description": "Ropa de lana (PA 1), catalejo, pergaminos en blanco, velas (3)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!MgPt4D4lo99nzgrI.A3Sb3kMRDUhceWva"
+    },
+    {
+      "_id": "752eQvjOd3BziGe4",
+      "type": "text",
+      "name": "",
+      "description": "Ropa bonita (PA 1), cuadrante, tinta y pluma, cuaderno",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!MgPt4D4lo99nzgrI.752eQvjOd3BziGe4"
+    }
+  ],
+  "folder": "pdoPGk60OMAUEq2H",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!MgPt4D4lo99nzgrI"
+}

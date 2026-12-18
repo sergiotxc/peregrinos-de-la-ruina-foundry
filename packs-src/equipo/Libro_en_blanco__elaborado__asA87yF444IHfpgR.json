@@ -1,0 +1,45 @@
+{
+  "_id": "asA87yF444IHfpgR",
+  "name": "Libro en blanco (elaborado)",
+  "type": "equipo",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "categoria": "general",
+    "cantidad": 1,
+    "coste": "120",
+    "efecto": "",
+    "caracteristica": "",
+    "origen": "basico",
+    "descripcion": "<p><strong>Coste:</strong> 120</p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!asA87yF444IHfpgR"
+}

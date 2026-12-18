@@ -1,0 +1,223 @@
+{
+  "_id": "Yeb5jW7pBc3ofrIV",
+  "name": "Boca del Infierno: ¿qué se ve en el interior?",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "9hsfwTUchNUoqmTi",
+      "type": "text",
+      "name": "",
+      "description": "Océano de sangre.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Yeb5jW7pBc3ofrIV.9hsfwTUchNUoqmTi"
+    },
+    {
+      "_id": "pAbRo3EL3bPMd0Oo",
+      "type": "text",
+      "name": "",
+      "description": "Pliegues de carne húmeda.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Yeb5jW7pBc3ofrIV.pAbRo3EL3bPMd0Oo"
+    },
+    {
+      "_id": "tXW0bgA6JUwITdxV",
+      "type": "text",
+      "name": "",
+      "description": "Un muro de llamas candentes y denso humo.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Yeb5jW7pBc3ofrIV.tXW0bgA6JUwITdxV"
+    },
+    {
+      "_id": "J2aA1bZ6nFO7I955",
+      "type": "text",
+      "name": "",
+      "description": "Una vorágine oscura.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Yeb5jW7pBc3ofrIV.J2aA1bZ6nFO7I955"
+    },
+    {
+      "_id": "78pbDzhOiIQCPHiQ",
+      "type": "text",
+      "name": "",
+      "description": "Una extensión de estrellas.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Yeb5jW7pBc3ofrIV.78pbDzhOiIQCPHiQ"
+    },
+    {
+      "_id": "dkbIdEEHQD6eBAn6",
+      "type": "text",
+      "name": "",
+      "description": "Pilares de llama negra.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Yeb5jW7pBc3ofrIV.dkbIdEEHQD6eBAn6"
+    },
+    {
+      "_id": "bXa9qeb7r0MTdiId",
+      "type": "text",
+      "name": "",
+      "description": "Un campo de huesos.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Yeb5jW7pBc3ofrIV.bXa9qeb7r0MTdiId"
+    },
+    {
+      "_id": "w6bDLi1FpHPQ0joP",
+      "type": "text",
+      "name": "",
+      "description": "Un pantano nauseabundo.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Yeb5jW7pBc3ofrIV.w6bDLi1FpHPQ0joP"
+    },
+    {
+      "_id": "adkAran2BON2me2N",
+      "type": "text",
+      "name": "",
+      "description": "Dunas de arena negra bajo una luna roja.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Yeb5jW7pBc3ofrIV.adkAran2BON2me2N"
+    },
+    {
+      "_id": "oziEtxaZAOEff1Hf",
+      "type": "text",
+      "name": "",
+      "description": "Chapiteles de metal corroído.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Yeb5jW7pBc3ofrIV.oziEtxaZAOEff1Hf"
+    }
+  ],
+  "folder": "gV6BqAVvDLRHpOiQ",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!Yeb5jW7pBc3ofrIV"
+}

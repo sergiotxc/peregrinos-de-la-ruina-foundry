@@ -1,0 +1,48 @@
+{
+  "_id": "MTfAFfVwXLot4gVE",
+  "name": "Adormecer",
+  "type": "poder",
+  "img": "icons/svg/fire.svg",
+  "system": {
+    "tirada": "",
+    "modo": "",
+    "herida": "",
+    "ignoraPA": 0,
+    "paExtra": 0,
+    "porNivel": "",
+    "extraImpar": "objetivo",
+    "objetivos": "",
+    "sangrado": 0,
+    "heridaGolpe": "",
+    "heridaGolpeColumna": "",
+    "danoExtra": "",
+    "danoExtraTexto": "",
+    "tiradaLibre": "",
+    "tiradaLibreTexto": "",
+    "salvacion": {
+      "clave": "cuerpo",
+      "dano": "siempre",
+      "perdidaClave": "agilidad",
+      "perdida": "1d10",
+      "pesar": "",
+      "herida": "",
+      "heridaColumna": "",
+      "texto": ""
+    },
+    "dano": "",
+    "descripcion": "<p>Una ola de calor hace que pierdas la sensibilidad en la extremidades y cuerpo. Salvación de Cuerpo para evitar perder 1d10 de Agilidad (objetivo adicional por cada nivel impar).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!MTfAFfVwXLot4gVE"
+}

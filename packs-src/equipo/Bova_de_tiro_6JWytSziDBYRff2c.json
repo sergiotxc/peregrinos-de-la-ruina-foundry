@@ -1,0 +1,66 @@
+{
+  "_id": "6JWytSziDBYRff2c",
+  "name": "Bova de tiro",
+  "type": "equipo",
+  "img": "icons/svg/pawprint.svg",
+  "system": {
+    "categoria": "animal",
+    "cantidad": 1,
+    "coste": "50",
+    "efecto": "Estadísticas: C: 55 cuernos 1d10 daño PA: 0 I: 50 H: 2(15) Embestida",
+    "caracteristica": "",
+    "origen": "basico",
+    "descripcion": "<p><strong>Efecto:</strong> Estadísticas: C: 55 cuernos 1d10 daño PA: 0 I: 50 H: 2(15) Embestida</p><p><strong>Coste:</strong> 50</p>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "criatura",
+        "etiqueta": "Crear la ficha de Bova de tiro",
+        "formula": "",
+        "clave": "",
+        "nombre": "Bova de tiro",
+        "texto": "",
+        "objetivo": "propio",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!6JWytSziDBYRff2c"
+}

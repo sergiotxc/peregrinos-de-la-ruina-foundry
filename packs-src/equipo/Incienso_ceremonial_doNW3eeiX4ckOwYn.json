@@ -1,0 +1,45 @@
+{
+  "_id": "doNW3eeiX4ckOwYn",
+  "name": "Incienso ceremonial",
+  "type": "equipo",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "categoria": "incienso",
+    "cantidad": 1,
+    "coste": "5",
+    "efecto": "Un incienso ceremonial de aroma placentero.",
+    "caracteristica": "",
+    "origen": "basico",
+    "descripcion": "<p><strong>Efecto:</strong> Un incienso ceremonial de aroma placentero.</p><p><strong>Coste:</strong> 5</p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!doNW3eeiX4ckOwYn"
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "qCHFdzsRkxaES86s",
+  "name": "Puntas de flecha de Mo-el",
+  "type": "reliquia",
+  "img": "icons/svg/holy-shield.svg",
+  "system": {
+    "santo": "Mo-el",
+    "patronazgo": "Caza",
+    "poder": "+5 a tiro con arco",
+    "resonancia": 3,
+    "descripcion": "<p><strong>Santo:</strong> Mo-el · <strong>Patronazgo:</strong> Caza</p><p><strong>Reliquia:</strong> Puntas de flecha · <strong>Poder:</strong> +5 a tiro con arco · <strong>Resonancia:</strong> 3</p><p><em>La resonancia es el poder emitido por las reliquias. Muchos espíritus creen que pueden usar ese poder para trascender el plano mortal que los mantiene atrapados o regresar a una forma física. La resonancia de todas las reliquias que lleve un grupo se suma y se aplica al porcentaje de encontrarse con fantasmas y espíritus en ruinas.</em></p>",
+    "mods": [
+      {
+        "clave": "",
+        "valor": 5,
+        "modo": "bono",
+        "habilidad": "Tiro con arco",
+        "condicion": "",
+        "soloCuerpo": false,
+        "danoDemonios": "",
+        "hiereDemonios": false
+      }
+    ],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 11,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!qCHFdzsRkxaES86s"
+}

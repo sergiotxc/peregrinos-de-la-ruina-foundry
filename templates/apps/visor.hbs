@@ -1,0 +1,160 @@
+<div class="pdr-visor-cuerpo pdr-mesa">
+  <nav class="pdr-mesa-pestanas" aria-label="Pestañas de la Mesa">
+    {{#each pestanas}}<a class="pdr-mesa-pestana {{#if activa}}activa{{/if}}" data-action="pestana" data-tab="{{id}}"><i class="fa-solid {{icono}}"></i> {{nombre}}{{#if aviso}} <span class="pdr-mesa-aviso">{{aviso}}</span>{{/if}}</a>{{/each}}
+    <span class="pdr-visor-sep"></span>
+    <a class="pdr-boton peque" data-action="importar" data-tooltip="Importar compendios"><i class="fa-solid fa-file-import"></i></a>
+    <a class="pdr-boton peque {{#if verTodos}}activo{{/if}}" data-action="alternarTodos" data-tooltip="Mostrar también personajes sin jugador"><i class="fa-solid fa-filter"></i></a>
+  </nav>
+
+  {{#if tab.grupo}}
+  <div class="pdr-visor-barra">
+    <a class="pdr-boton peque" data-action="todos" data-tooltip="Marcar o desmarcar todos"><i class="fa-solid fa-users"></i> {{nSeleccion}} seleccionados</a>
+    <select name="clave-grupo" data-tooltip="Tirada para el grupo">{{#each claves}}<option value="{{k}}">{{l}}</option>{{/each}}</select>
+    <a class="pdr-boton peque pdr-principal" data-action="pedirGrupo" data-tooltip="Publica en el chat un botón para que cada jugador tire; la tarjeta anota quién ha tirado"><i class="fa-solid fa-bullhorn"></i> Pedir a los jugadores</a>
+    <details class="pdr-desplegable"><summary>Acciones de grupo</summary><div class="pdr-menu">
+      <a class="pdr-boton" data-action="tirarGrupo"><i class="fa-solid fa-dice-d20"></i> Tirar yo por todos</a>
+      <a class="pdr-boton" data-action="pesarGrupo"><i class="fa-solid fa-heart-crack"></i> +1 Pesar</a>
+      <a class="pdr-boton" data-action="desesperacionGrupo"><i class="fa-solid fa-skull"></i> Tirada de desesperación</a>
+      <a class="pdr-boton" data-action="danoGrupo"><i class="fa-solid fa-burst"></i> Daño al grupo</a>
+      <a class="pdr-boton" data-action="curarGrupo"><i class="fa-solid fa-kit-medical"></i> Curar al grupo</a>
+    </div></details>
+    {{#if peticion}}<span class="pdr-visor-peticion" data-tooltip="Última petición de tirada">{{peticion.nombre}}: {{#if peticion.faltan}}faltan {{peticion.faltan}}{{else}}han tirado todos{{/if}}</span>{{/if}}
+  </div>
+  <div class="pdr-visor-scroll">
+    <h3 class="pdr-titulo">Personajes</h3>
+    {{#unless personajes.length}}<p class="pdr-pista">No hay personajes con jugador. Pulsa el filtro para ver todos.</p>{{/unless}}
+    <div class="pdr-visor-rejilla">
+      {{#each personajes}}
+      <article class="pdr-visor-pj {{#if seleccionado}}sel{{/if}}" data-actor-id="{{id}}">
+        <header>
+          <a data-action="seleccionar" class="pdr-visor-check" data-tooltip="Seleccionar"><i class="fa-{{#if seleccionado}}solid fa-square-check{{else}}regular fa-square{{/if}}"></i></a>
+          <img src="{{img}}" data-action="ficha" data-tooltip="Abrir ficha">
+          <div class="pdr-visor-nombre">
+            <a data-action="ficha">{{nombre}}</a>{{#if pendiente}} <i class="fa-solid fa-hourglass-half pdr-visor-pendiente" data-tooltip="Aún no ha tirado la última petición"></i>{{/if}}
+            <span>{{clase}} · nivel {{nivel}} · {{px}} PX{{#if jugador}} · {{jugador}}{{/if}}</span>
+          </div>
+          <a class="pdr-boton peque" data-action="descanso" data-tooltip="Descanso"><i class="fa-solid fa-campground"></i></a>
+        </header>
+        <div class="pdr-visor-barra-salud {{#if saludBaja}}baja{{/if}}"><div style="width:{{saludPct}}%"></div>
+          <span>Salud <input type="number" data-campo="system.salud.value" value="{{salud}}"> / {{saludMax}}</span></div>
+        <div class="pdr-visor-stats">
+          <div class="{{#if heridasLlenas}}alerta{{/if}}"><label>Heridas</label><span><input type="number" data-campo="system.heridas.value" value="{{heridas}}"> / {{heridasMax}}</span></div>
+          <div class="{{#if pesarAlto}}alerta{{/if}}"><label>Pesar</label><span><a data-action="menos" data-campo="system.pesar.value">−</a> <b>{{pesar}}</b> <a data-action="mas" data-campo="system.pesar.value">+</a></span><small>mín. {{pesarMin}}</small></div>
+          <div><label>PA</label><span><b>{{pa}}</b></span></div>
+          <div><label>Resolución</label><span><b>{{resolucion}}</b></span></div>
+          <div><label>Fe</label><span><b>{{fe}}</b></span></div>
+          <div class="{{#if fatiga}}alerta{{/if}}" data-tooltip="{{fatigaTexto}}"><label>Fatiga</label>
+            <span><select data-campo="system.fatiga">{{#each fatigaOpciones}}<option value="{{n}}" {{#if sel}}selected{{/if}}>{{n}}</option>{{/each}}</select></span></div>
+          <div class="{{#if sangrado}}alerta{{/if}}"><label>Sangrado</label><span><input type="number" data-campo="system.sangrado" value="{{sangrado}}">{{#if sangrado}} <a data-action="sangrado" data-tooltip="Aplicar el sangrado"><i class="fa-solid fa-droplet"></i></a>{{/if}}</span></div>
+        </div>
+        {{#if hayChips}}
+        <div class="pdr-visor-chips">
+          {{#each efectos}}<span class="pdr-chip efecto" data-tooltip="{{resto}}"><img src="{{img}}"> {{nombre}} <a data-action="quitarEfecto" data-tipo="efecto" data-id="{{id}}"><i class="fa-solid fa-xmark"></i></a></span>{{/each}}
+          {{#each aflicciones}}<span class="pdr-chip afliccion"><img src="{{img}}"> {{nombre}} <a data-action="quitarEfecto" data-tipo="afliccion" data-id="{{id}}" data-tooltip="Desactivar"><i class="fa-solid fa-xmark"></i></a></span>{{/each}}
+        </div>
+        {{/if}}
+      </article>
+      {{/each}}
+    </div>
+
+    {{#if empleados.length}}
+    <h3 class="pdr-titulo">Empleados</h3>
+    <table class="pdr-visor-tabla">
+      <thead><tr><th></th><th>Nombre</th><th>Oficio</th><th>C</th><th>I</th><th>Lealtad</th><th>Resolución</th><th>Fe</th><th>Heridas</th></tr></thead>
+      <tbody>
+        {{#each empleados}}
+        <tr data-actor-id="{{id}}">
+          <td><img src="{{img}}" data-action="ficha"></td><td><a data-action="ficha">{{nombre}}</a>{{#if contratante}}<small> · {{contratante}}</small>{{/if}}</td><td>{{oficio}}</td>
+          <td><a class="pdr-tirar-empleado" data-action="tirarEmpleado" data-clave="combate" data-tooltip="Tirar Combate"><i class="fa-solid fa-dice-d20"></i>{{combate}}</a></td><td><a class="pdr-tirar-empleado" data-action="tirarEmpleado" data-clave="instinto" data-tooltip="Tirar Instinto"><i class="fa-solid fa-dice-d20"></i>{{instinto}}</a></td><td><a class="pdr-tirar-empleado" data-action="tirarEmpleado" data-clave="lealtad" data-tooltip="Tirar Lealtad"><i class="fa-solid fa-dice-d20"></i>{{lealtad}}</a></td><td><a class="pdr-tirar-empleado" data-action="tirarEmpleado" data-clave="resolucion" data-tooltip="Tirar Resolución"><i class="fa-solid fa-dice-d20"></i>{{resolucion}}</a></td><td><a class="pdr-tirar-empleado" data-action="tirarEmpleado" data-clave="fe" data-tooltip="Tirar Fe"><i class="fa-solid fa-dice-d20"></i>{{fe}}</a></td>
+          <td><input type="number" data-campo="system.heridas.value" value="{{heridas}}"> / {{heridasMax}}</td>
+        </tr>
+        {{/each}}
+      </tbody>
+    </table>
+    {{/if}}
+
+  </div>
+  {{/if}}
+
+  {{#if tab.combate}}
+  <div class="pdr-visor-scroll">
+    <h3 class="pdr-titulo">Combate{{#if hayCombate}} · asalto {{asalto}}{{/if}}</h3>
+    {{#if hayCombate}}
+    <table class="pdr-visor-tabla pdr-visor-combate">
+      <thead><tr><th></th><th>Combatiente</th><th>Iniciativa</th><th>Salud</th><th>Heridas</th><th>PA</th></tr></thead>
+      <tbody>
+        {{#each combate}}
+        <tr class="{{#if activo}}activo{{/if}} {{#if derrotado}}derrotado{{/if}}">
+          <td><img src="{{img}}" data-action="verToken" data-token-id="{{tokenId}}" data-tooltip="Ir al token"></td>
+          <td><a data-action="verToken" data-token-id="{{tokenId}}">{{nombre}}</a>{{#if oculto}} <i class="fa-solid fa-eye-slash"></i>{{/if}}{{#if derrotado}} <i class="fa-solid fa-skull"></i>{{/if}}</td>
+          <td>{{ini}}</td><td>{{salud}}</td><td>{{heridas}}</td><td>{{pa}}</td>
+        </tr>
+        {{/each}}
+      </tbody>
+    </table>
+    <div class="pdr-visor-barra">
+      <a class="pdr-boton peque" data-action="terminarCombate" data-tooltip="Resumen y acciones de fin de combate"><i class="fa-solid fa-flag-checkered"></i> Terminar combate…</a>
+      <a class="pdr-boton peque" data-action="retirada" data-tooltip="Tirada de Instinto de las criaturas hostiles en pie; en la tarjeta marcas quién se retira"><i class="fa-solid fa-person-running"></i> ¿Se retiran?</a>
+    </div>
+    {{else}}<p class="pdr-pista">No hay ningún combate activo.</p>{{/if}}
+    {{#if invisibles.length}}
+    <h3 class="pdr-titulo">Solo visibles con Fe</h3>
+    <ul class="pdr-lista">{{#each invisibles}}<li><strong>{{nombre}}</strong> (Fe {{umbral}}+): lo ven {{ven}} · no lo ven {{noVen}} (no puede atacarles)</li>{{/each}}</ul>
+    {{/if}}
+  </div>
+  {{/if}}
+
+  {{#if tab.camino}}
+  <div class="pdr-visor-scroll">
+    <div class="pdr-visor-barra">
+      <a class="pdr-mesa-reloj" data-action="fecha" data-tooltip="Cambiar la fecha"><i class="fa-solid {{iconoHora}}"></i> {{fecha}} <i class="fa-solid fa-pen-to-square pdr-mesa-reloj-editar"></i></a>
+      <a class="pdr-boton peque" data-action="reloj" data-segundos="21600">+6 horas</a>
+      <a class="pdr-boton peque" data-action="reloj" data-segundos="86400">+1 día</a>
+      <a class="pdr-boton peque" data-action="reloj" data-segundos="604800">+1 semana</a>
+      <span class="pdr-visor-sep"></span>
+      <a class="pdr-boton peque" data-action="plaga" data-tooltip="Exposición a una plaga de los seleccionados"><i class="fa-solid fa-biohazard"></i> Plaga</a>
+    </div>
+    <div class="pdr-embebido" data-app="viajes"></div>
+    <h3 class="pdr-titulo">Próximos vencimientos</h3>
+    {{#if vencimientos.length}}<ul class="pdr-lista">{{#each vencimientos}}<li><strong>{{actor}}</strong> · {{nombre}} · {{#if urgente}}<strong>{{cuando}}</strong>{{else}}{{cuando}}{{/if}}</li>{{/each}}</ul>
+    {{else}}<p class="pdr-pista">Nada vence por ahora.</p>{{/if}}
+  </div>
+  {{/if}}
+
+  {{#if tab.crear}}
+  <div class="pdr-visor-scroll">
+    <p class="pdr-mesa-pregunta">¿Qué necesitas?</p>
+    <div class="pdr-mesa-opciones">
+      {{#each opcionesCrear}}<a class="pdr-mesa-opcion {{#if activa}}activa{{/if}}" data-action="crearOpcion" data-seccion="{{id}}"><strong>{{nombre}}</strong><span>{{desc}}</span></a>{{/each}}
+    </div>
+    <label class="check pdr-mesa-colocar"><input type="checkbox" name="colocar" {{#if colocar}}checked{{/if}}> Colocar en la escena lo que se cree (junto al token seleccionado o en el centro de la vista)</label>
+    <div class="pdr-embebido" data-app="generadores"></div>
+  </div>
+  {{/if}}
+
+  {{#if tab.descanso}}
+  <div class="pdr-visor-scroll"><div class="pdr-embebido" data-app="descanso"></div></div>
+  {{/if}}
+
+  {{#if tab.sonidos}}
+  <div class="pdr-visor-scroll"><div class="pdr-embebido" data-app="sonidos"></div></div>
+  {{/if}}
+  {{#if tab.aventura}}
+  <div class="pdr-visor-scroll pdr-mesa-aventura">
+    {{#each aventuras}}
+    <section class="pdr-mesa-aventura-bloque">
+      <h3 class="pdr-titulo">{{#if img}}<img src="{{img}}" alt="">{{/if}}{{titulo}}</h3>
+      {{#if escenas.length}}<h4>Escenas</h4>
+      <ol class="pdr-lista pdr-mesa-escenas">{{#each escenas}}
+        <li class="{{#if activa}}activa{{/if}}"><span>{{nombre}}{{#if nota}} <small>· {{nota}}</small>{{/if}}{{#if activa}} <span class="pdr-mesa-aviso">activa</span>{{/if}}</span>
+          {{#if existe}}<a class="pdr-boton peque" data-action="aventuraEscena" data-escena="{{id}}" data-modo="ver" data-tooltip="Verla solo tú"><i class="fa-solid fa-eye"></i></a>
+          <a class="pdr-boton peque" data-action="aventuraEscena" data-escena="{{id}}" data-modo="activar" data-tooltip="Activarla para los jugadores"><i class="fa-solid fa-bullseye"></i></a>{{else}}<small>sin importar</small>{{/if}}</li>{{/each}}
+      </ol>{{/if}}
+      {{#if acciones.length}}<h4>Acciones</h4>
+      <div class="pdr-mesa-acciones">{{#each acciones}}<a class="pdr-boton" data-action="aventuraAccion" data-aventura="{{../id}}" data-i="{{i}}" {{#if nota}}data-tooltip="{{nota}}"{{/if}}><i class="fa-solid {{icono}}"></i> {{etiqueta}}</a>{{/each}}</div>{{/if}}
+      {{#each notas}}<p class="pdr-pista">{{{this}}}</p>{{/each}}
+    </section>
+    {{/each}}
+  </div>
+  {{/if}}
+</div>

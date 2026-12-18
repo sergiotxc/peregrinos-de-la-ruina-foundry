@@ -1,0 +1,99 @@
+{
+  "_id": "g565rP8wmCgwb399",
+  "name": "Fuerzas recobradas",
+  "type": "afliccion",
+  "img": "icons/svg/terror.svg",
+  "system": {
+    "tipo": "desesperacion",
+    "gravedad": "",
+    "efecto": "(V) a todas las tiradas los siguientes 2d10 minutos. Reduce tu Pesar en 1d5.",
+    "duracion": "",
+    "activa": true,
+    "desventajas": [],
+    "criticosAPifias": false,
+    "desesperacionConD": false,
+    "descripcion": "<p><strong>1. Fuerzas recobradas:</strong> (V) a todas las tiradas los siguientes 2d10 minutos. Reduce tu Pesar en 1d5.</p>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "efecto",
+        "etiqueta": "",
+        "formula": "",
+        "clave": "",
+        "nombre": "Fuerzas recobradas",
+        "texto": "",
+        "objetivo": "propio",
+        "duracion": "2d10 minutos",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [
+          {
+            "clave": "*",
+            "valor": 0,
+            "modo": "ventaja",
+            "habilidad": "",
+            "condicion": "",
+            "soloCuerpo": false,
+            "danoDemonios": "",
+            "hiereDemonios": false
+          }
+        ],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      },
+      {
+        "tipo": "pesar",
+        "etiqueta": "",
+        "formula": "1d5",
+        "clave": "",
+        "nombre": "",
+        "texto": "",
+        "objetivo": "propio",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "-",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "lPrbgJv9NqQQggWc",
+  "sort": 1,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!g565rP8wmCgwb399"
+}

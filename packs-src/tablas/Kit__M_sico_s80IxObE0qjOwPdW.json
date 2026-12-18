@@ -1,0 +1,123 @@
+{
+  "_id": "s80IxObE0qjOwPdW",
+  "name": "Kit: Músico",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d5",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "U8TQw5Xa4rHNnRBO",
+      "type": "text",
+      "name": "",
+      "description": "Ropa de calidad (PA 1), capa de viaje (PA 1), zanfona, cuenco de barro",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!s80IxObE0qjOwPdW.U8TQw5Xa4rHNnRBO"
+    },
+    {
+      "_id": "aWPIZqgbL8dAC85Y",
+      "type": "text",
+      "name": "",
+      "description": "Ropa tosca (PA 1), laúd, cartas (juego), libro de himnos, frasco de aceite",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!s80IxObE0qjOwPdW.aWPIZqgbL8dAC85Y"
+    },
+    {
+      "_id": "Cx1r3TsvHxEeskhJ",
+      "type": "text",
+      "name": "",
+      "description": "Atuendo llamativo (PA 1), flauta y tamboril, cascabeles de tobillo, saco grande, linterna",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!s80IxObE0qjOwPdW.Cx1r3TsvHxEeskhJ"
+    },
+    {
+      "_id": "giNUU7PQOQl98lPO",
+      "type": "text",
+      "name": "",
+      "description": "Ropa gastada (PA 1), capa manchada (PA 1), caramillo, flauta, tela negra",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!s80IxObE0qjOwPdW.giNUU7PQOQl98lPO"
+    },
+    {
+      "_id": "D5TUgf7U8K5nI47M",
+      "type": "text",
+      "name": "",
+      "description": "Daga (1d5), cuero (PA 1), capa colorida (PA 1), gaita, antorchas (4)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!s80IxObE0qjOwPdW.D5TUgf7U8K5nI47M"
+    }
+  ],
+  "folder": "pdoPGk60OMAUEq2H",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!s80IxObE0qjOwPdW"
+}

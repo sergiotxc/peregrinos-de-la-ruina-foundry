@@ -1,0 +1,167 @@
+{
+  "_id": "PQ1gbXBMXVuMONpY",
+  "name": "Cangrejo Calavera",
+  "type": "criatura",
+  "img": "icons/svg/terror.svg",
+  "folder": "I4zgSPDHW4x0Fuqb",
+  "sort": 83,
+  "system": {
+    "grupo": "Demonios menores (Chain Censer)",
+    "combate": 30,
+    "instinto": 70,
+    "pa": {
+      "value": 5,
+      "max": 5
+    },
+    "heridas": {
+      "value": 0,
+      "max": 2
+    },
+    "salud": {
+      "value": 7,
+      "max": 7
+    },
+    "ee": {
+      "value": 0,
+      "max": 0
+    },
+    "nivelDemonio": 0,
+    "feEspectadores": 0,
+    "heridasExtra": "",
+    "pagina": "CC 34",
+    "origen": "chain",
+    "descripcion": "<p class=\"pdr-stat\"><strong>C: 30 · PA: 5 · I: 70 · H: 2(7)</strong></p><p>Frecuentes en los cementerios, estos demonios menores usan cráneos vaciados como caparazón, sacando las patas por la base y las pinzas por las cuencas vacías de los ojos. Durante el día son poco peligrosos y prefieren esconderse en su caparazón de calavera a la espera de la noche. Al amparo de la oscuridad, intentan poner un huevo en el conducto nasal de una víctima mientras duerme.</p><p><strong>Ataques:</strong> Pellizco 1d5</p><p><strong>Inseminar:</strong> El objetivo debe superar una tirada de Agilidad o el Cangrejo Calavera deposita un huevo en sus fosas nasales. Una víctima dormida falla automáticamente esta tirada. A menos que se extraiga como un demonio suplantador, la víctima debe hacer una salvación de Cuerpo al final de cada semana. 1.ª salvación fallida: la persona pierde la capacidad de respirar por la nariz y sufre frecuentes hemorragias nasales. 2.ª salvación fallida: la persona sufre un dolor increíble mientras la cría de Cangrejo Calavera empieza a consumir la carne y la materia cerebral; todas las tiradas son con desventaja. 3.ª salvación fallida: la persona muere. El Cangrejo Calavera termina de consumir el cerebro, secciona la columna vertebral en la base del cráneo, separa la cabeza e intenta escabullirse antes de que entierren el cuerpo.</p><p><em>Fuente: Chain Censer #1 (traducción).</em></p>",
+    "demonio": true
+  },
+  "items": [
+    {
+      "_id": "3VlTzCRvur1RuhIZ",
+      "name": "Pellizco",
+      "type": "ataque",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "tirada": "combate",
+        "modo": "",
+        "herida": "cortante",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "1d5",
+        "especial": "",
+        "descripcion": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!PQ1gbXBMXVuMONpY.3VlTzCRvur1RuhIZ"
+    },
+    {
+      "_id": "Ap288jVCahkOTcTQ",
+      "name": "Inseminar",
+      "type": "poder",
+      "img": "icons/svg/fire.svg",
+      "system": {
+        "tirada": "",
+        "modo": "",
+        "herida": "",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "agilidad",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": "el Cangrejo Calavera deposita un huevo en sus fosas nasales (una víctima dormida falla automáticamente)"
+        },
+        "dano": "",
+        "descripcion": "<p>El objetivo debe superar una tirada de Agilidad o el Cangrejo Calavera deposita un huevo en sus fosas nasales. Una víctima dormida falla automáticamente esta tirada. A menos que se extraiga como un demonio suplantador, la víctima debe hacer una salvación de Cuerpo al final de cada semana. 1.ª salvación fallida: la persona pierde la capacidad de respirar por la nariz y sufre frecuentes hemorragias nasales. 2.ª salvación fallida: la persona sufre un dolor increíble mientras la cría de Cangrejo Calavera empieza a consumir la carne y la materia cerebral; todas las tiradas son con desventaja. 3.ª salvación fallida: la persona muere. El Cangrejo Calavera termina de consumir el cerebro, secciona la columna vertebral en la base del cráneo, separa la cabeza e intenta escabullirse antes de que entierren el cuerpo.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!PQ1gbXBMXVuMONpY.Ap288jVCahkOTcTQ"
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "prototypeToken": {
+    "name": "Cangrejo Calavera",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "bar2": {
+      "attribute": "heridas"
+    },
+    "texture": {
+      "src": "icons/svg/terror.svg"
+    },
+    "width": 1,
+    "height": 1,
+    "sight": {
+      "enabled": false
+    }
+  },
+  "_key": "!actors!PQ1gbXBMXVuMONpY"
+}

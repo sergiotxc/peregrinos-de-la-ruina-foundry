@@ -1,0 +1,77 @@
+{
+  "_id": "qacXycMTVTg55kKg",
+  "name": "Insolación",
+  "type": "afliccion",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "tipo": "estado",
+    "gravedad": "",
+    "efecto": "3 horas en temperaturas de más de 37 °C sin ropa adecuada, cobijo y agua.  Las tiradas de atributo y salvaciones tienen (D) salvo Fe y Resolución.  Los viajeros que sufran de insolación reciben una He",
+    "duracion": "",
+    "activa": true,
+    "desventajas": [
+      "fuerza",
+      "agilidad",
+      "intelecto",
+      "combate",
+      "presencia",
+      "cuerpo",
+      "miedo",
+      "cordura"
+    ],
+    "criticosAPifias": false,
+    "desesperacionConD": false,
+    "descripcion": "<ul><li>3 horas en temperaturas de más de 37 °C sin ropa adecuada, cobijo y agua.</li><li>Las tiradas de atributo y salvaciones tienen (D) salvo Fe y Resolución.</li><li>Los viajeros que sufran de insolación reciben una Herida cada hora hasta que encuentren refugio y provisiones, o mueran.</li></ul>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "herida",
+        "etiqueta": "Una Herida (cada hora)",
+        "formula": "",
+        "clave": "",
+        "nombre": "",
+        "texto": "",
+        "objetivo": "propio",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "spTqj5WpGRhsd7MS",
+  "sort": 2,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!qacXycMTVTg55kKg"
+}

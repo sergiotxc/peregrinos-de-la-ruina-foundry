@@ -1,0 +1,76 @@
+{
+  "_id": "BzQgMyg5TufJPXIu",
+  "name": "Runas de poder y fuerza",
+  "type": "tatuaje",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "efecto": "+5 a un atributo o salvación física una vez por día.",
+    "coste": "350",
+    "sesiones": 1,
+    "apariencia": "Runa entrelazada de piedra y olas.",
+    "origen": "basico",
+    "descripcion": "<p><strong>Efecto:</strong> +5 a un atributo o salvación física una vez por día.</p><p><strong>Coste:</strong> 350 por sesión · <strong>Sesiones:</strong> 1</p><p><strong>Apariencia:</strong> Runa entrelazada de piedra y olas.</p><p><em>Hay tatuadores en las grandes ciudades que hacen un buen negocio poniendo arte en la piel. Sin embargo, hay pocos artistas que conozcan el secreto de los tatuajes de poder. Los poderes de los tatuajes del mismo tipo no se acumulan. «Llamada a las huestes» otorgará el bonificador a la invocación a un ángel diferente por cada tatuaje. Si un tatuaje lleva varias sesiones, el precio se aplica a cada sesión (por ejemplo, «Aproximación diferida» costará en total 1000 monedas).</em></p>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "efecto",
+        "etiqueta": "Usar: +5 a la siguiente tirada física",
+        "formula": "",
+        "clave": "",
+        "nombre": "Runas de poder y fuerza",
+        "texto": "",
+        "objetivo": "propio",
+        "duracion": "1 día",
+        "usosEfecto": "1",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [
+          {
+            "clave": "fisico",
+            "valor": 5,
+            "modo": "bono",
+            "habilidad": "",
+            "condicion": "",
+            "soloCuerpo": false,
+            "danoDemonios": "",
+            "hiereDemonios": false
+          }
+        ],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": true,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 9,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!BzQgMyg5TufJPXIu"
+}

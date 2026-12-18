@@ -1,0 +1,66 @@
+{
+  "_id": "mby9eRyq7ASwnh0a",
+  "name": "Bova de guerra",
+  "type": "equipo",
+  "img": "icons/svg/pawprint.svg",
+  "system": {
+    "categoria": "animal",
+    "cantidad": 1,
+    "coste": "150",
+    "efecto": "Estadísticas: C: 65 cuernos 1d10 daño PA: 3 I: 65 H: 3(15) Embestida",
+    "caracteristica": "",
+    "origen": "basico",
+    "descripcion": "<p><strong>Efecto:</strong> Estadísticas: C: 65 cuernos 1d10 daño PA: 3 I: 65 H: 3(15) Embestida</p><p><strong>Coste:</strong> 150</p>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "criatura",
+        "etiqueta": "Crear la ficha de Bova de guerra",
+        "formula": "",
+        "clave": "",
+        "nombre": "Bova de guerra",
+        "texto": "",
+        "objetivo": "propio",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!mby9eRyq7ASwnh0a"
+}

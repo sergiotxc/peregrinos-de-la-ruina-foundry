@@ -1,0 +1,198 @@
+<div class="pdr-cuerpo-simple">
+  <header class="pdr-cabecera pdr-cab-objeto">
+    <img class="pdr-retrato peque" src="{{item.img}}" data-edit="img" data-action="editImage" alt="{{item.name}}">
+    <div class="pdr-cab-datos">
+      <input class="pdr-nombre" type="text" name="name" value="{{item.name}}">
+      <div class="pdr-fila-info"><span class="pdr-tipo">{{tipoTxt}}</span>
+        {{#if item.actor}}<a class="pdr-boton peque" data-action="usar"><i class="fa-solid fa-dice-d20"></i> Usar</a>{{/if}}</div>
+    </div>
+  </header>
+  <div class="pdr-scroll pdr-campos">
+
+    {{#if esTipo.arma}}
+    <div class="pdr-rejilla">
+      <label>Alcance <select name="system.alcance">{{#each alcances}}<option value="{{k}}" {{#if (eq k ../system.alcance)}}selected{{/if}}>{{l}}</option>{{/each}}</select></label>
+      <label>Coste <input type="text" name="system.coste" value="{{system.coste}}"></label>
+      <label>Cantidad <input type="number" name="system.cantidad" value="{{system.cantidad}}"></label>
+      <label class="check"><input type="checkbox" name="system.dosManos" {{#if system.dosManos}}checked{{/if}}> Dos manos</label>
+      <label class="check"><input type="checkbox" name="system.equipada" {{#if system.equipada}}checked{{/if}}> Equipada</label>
+    </div>
+    <label class="pdr-etq-campo">Especial <input type="text" name="system.especial" value="{{system.especial}}"></label>
+    <h3 class="pdr-subtitulo">Modos de ataque {{#if editable}}<a class="pdr-mas" data-action="anadirModo"><i class="fa-solid fa-plus"></i></a>{{/if}}</h3>
+    <table class="pdr-tabla-modos">
+      <thead><tr><th>Nombre</th><th>Daño</th><th>Herida</th><th>Ignora PA</th><th>PA extra</th><th>Dist.</th><th>Sangr.</th><th>Salv.</th><th></th></tr></thead>
+      <tbody>
+      {{#each modos}}
+      <tr>
+        <td><input type="text" name="system.modos.{{i}}.nombre" value="{{nombre}}"></td>
+        <td><input type="text" name="system.modos.{{i}}.dano" value="{{dano}}"></td>
+        <td><select name="system.modos.{{i}}.herida"><option value="">—</option>{{#each ../heridas}}<option value="{{k}}" {{#if (eq k ../herida)}}selected{{/if}}>{{l}}</option>{{/each}}</select></td>
+        <td><input type="number" name="system.modos.{{i}}.ignoraPA" value="{{ignoraPA}}"></td>
+        <td><input type="number" name="system.modos.{{i}}.paExtra" value="{{paExtra}}"></td>
+        <td><input type="checkbox" name="system.modos.{{i}}.distancia" {{#if distancia}}checked{{/if}}></td>
+        <td><input type="number" name="system.modos.{{i}}.sangrado" value="{{sangrado}}"></td>
+        <td><input type="text" name="system.modos.{{i}}.salvacion.clave" value="{{salvacion.clave}}" list="pdr-claves-salv" data-tooltip="Tirada que hace el objetivo al recibir el golpe"><input type="hidden" name="system.modos.{{i}}.salvacion.texto" value="{{salvacion.texto}}"><input type="hidden" name="system.modos.{{i}}.salvacion.dano" value="{{salvacion.dano}}"></td>
+        <td>{{#if ../editable}}<a data-action="quitarModo" data-indice="{{i}}"><i class="fa-solid fa-trash"></i></a>{{/if}}</td>
+      </tr>
+      {{/each}}
+      </tbody>
+    </table>
+    <p class="pdr-pista">«1d5x5» = el dado explota con 5 (daga). «PA extra» = puntos de PA adicionales que pierde la armadura del objetivo al recibir el golpe. «Sangr.» = sangrado si el daño supera la PA. «Salv.» = tirada que hace el objetivo (p. ej. agilidad en el látigo).</p>
+    <datalist id="pdr-claves-salv">{{#each clavesSalvacion}}<option value="{{k}}">{{l}}</option>{{/each}}</datalist>
+    {{/if}}
+
+    {{#if esTipo.armadura}}
+    <div class="pdr-rejilla">
+      <label>PA actual <input type="number" name="system.pa.value" value="{{system.pa.value}}"></label>
+      <label>PA máxima <input type="number" name="system.pa.max" value="{{system.pa.max}}"></label>
+      <label>Coste <input type="text" name="system.coste" value="{{system.coste}}"></label>
+      <label class="check"><input type="checkbox" name="system.escudo" {{#if system.escudo}}checked{{/if}}> Escudo</label>
+      <label class="check"><input type="checkbox" name="system.equipada" {{#if system.equipada}}checked{{/if}}> Equipada</label>
+    </div>
+    <label class="pdr-etq-campo">Especial <input type="text" name="system.especial" value="{{system.especial}}"></label>
+    {{/if}}
+
+    {{#if esTipo.equipo}}
+    <div class="pdr-rejilla">
+      <label>Categoría <select name="system.categoria">{{#each categorias}}<option value="{{k}}" {{#if (eq k ../system.categoria)}}selected{{/if}}>{{l}}</option>{{/each}}</select></label>
+      <label>Cantidad <input type="number" name="system.cantidad" value="{{system.cantidad}}"></label>
+      <label>Coste <input type="text" name="system.coste" value="{{system.coste}}"></label>
+    </div>
+    <label class="pdr-etq-campo">Efecto <input type="text" name="system.efecto" value="{{system.efecto}}"></label>
+    {{#if (eq system.categoria "instrumento")}}<label class="pdr-etq-campo">Característica <input type="text" name="system.caracteristica" value="{{system.caracteristica}}"></label>{{/if}}
+    {{/if}}
+
+    {{#if esTipo.habilidad}}
+    <div class="pdr-rejilla">
+      <label>Nivel <select name="system.nivel">{{#each niveles}}<option value="{{k}}" {{#if (eq k ../system.nivel)}}selected{{/if}}>{{l}}</option>{{/each}}</select></label>
+      <label class="check"><input type="checkbox" name="system.docta" {{#if system.docta}}checked{{/if}}> Docta (D)</label>
+      <label>Segmentos <input type="number" name="system.segmentos" value="{{system.segmentos}}" data-tooltip="Segmentos de aprendizaje (10 PM cada uno)"></label>
+    </div>
+    {{/if}}
+
+    {{#if esTipo.clase}}
+    <p><strong>Bonificadores:</strong> {{bonosTxt}}</p>
+    <p><strong>Habilidades iniciales:</strong> {{system.iniciales}}</p>
+    <p><strong>Habilidades extra:</strong> {{system.extra}}</p>
+    <p><strong>Monedas iniciales:</strong> {{system.monedasTexto}}</p>
+    {{#if system.nota}}<p><em>{{system.nota}}</em></p>{{/if}}
+    <h3 class="pdr-subtitulo">{{system.tituloPorQue}}</h3>
+    <table><tbody>{{#each porQueLista}}<tr><td>{{n}}</td><td>{{t}}</td></tr>{{/each}}</tbody></table>
+    {{/if}}
+
+    {{#if esTipo.plegaria}}
+    <div class="pdr-rejilla">
+      <label>Tipo <select name="system.tipo">{{#each tiposPlegaria}}<option value="{{k}}" {{#if (eq k ../system.tipo)}}selected{{/if}}>{{l}}</option>{{/each}}</select></label>
+      <label>Coste <input type="text" name="system.coste" value="{{system.coste}}"></label>
+      <label>Longitud <input type="text" name="system.longitud" value="{{system.longitud}}"></label>
+      <label>Duración <input type="text" name="system.duracion" value="{{system.duracion}}"></label>
+    </div>
+    <label class="pdr-etq-campo">Efecto <input type="text" name="system.efecto" value="{{system.efecto}}"></label>
+    {{/if}}
+
+    {{#if esTipo.tatuaje}}
+    <div class="pdr-rejilla">
+      <label>Coste por sesión <input type="text" name="system.coste" value="{{system.coste}}"></label>
+      <label>Sesiones <input type="number" name="system.sesiones" value="{{system.sesiones}}"></label>
+    </div>
+    <label class="pdr-etq-campo">Efecto <input type="text" name="system.efecto" value="{{system.efecto}}"></label>
+    <label class="pdr-etq-campo">Apariencia <input type="text" name="system.apariencia" value="{{system.apariencia}}"></label>
+    {{/if}}
+
+    {{#if esTipo.reliquia}}
+    <div class="pdr-rejilla">
+      <label>Santo <input type="text" name="system.santo" value="{{system.santo}}"></label>
+      <label>Patronazgo <input type="text" name="system.patronazgo" value="{{system.patronazgo}}"></label>
+      <label>Resonancia <input type="number" name="system.resonancia" value="{{system.resonancia}}"></label>
+    </div>
+    <label class="pdr-etq-campo">Poder <input type="text" name="system.poder" value="{{system.poder}}"></label>
+    {{/if}}
+
+    {{#if esTipo.afliccion}}
+    <div class="pdr-rejilla">
+      <label>Tipo <select name="system.tipo">{{#each tiposAfliccion}}<option value="{{k}}" {{#if (eq k ../system.tipo)}}selected{{/if}}>{{l}}</option>{{/each}}</select></label>
+      <label>Gravedad <input type="text" name="system.gravedad" value="{{system.gravedad}}"></label>
+      <label>Duración <input type="text" name="system.duracion" value="{{system.duracion}}"></label>
+      <label class="check"><input type="checkbox" name="system.activa" {{#if system.activa}}checked{{/if}}> Activa</label>
+    </div>
+    <label class="pdr-etq-campo">Efecto <input type="text" name="system.efecto" value="{{system.efecto}}"></label>
+    <fieldset class="pdr-desventajas"><legend>Desventaja (D) automática en</legend>
+      {{#each clavesDesventaja}}<label class="check"><input type="checkbox" data-desventaja="{{k}}" {{#if checked}}checked{{/if}}> {{l}}</label>{{/each}}
+    </fieldset>
+    <div class="pdr-rejilla">
+      <label class="check"><input type="checkbox" name="system.criticosAPifias" {{#if system.criticosAPifias}}checked{{/if}}> Los críticos se convierten en pifias</label>
+      <label class="check"><input type="checkbox" name="system.desesperacionConD" {{#if system.desesperacionConD}}checked{{/if}}> Tiradas de desesperación con (D)</label>
+    </div>
+    {{/if}}
+
+    {{#if tieneAuto}}
+    <details class="pdr-auto" {{#if autoAbierta}}open{{/if}}>
+      <summary><i class="fa-solid fa-gears"></i> Automatización</summary>
+      {{#if autoResumen.length}}<ul class="pdr-notas">{{#each autoResumen}}<li>{{this}}</li>{{/each}}</ul>{{/if}}
+      <div class="pdr-rejilla">
+        {{#if (eq item.type "reliquia")}}<label class="check"><input type="checkbox" name="system.activo" {{#if system.activo}}checked{{/if}}> Activa (la lleva encima)</label>{{/if}}
+        {{#if (eq item.type "equipo")}}<label class="check"><input type="checkbox" name="system.activo" {{#if system.activo}}checked{{/if}}> Sus bonos están activos</label>{{/if}}
+        <label class="check"><input type="checkbox" name="system.diario" {{#if system.diario}}checked{{/if}}> Una vez al día</label>
+        <label class="check"><input type="checkbox" name="system.usadoHoy" {{#if system.usadoHoy}}checked{{/if}}> Usado hoy</label>
+        <label>Usos <input type="number" name="system.usos.value" value="{{system.usos.value}}"></label>
+        <label>Usos máx. (0 = sin límite) <input type="number" name="system.usos.max" value="{{system.usos.max}}"></label>
+        {{#if opcionesVinculo.length}}<label>Atada a <select name="system.vinculo"><option value="">— (ninguna)</option>{{#each opcionesVinculo}}<option value="{{id}}" {{#if (eq id ../system.vinculo)}}selected{{/if}}>{{name}}</option>{{/each}}</select></label>{{/if}}
+        <label>Elección <input type="text" name="system.eleccion" value="{{system.eleccion}}" list="pdr-elecciones" data-tooltip="Atributo, salvación, habilidad o tipo de ángel elegido (runas, plegaria Habilidad, Llamada a las huestes…)"></label>
+      </div>
+      <datalist id="pdr-elecciones">{{#each elecciones}}<option value="{{k}}">{{l}}</option>{{/each}}</datalist>
+      {{#if editable}}
+      <label class="pdr-etq-campo">Modificadores (JSON) <textarea class="pdr-json" name="pdrMods" rows="4">{{modsJSON}}</textarea></label>
+      <label class="pdr-etq-campo">Acciones (JSON) <textarea class="pdr-json" name="pdrAcciones" rows="5">{{accionesJSON}}</textarea></label>
+      <p class="pdr-pista">Formato descrito en el documento «Cómo funciona el sistema en Foundry», apartado Automatización.</p>
+      {{/if}}
+    </details>
+    {{/if}}
+
+    {{#if esMecanica}}
+    <h3 class="pdr-subtitulo">Tirada del atacante</h3>
+    <div class="pdr-rejilla">
+      <label>Tira <select name="system.tirada">{{#each opcionesTirada}}<option value="{{k}}" {{#if (eq k ../system.tirada)}}selected{{/if}}>{{l}}</option>{{/each}}</select></label>
+      <label>Modo <select name="system.modo"><option value="" {{#if (eq "" system.modo)}}selected{{/if}}>Normal</option><option value="ventaja" {{#if (eq "ventaja" system.modo)}}selected{{/if}}>Siempre (V)</option><option value="desventaja" {{#if (eq "desventaja" system.modo)}}selected{{/if}}>Siempre (D)</option></select></label>
+      <label>Objetivos <input type="text" name="system.objetivos" value="{{system.objetivos}}" placeholder="p. ej. 1d5 objetivos"></label>
+      <label>Por nivel impar <select name="system.extraImpar"><option value="" {{#if (eq "" system.extraImpar)}}selected{{/if}}>—</option><option value="objetivo" {{#if (eq "objetivo" system.extraImpar)}}selected{{/if}}>+1 objetivo</option><option value="chorro" {{#if (eq "chorro" system.extraImpar)}}selected{{/if}}>+1 chorro</option></select></label>
+    </div>
+    <h3 class="pdr-subtitulo">Daño</h3>
+    <div class="pdr-rejilla">
+      <label>Daño <input type="text" name="system.dano" value="{{system.dano}}" data-tooltip="Usa @arma para «daño como su arma»"></label>
+      <label>Herida <select name="system.herida"><option value="">—</option>{{#each heridas}}<option value="{{k}}" {{#if (eq k ../system.herida)}}selected{{/if}}>{{l}}</option>{{/each}}</select></label>
+      <label>Por nivel del demonio <input type="text" name="system.porNivel" value="{{system.porNivel}}" placeholder="p. ej. 1d5"></label>
+      <label>Ignora PA <input type="number" name="system.ignoraPA" value="{{system.ignoraPA}}"></label>
+      <label>PA extra <input type="number" name="system.paExtra" value="{{system.paExtra}}"></label>
+      <label>Sangrado <input type="number" name="system.sangrado" value="{{system.sangrado}}" data-tooltip="Sangrado que causa si el daño supera la PA"></label>
+      <label>Herida al acertar <input type="text" name="system.heridaGolpe" value="{{system.heridaGolpe}}" placeholder="p. ej. 1d10" data-tooltip="Herida directa (fórmula de la tabla de Heridas)"></label>
+      <label>Columna <select name="system.heridaGolpeColumna"><option value="">— (preguntar)</option>{{#each heridas}}<option value="{{k}}" {{#if (eq k ../system.heridaGolpeColumna)}}selected{{/if}}>{{l}}</option>{{/each}}</select></label>
+      <label>Daño adicional <input type="text" name="system.danoExtra" value="{{system.danoExtra}}"></label>
+      <label>Qué es <input type="text" name="system.danoExtraTexto" value="{{system.danoExtraTexto}}" placeholder="p. ej. cada asalto atrapado"></label>
+      <label>Tirada libre <input type="text" name="system.tiradaLibre" value="{{system.tiradaLibre}}"></label>
+      <label>Qué es <input type="text" name="system.tiradaLibreTexto" value="{{system.tiradaLibreTexto}}" placeholder="p. ej. asaltos"></label>
+    </div>
+    <h3 class="pdr-subtitulo">Salvación de la víctima</h3>
+    <div class="pdr-rejilla">
+      <label>Tirada <input type="text" name="system.salvacion.clave" value="{{system.salvacion.clave}}" list="pdr-claves-salv" data-tooltip="cuerpo, miedo, cordura, resolucion, fe, agilidad, fuerza, intelecto, presencia, combate, desesperacion o azar:clave1,clave2"></label>
+      <label>Efecto en el daño <select name="system.salvacion.dano">{{#each opcionesDanoSalv}}<option value="{{k}}" {{#if (eq k ../system.salvacion.dano)}}selected{{/if}}>{{l}}</option>{{/each}}</select></label>
+      <label>Si falla, pierde <input type="text" name="system.salvacion.perdida" value="{{system.salvacion.perdida}}" placeholder="p. ej. 1d10"></label>
+      <label>de <select name="system.salvacion.perdidaClave"><option value="">—</option>{{#each clavesPerdida}}<option value="{{k}}" {{#if (eq k ../system.salvacion.perdidaClave)}}selected{{/if}}>{{l}}</option>{{/each}}</select></label>
+      <label>Pesar extra <input type="text" name="system.salvacion.pesar" value="{{system.salvacion.pesar}}"></label>
+      <label>Herida (tabla) <input type="text" name="system.salvacion.herida" value="{{system.salvacion.herida}}" placeholder="p. ej. 1d5+2"></label>
+      <label>Columna <select name="system.salvacion.heridaColumna"><option value="">— (preguntar)</option>{{#each heridas}}<option value="{{k}}" {{#if (eq k ../system.salvacion.heridaColumna)}}selected{{/if}}>{{l}}</option>{{/each}}</select></label>
+    </div>
+    <label class="pdr-etq-campo">Si falla <input type="text" name="system.salvacion.texto" value="{{system.salvacion.texto}}"></label>
+    <div class="pdr-fila-mec">
+      <label>Efecto si falla: tirada <input type="text" name="system.salvacion.efectoClave" value="{{system.salvacion.efectoClave}}" list="pdr-claves-salv" placeholder="p. ej. combate"></label>
+      <label>modo <select name="system.salvacion.efectoModo"><option value="">—</option>{{#each opcionesModoEfecto}}<option value="{{k}}" {{#if (eq k ../system.salvacion.efectoModo)}}selected{{/if}}>{{l}}</option>{{/each}}</select></label>
+      <label>valor <input type="text" name="system.salvacion.efectoValor" value="{{system.salvacion.efectoValor}}" placeholder="para bonos"></label>
+      <label>usos <input type="text" name="system.salvacion.efectoUsos" value="{{system.salvacion.efectoUsos}}" placeholder="1"></label>
+    </div>
+    {{#if esTipo.ataque}}<label class="pdr-etq-campo">Especial <input type="text" name="system.especial" value="{{system.especial}}"></label>{{/if}}
+    <datalist id="pdr-claves-salv">{{#each clavesSalvacion}}<option value="{{k}}">{{l}}</option>{{/each}}</datalist>
+    {{/if}}
+
+    <h3 class="pdr-subtitulo">Descripción</h3>
+    {{formInput fields.descripcion name="system.descripcion" value=system.descripcion enriched=descripcionHTML toggled=true}}
+  </div>
+</div>

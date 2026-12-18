@@ -1,0 +1,69 @@
+{
+  "_id": "SjNK8eSDaXobCxIP",
+  "name": "Ángel de la Ira",
+  "type": "criatura",
+  "img": "icons/svg/angel.svg",
+  "folder": "hhEkoIEhbRdMml3i",
+  "sort": 65,
+  "system": {
+    "grupo": "Ángeles",
+    "combate": null,
+    "instinto": null,
+    "pa": {
+      "value": 0,
+      "max": 0
+    },
+    "heridas": {
+      "value": 0,
+      "max": 0
+    },
+    "salud": {
+      "value": 0,
+      "max": 0
+    },
+    "ee": {
+      "value": 0,
+      "max": 0
+    },
+    "nivelDemonio": 0,
+    "feEspectadores": 75,
+    "heridasExtra": "",
+    "pagina": "52-53",
+    "origen": "basico",
+    "descripcion": "<p class=\"pdr-stat\"><strong>C: Especial · PA: — · I: — · H: —</strong></p><p><strong>Fe de los espectadores:</strong> 75<br><strong>Deber y dominio:</strong> Guerra y batallas<br><strong>Apariencia:</strong> Espada flamígera y una ornada armadura brillante. Tres caras: una de león, una de fuego y una humana. 4 alas de llamas.<br><strong>Duración de la aparición:</strong> 1d10 asaltos.</p><p><em>*Poderes adicionales por nivel del invocador:</em></p><ul><li>Se añade una Herida por cada nivel par.</li><li>La duración de la aparición aumenta un asalto cuando aplique.</li><li>Una acción extra por cada nivel múltiplo de tres.</li><li>Tira 1d10 extra de daño por cada nivel par.</li></ul>",
+    "demonio": false
+  },
+  "items": [],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "prototypeToken": {
+    "name": "Ángel de la Ira",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": 1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "bar2": {
+      "attribute": "heridas"
+    },
+    "texture": {
+      "src": "icons/svg/angel.svg"
+    },
+    "width": 1,
+    "height": 1,
+    "sight": {
+      "enabled": false
+    }
+  },
+  "_key": "!actors!SjNK8eSDaXobCxIP"
+}

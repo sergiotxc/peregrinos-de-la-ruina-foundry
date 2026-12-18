@@ -1,0 +1,48 @@
+{
+  "_id": "tdCbmbaVZcTTbU6l",
+  "name": "Congelar",
+  "type": "poder",
+  "img": "icons/svg/fire.svg",
+  "system": {
+    "tirada": "",
+    "modo": "",
+    "herida": "",
+    "ignoraPA": 0,
+    "paExtra": 0,
+    "porNivel": "1d5",
+    "extraImpar": "objetivo",
+    "objetivos": "",
+    "sangrado": 0,
+    "heridaGolpe": "",
+    "heridaGolpeColumna": "",
+    "danoExtra": "",
+    "danoExtraTexto": "",
+    "tiradaLibre": "",
+    "tiradaLibreTexto": "",
+    "dano": "1d10",
+    "salvacion": {
+      "clave": "cuerpo",
+      "dano": "mitad",
+      "perdidaClave": "",
+      "perdida": "",
+      "pesar": "",
+      "herida": "",
+      "heridaColumna": "",
+      "texto": ""
+    },
+    "descripcion": "<p>Ausencia de calor. 1d10 de daño, salvación de Cuerpo para reducirlo a la mitad (+1d5 de daño por nivel del demonio y objetivo adicional por cada nivel impar).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 3,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!tdCbmbaVZcTTbU6l"
+}

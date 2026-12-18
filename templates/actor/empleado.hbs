@@ -1,0 +1,62 @@
+<div class="pdr-cuerpo-simple">
+  <header class="pdr-cabecera">
+    <img class="pdr-retrato" src="{{actor.img}}" data-edit="img" data-action="editImage" alt="{{actor.name}}">
+    <div class="pdr-cab-datos">
+      <input class="pdr-nombre" type="text" name="name" value="{{actor.name}}" placeholder="Nombre">
+      <div class="pdr-fila-info">
+        <label>Oficio <input type="text" name="system.oficio" value="{{system.oficio}}"></label>
+        <label>Contratante <input type="text" name="system.contratante" value="{{system.contratante}}"></label>
+        <label>Paga mensual <input type="text" name="system.paga" value="{{system.paga}}"></label>
+        {{#if isGM}}<a class="pdr-boton peque" data-action="convertirPJ" data-tooltip="Un jugador que ha perdido a su personaje se hace cargo del empleado: se crea un personaje con su nombre, retrato, equipo y biografía y se completa con las tablas de generación (p. 56)"><i class="fa-solid fa-user-shield"></i> Convertir en personaje</a>{{/if}}
+      </div>
+      <div class="pdr-medidores">
+        <div class="pdr-medidor pdr-heridas"><span class="pdr-etq"><i class="fa-solid fa-droplet"></i> Heridas</span>
+          <div class="pdr-valores"><input type="number" name="system.heridas.value" value="{{system.heridas.value}}"><span class="pdr-sep">/</span><input type="number" name="system.heridas.max" value="{{system.heridas.max}}"></div></div>
+        <div class="pdr-medidor pdr-pa"><span class="pdr-etq"><i class="fa-solid fa-shield-halved"></i> PA</span><div class="pdr-valores"><span class="pdr-num">{{system.pa}}</span></div></div>
+      </div>
+    </div>
+  </header>
+  <div class="pdr-scroll">
+    <ol class="pdr-rasgos pdr-rasgos-fila">
+      <li class="pdr-rasgo"><a class="pdr-rasgo-nombre" data-action="tirar" data-clave="combate"><i class="fa-solid fa-dice-d20"></i> Combate</a><input type="number" name="system.combate.value" value="{{system.combate.value}}"></li>
+      <li class="pdr-rasgo"><a class="pdr-rasgo-nombre" data-action="tirar" data-clave="instinto" data-tooltip="Se usa en lugar de varios atributos y salvaciones (salvo Fe y Resolución)"><i class="fa-solid fa-eye"></i> Instinto</a><input type="number" name="system.instinto.value" value="{{system.instinto.value}}"></li>
+      <li class="pdr-rasgo"><a class="pdr-rasgo-nombre" data-action="tirar" data-clave="lealtad"><i class="fa-solid fa-handshake"></i> Lealtad</a><input type="number" name="system.lealtad.value" value="{{system.lealtad.value}}">
+        <a class="pdr-boton peque" data-action="lealtadLazos" data-tooltip="+1 por lazos o amistad en el descanso (tira en la tabla de trasfondo)"><i class="fa-solid fa-handshake-angle"></i> +1</a>
+        <a class="pdr-boton peque" data-action="lealtadBotin" data-tooltip="+1d5 por más botín o por salvarle la vida"><i class="fa-solid fa-coins"></i> +1d5</a></li>
+      <li class="pdr-rasgo"><a class="pdr-rasgo-nombre" data-action="tirar" data-clave="resolucion"><i class="fa-solid fa-fist-raised"></i> Resolución</a><input type="number" name="system.resolucion.value" value="{{system.resolucion.value}}"></li>
+      <li class="pdr-rasgo"><a class="pdr-rasgo-nombre" data-action="tirar" data-clave="fe"><i class="fa-solid fa-cross"></i> Fe</a><input type="number" name="system.fe.value" value="{{system.fe.value}}"></li>
+    </ol>
+    <p class="pdr-pista">Instinto: 3d5 (el libro lo indica así). Lealtad: 2d10+10. Un impacto les causa una Herida.</p>
+    <label class="pdr-etq-campo">Motivación / secreto <input type="text" name="system.motivacion" value="{{system.motivacion}}"></label>
+
+    <h2 class="pdr-titulo">Armas {{#if editable}}<a class="pdr-mas" data-action="crearItem" data-tipo="arma"><i class="fa-solid fa-plus"></i></a>{{/if}}</h2>
+    <ol class="pdr-lista">
+      {{#each items.armas}}
+      <li class="pdr-lista-fila draggable" data-item-id="{{item.id}}">
+        <span class="grande"><img src="{{item.img}}"> {{item.name}}</span>
+        <span class="medio pdr-modos">{{#each modos}}<a class="pdr-boton peque" data-action="usarItem" data-modo="{{idx}}"><i class="fa-solid fa-khanda"></i> {{nombre}}: {{dano}}</a>{{/each}}</span>
+        <span class="ctrl"><a data-action="editarItem"><i class="fa-solid fa-pen"></i></a>{{#if ../editable}}<a data-action="borrarItem"><i class="fa-solid fa-trash"></i></a>{{/if}}</span>
+      </li>
+      {{else}}<li class="pdr-vacio">Sin armas.</li>{{/each}}
+    </ol>
+    <h2 class="pdr-titulo">Armadura y equipo</h2>
+    <ol class="pdr-lista">
+      {{#each items.armaduras}}
+      <li class="pdr-lista-fila draggable {{#unless system.equipada}}apagada{{/unless}}" data-item-id="{{id}}">
+        <span class="grande"><img src="{{img}}"> {{name}}</span>
+        <span class="medio"><input class="pdr-item-input" type="number" data-campo="system.pa.value" value="{{system.pa.value}}"> / {{system.pa.max}}</span>
+        <span class="ctrl"><a data-action="equipar"><i class="fa-solid {{#if system.equipada}}fa-shirt{{else}}fa-box{{/if}}"></i></a><a data-action="editarItem"><i class="fa-solid fa-pen"></i></a>{{#if ../editable}}<a data-action="borrarItem"><i class="fa-solid fa-trash"></i></a>{{/if}}</span>
+      </li>
+      {{/each}}
+      {{#each items.equipo}}
+      <li class="pdr-lista-fila draggable" data-item-id="{{id}}">
+        <a class="grande pdr-tirable" data-action="mostrarItem"><img src="{{img}}"> {{name}}</a>
+        <span class="corto"><input class="pdr-item-input" type="number" data-campo="system.cantidad" value="{{system.cantidad}}"></span>
+        <span class="ctrl"><a data-action="editarItem"><i class="fa-solid fa-pen"></i></a>{{#if ../editable}}<a data-action="borrarItem"><i class="fa-solid fa-trash"></i></a>{{/if}}</span>
+      </li>
+      {{/each}}
+    </ol>
+    <h2 class="pdr-titulo">Notas</h2>
+    {{formInput fields.biografia name="system.biografia" value=system.biografia enriched=biografiaHTML toggled=true}}
+  </div>
+</div>

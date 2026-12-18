@@ -1,0 +1,54 @@
+{
+  "_id": "1l4bQlGdlOfI8fBN",
+  "name": "Cúbito de C’lara",
+  "type": "reliquia",
+  "img": "icons/svg/holy-shield.svg",
+  "system": {
+    "santo": "C’lara",
+    "patronazgo": "Conocimiento",
+    "poder": "+5 a Intelecto",
+    "resonancia": 3,
+    "descripcion": "<p><strong>Santo:</strong> C’lara · <strong>Patronazgo:</strong> Conocimiento</p><p><strong>Reliquia:</strong> Cúbito · <strong>Poder:</strong> +5 a Intelecto · <strong>Resonancia:</strong> 3</p><p><em>La resonancia es el poder emitido por las reliquias. Muchos espíritus creen que pueden usar ese poder para trascender el plano mortal que los mantiene atrapados o regresar a una forma física. La resonancia de todas las reliquias que lleve un grupo se suma y se aplica al porcentaje de encontrarse con fantasmas y espíritus en ruinas.</em></p>",
+    "mods": [
+      {
+        "clave": "intelecto",
+        "valor": 5,
+        "modo": "bono",
+        "habilidad": "",
+        "condicion": "",
+        "soloCuerpo": false,
+        "danoDemonios": "",
+        "hiereDemonios": false
+      }
+    ],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 14,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!1l4bQlGdlOfI8fBN"
+}

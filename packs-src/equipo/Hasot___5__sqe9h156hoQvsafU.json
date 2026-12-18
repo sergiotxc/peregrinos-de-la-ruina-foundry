@@ -1,0 +1,86 @@
+{
+  "_id": "sqe9h156hoQvsafU",
+  "name": "Hasot (×5)",
+  "type": "equipo",
+  "img": "icons/svg/acid.svg",
+  "system": {
+    "categoria": "unto",
+    "cantidad": 1,
+    "coste": "150",
+    "efecto": "Causa 1d5 de daño, pero detiene inmediatamente el sangrado sin una tirada de habilidad.",
+    "caracteristica": "",
+    "origen": "basico",
+    "descripcion": "<p><strong>Efecto:</strong> Causa 1d5 de daño, pero detiene inmediatamente el sangrado sin una tirada de habilidad.</p><p><strong>Coste:</strong> 150</p>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "danoPropio",
+        "etiqueta": "1d5 de daño al aplicarlo",
+        "formula": "1d5",
+        "clave": "",
+        "nombre": "",
+        "texto": "",
+        "objetivo": "objetivos",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      },
+      {
+        "tipo": "sangrado",
+        "etiqueta": "",
+        "formula": "detener",
+        "clave": "",
+        "nombre": "",
+        "texto": "",
+        "objetivo": "objetivos",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 5,
+      "max": 5
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!sqe9h156hoQvsafU"
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "B4DLh0JrRbnvqfEi",
+  "name": "Botica",
+  "type": "habilidad",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "nivel": "oficial",
+    "docta": false,
+    "segmentos": 0,
+    "origen": "basico",
+    "descripcion": "<p>La capacidad de mezclar químicos y hierbas para crear pociones médicas. Más técnico que la sabiduría antigua.</p>"
+  },
+  "effects": [],
+  "folder": "i0eXne6GWejJdifv",
+  "sort": 6,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!B4DLh0JrRbnvqfEi"
+}

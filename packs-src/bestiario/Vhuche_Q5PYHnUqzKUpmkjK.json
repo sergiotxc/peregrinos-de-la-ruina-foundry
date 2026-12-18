@@ -1,0 +1,119 @@
+{
+  "_id": "Q5PYHnUqzKUpmkjK",
+  "name": "Vhuche",
+  "type": "criatura",
+  "img": "icons/svg/acid.svg",
+  "folder": "wDe7jUK5assODeL1",
+  "sort": 45,
+  "system": {
+    "grupo": "Demonios suplantadores",
+    "combate": 20,
+    "instinto": 60,
+    "pa": {
+      "value": 1,
+      "max": 1
+    },
+    "heridas": {
+      "value": 0,
+      "max": 1
+    },
+    "salud": {
+      "value": 0,
+      "max": 0
+    },
+    "ee": {
+      "value": 0,
+      "max": 0
+    },
+    "nivelDemonio": 0,
+    "feEspectadores": 0,
+    "heridasExtra": "",
+    "pagina": "75",
+    "origen": "basico",
+    "descripcion": "<p class=\"pdr-stat\"><strong>C: 20 · PA: 1 · I: 60 · H: 1</strong></p><p>Un demonio parasítico de hambre insaciable. Estas infecciones hacen que se formen bocas con horribles dientes y lenguas abominables en lugares donde no debería haberlas. Las bocas son más que capaces de tragar y luego digerir la materia que ingieran. No se le puede exorcizar con facilidad (de ahí que falten esas estadísticas) y se les debe eliminar de maneras más complicadas.</p>\n<p><strong>Implantación:</strong> Mejora al huésped alterando la carne y el hueso, lo que lo dota de mejor armadura, fuerza y poderes.</p>\n<p><strong>Implantado:</strong> C: 55 garra 1d10 de daño + ataque de boca de la tabla siguiente PA: 4 I: 50 H: 3(15)</p>\n<table><thead><tr><th>1d10</th><th>Poder del vhuche</th><th>Tipo de daño/especial</th><th>Dónde</th></tr></thead><tbody>\n<tr><td>1</td><td>Labios con zarcillos urticantes</td><td>1d10 cortante + salvación de Cuerpo o 2d5 de daño urticante.</td><td>Vientre</td></tr>\n<tr><td>2</td><td>Mandíbulas de dientes afilados</td><td>2d10 de daño perforante.</td><td>Vientre</td></tr>\n<tr><td>3</td><td>Lengua con dientes de agarre</td><td>1d10 de daño cortante. Con un ataque con éxito puede atrapar a un oponente a tiro de piedra y arrastrarlo hasta estar adyacente, luego hace daño automático cada asalto. Tirada de Fuerza para liberarse.</td><td>Vientre</td></tr>\n<tr><td>4</td><td>Boca de veneno cegador</td><td>1d10 de daño cortante. También escupe veneno cegador hasta tiro de arco. Salvación de Cuerpo o el oponente queda cegado: (D) en tiradas de Combate 2d5 asaltos.</td><td>Cara</td></tr>\n<tr><td>5</td><td>Fauces siempre hambrientas</td><td>1d10 de daño cortante. Tirada de Agilidad o te captura y devora el siguiente asalto.</td><td>Vientre</td></tr>\n<tr><td>6</td><td>Miríada de bocas dentadas</td><td>5d5 de daño cortante.</td><td>Brazos y piernas</td></tr>\n<tr><td>7</td><td>Boca de la locura</td><td>1d10 de daño + salvación de Cordura o deja estupefacto el siguiente asalto. Un crítico da 1d5 de Intelecto.</td><td>Cara/cabeza</td></tr>\n<tr><td>8</td><td>Boca de sangre oculta</td><td>Vil cacofonía. Salvación de Resolución o recibes 1d5 de daño y pierdes 1 de Resolución.</td><td>Cabeza</td></tr>\n<tr><td>9</td><td>Grito de ampliación eterna</td><td>1d10 + salvación de Miedo o te quedas paralizado el siguiente asalto de combate.</td><td>Cara/cabeza</td></tr>\n<tr><td>10</td><td>Boca de terribles mentiras</td><td>Dice horribles mentiras. Tirada de Intelecto o atacas a un compañero el siguiente asalto.</td><td>Vientre</td></tr>\n</tbody></table><p><strong>Ataques:</strong> Mordisco 1d5</p>",
+    "demonio": true
+  },
+  "items": [
+    {
+      "_id": "NlABwBgcwOi66kez",
+      "name": "Mordisco",
+      "type": "ataque",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "tirada": "combate",
+        "modo": "",
+        "herida": "perforante",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "1d5",
+        "especial": "",
+        "descripcion": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!Q5PYHnUqzKUpmkjK.NlABwBgcwOi66kez"
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "prototypeToken": {
+    "name": "Vhuche",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "bar2": {
+      "attribute": "heridas"
+    },
+    "texture": {
+      "src": "icons/svg/acid.svg"
+    },
+    "width": 1,
+    "height": 1,
+    "sight": {
+      "enabled": false
+    }
+  },
+  "_key": "!actors!Q5PYHnUqzKUpmkjK"
+}

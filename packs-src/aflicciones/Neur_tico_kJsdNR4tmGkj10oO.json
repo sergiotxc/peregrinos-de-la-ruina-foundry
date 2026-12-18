@@ -1,0 +1,79 @@
+{
+  "_id": "kJsdNR4tmGkj10oO",
+  "name": "Neurótico",
+  "type": "afliccion",
+  "img": "icons/svg/terror.svg",
+  "system": {
+    "tipo": "desesperacion",
+    "gravedad": "",
+    "efecto": "Todas las acciones tienen (D) los próximos 1d10 minutos. Tu mínimo de Pesar sube en 1 permanentemente.",
+    "duracion": "",
+    "activa": true,
+    "desventajas": [],
+    "criticosAPifias": false,
+    "desesperacionConD": false,
+    "descripcion": "<p><strong>4. Neurótico:</strong> Todas las acciones tienen (D) los próximos 1d10 minutos. Tu mínimo de Pesar sube en 1 permanentemente.</p>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "efecto",
+        "etiqueta": "",
+        "formula": "",
+        "clave": "",
+        "nombre": "Neurótico",
+        "texto": "",
+        "objetivo": "propio",
+        "duracion": "1d10 minutos",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [
+          {
+            "clave": "*",
+            "valor": 0,
+            "modo": "desventaja",
+            "habilidad": "",
+            "condicion": "",
+            "soloCuerpo": false,
+            "danoDemonios": "",
+            "hiereDemonios": false
+          }
+        ],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "lPrbgJv9NqQQggWc",
+  "sort": 4,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!kJsdNR4tmGkj10oO"
+}

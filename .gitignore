@@ -1,0 +1,4 @@
+node_modules/
+packs/
+*.zip
+release-notes.md

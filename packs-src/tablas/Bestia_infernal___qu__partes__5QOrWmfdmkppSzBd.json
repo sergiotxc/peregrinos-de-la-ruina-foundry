@@ -1,0 +1,223 @@
+{
+  "_id": "5QOrWmfdmkppSzBd",
+  "name": "Bestia infernal: ¿qué partes?",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "m7AF8QnH8X4twwnU",
+      "type": "text",
+      "name": "",
+      "description": "Reptiliana",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!5QOrWmfdmkppSzBd.m7AF8QnH8X4twwnU"
+    },
+    {
+      "_id": "wHEO20HB4G5kRScU",
+      "type": "text",
+      "name": "",
+      "description": "Aviar",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!5QOrWmfdmkppSzBd.wHEO20HB4G5kRScU"
+    },
+    {
+      "_id": "ilz9bc0ZYYxnyBnT",
+      "type": "text",
+      "name": "",
+      "description": "Cabra, oveja o bova",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!5QOrWmfdmkppSzBd.ilz9bc0ZYYxnyBnT"
+    },
+    {
+      "_id": "h04lGeJ3Inj8C1FS",
+      "type": "text",
+      "name": "",
+      "description": "Cerdo/Jabalí",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!5QOrWmfdmkppSzBd.h04lGeJ3Inj8C1FS"
+    },
+    {
+      "_id": "fqxyVDRSwmzSCgRA",
+      "type": "text",
+      "name": "",
+      "description": "Pez/Tiburón",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!5QOrWmfdmkppSzBd.fqxyVDRSwmzSCgRA"
+    },
+    {
+      "_id": "hFGSsTV7aUsLGdsE",
+      "type": "text",
+      "name": "",
+      "description": "Cangrejo/Gamba",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!5QOrWmfdmkppSzBd.hFGSsTV7aUsLGdsE"
+    },
+    {
+      "_id": "pQ2eypz9L9BVlsNe",
+      "type": "text",
+      "name": "",
+      "description": "Murciélago",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!5QOrWmfdmkppSzBd.pQ2eypz9L9BVlsNe"
+    },
+    {
+      "_id": "eDt8Ac9JjeQpULpe",
+      "type": "text",
+      "name": "",
+      "description": "Pulpo/Calamar",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!5QOrWmfdmkppSzBd.eDt8Ac9JjeQpULpe"
+    },
+    {
+      "_id": "d7afO4f4qF9ZNB2h",
+      "type": "text",
+      "name": "",
+      "description": "Oso/Lobo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!5QOrWmfdmkppSzBd.d7afO4f4qF9ZNB2h"
+    },
+    {
+      "_id": "m7mzJktPwh6pJ9AE",
+      "type": "text",
+      "name": "",
+      "description": "Insecto/Larva",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!5QOrWmfdmkppSzBd.m7mzJktPwh6pJ9AE"
+    }
+  ],
+  "folder": "3HEBgHiZdjfdHlDE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!5QOrWmfdmkppSzBd"
+}

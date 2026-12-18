@@ -1,0 +1,59 @@
+<section class="tab pdr-tab {{tab.cssClass}}" data-group="primary" data-tab="estado">
+  <div class="pdr-dos-columnas">
+    <div>
+      <h2 class="pdr-titulo">Fatiga</h2>
+      <select name="system.fatiga" data-dtype="Number">
+        {{#each fatigaOpciones}}<option value="{{n}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}
+      </select>
+      {{#if fatigaEfectos.length}}<ul class="pdr-efectos">{{#each fatigaEfectos}}<li>{{this}}</li>{{/each}}</ul>{{/if}}
+      <p class="pdr-pista">Se retira un nivel por cada día de descanso completo con calma, comida y agua. La (D) se propone sola al tirar.</p>
+    </div>
+    <div>
+      <h2 class="pdr-titulo">Sangrado</h2>
+      <div class="pdr-fila-boton">
+        <input type="number" name="system.sangrado" value="{{system.sangrado}}">
+      </div>
+      <p class="pdr-pista">«Sangrado (n)»: pierdes n de Salud cada asalto. Fuera de combate, 1d5 por asalto si no se atiende.</p>
+      <h2 class="pdr-titulo">Tiradas especiales</h2>
+      <div class="pdr-botonera">
+        <details class="pdr-desplegable"><summary><i class="fa-solid fa-heart-pulse"></i> Salud</summary><div class="pdr-menu">
+        <a class="pdr-boton" data-action="tablaHeridas"><i class="fa-solid fa-droplet"></i> Tabla de Heridas</a>
+        <a class="pdr-boton" data-action="muerte"><i class="fa-solid fa-skull-crossbones"></i> Tirada de muerte</a>
+        <a class="pdr-boton" data-action="sangrado"><i class="fa-solid fa-droplet"></i> Aplicar sangrado</a>
+        <a class="pdr-boton" data-action="tratamiento" data-tooltip="Tratamientos de curación de los hospitales: la recuperación de Heridas se resuelve sola al pasar las semanas; el resto se anota con su coste"><i class="fa-solid fa-house-medical"></i> Tratamiento…</a>
+        </div></details>
+        <a class="pdr-boton" data-action="desesperacion"><i class="fa-solid fa-heart-crack"></i> Desesperación</a>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="pdr-titulo">Efectos activos</h2>
+  <ol class="pdr-lista">
+    {{#each efectos}}
+    <li class="pdr-lista-fila" data-efecto-id="{{id}}">
+      <span class="grande"><img src="{{img}}"> {{name}}</span>
+      <span class="medio"><small>{{resumen}}</small></span>
+      <span><small>{{duracion}}{{#if usos}} · {{usos}} uso(s){{/if}}</small></span>
+      <span class="ctrl"><a data-action="borrarEfecto" data-tooltip="Retirar"><i class="fa-solid fa-xmark"></i></a></span>
+    </li>
+    {{else}}<li class="pdr-vacio">Sin efectos temporales. Las plegarias, inciensos y canciones los crean al aplicarse.</li>{{/each}}
+  </ol>
+
+  <h2 class="pdr-titulo">Heridas, aflicciones y estados {{#if editable}}<a class="pdr-mas" data-action="crearItem" data-tipo="afliccion"><i class="fa-solid fa-plus"></i></a>{{/if}}</h2>
+  <ol class="pdr-lista">
+    <li class="pdr-lista-cab"><span class="grande">Nombre</span><span class="medio">Efecto</span><span>Duración</span><span class="ctrl"></span></li>
+    {{#each items.aflicciones}}
+    <li class="pdr-lista-fila draggable {{#unless system.activa}}apagada{{/unless}}" data-item-id="{{id}}">
+      <a class="grande pdr-tirable" data-action="usarItem"><img src="{{img}}"> {{name}}{{#if system.gravedad}} <em>({{system.gravedad}})</em>{{/if}}</a>
+      <span class="medio"><small>{{system.efecto}}</small></span>
+      <span><small>{{system.duracion}}</small></span>
+      <span class="ctrl">
+        <a data-action="alternarAfliccion" data-tooltip="Activa / curada"><i class="fa-solid {{#if system.activa}}fa-toggle-on{{else}}fa-toggle-off{{/if}}"></i></a>
+        <a data-action="editarItem"><i class="fa-solid fa-pen"></i></a>
+        {{#if ../editable}}<a data-action="borrarItem"><i class="fa-solid fa-trash"></i></a>{{/if}}
+      </span>
+    </li>
+    {{else}}<li class="pdr-vacio">Sin heridas ni aflicciones.</li>{{/each}}
+  </ol>
+  <p class="pdr-pista">Las aflicciones activas pueden marcar desventaja en ciertas tiradas o convertir los críticos en pifias (se configura en cada aflicción).</p>
+</section>

@@ -1,0 +1,223 @@
+{
+  "_id": "bb2YnZLyesK9dj1h",
+  "name": "Heridas: Perforante/Disparo",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "Recibir una Herida: 1d10 en la columna del tipo de daño. Golpe crítico: 1d5. La gravedad y el resultado del d10 pueden usarse como una pauta aproximada de cuántas semanas de recuperación hacen falta. Consulta «Curación y convalecencia» en las reglas.",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "c7d0yGwDsh1mC0fS",
+      "type": "text",
+      "name": "",
+      "description": "<strong>N/A:</strong> Derribado.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!bb2YnZLyesK9dj1h.c7d0yGwDsh1mC0fS"
+    },
+    {
+      "_id": "fH3x1RM6bPIG76ZT",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Menor:</strong> Punción: sangrado (1).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!bb2YnZLyesK9dj1h.fH3x1RM6bPIG76ZT"
+    },
+    {
+      "_id": "m8c48eiGAYuOwlOx",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Menor:</strong> Punción: sangrado (2).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!bb2YnZLyesK9dj1h.m8c48eiGAYuOwlOx"
+    },
+    {
+      "_id": "rdqSq5afH7PwmSD7",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Menor:</strong> Punción en el ojo: sangrado (2).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!bb2YnZLyesK9dj1h.rdqSq5afH7PwmSD7"
+    },
+    {
+      "_id": "LWqRy8Lh0eCwwf74",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mayor:</strong> Punción: sangrado (3) y fragmentos.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!bb2YnZLyesK9dj1h.LWqRy8Lh0eCwwf74"
+    },
+    {
+      "_id": "BIL3eWrFW6ttThza",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mayor:</strong> Punción sucia: sangrado (3) e infección.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!bb2YnZLyesK9dj1h.BIL3eWrFW6ttThza"
+    },
+    {
+      "_id": "4xzzMdrqn2z3SVRt",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mayor:</strong> Punción y extremidad fracturada: sangrado (4).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!bb2YnZLyesK9dj1h.4xzzMdrqn2z3SVRt"
+    },
+    {
+      "_id": "KffyExkMsWThcNq5",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Letal (tirada de muerte en 1d10 minutos):</strong> Punción profunda y costillas rotas: sangrado (5).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!bb2YnZLyesK9dj1h.KffyExkMsWThcNq5"
+    },
+    {
+      "_id": "wocBxpKtiGPbS0Ze",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Letal (tirada de muerte en 1d10 minutos):</strong> Punción pulmonar: sangrado (6).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!bb2YnZLyesK9dj1h.wocBxpKtiGPbS0Ze"
+    },
+    {
+      "_id": "yKEgFhQUHqUE0slt",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mortal (tirada de muerte):</strong> Punción en corazón o cráneo.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!bb2YnZLyesK9dj1h.yKEgFhQUHqUE0slt"
+    }
+  ],
+  "folder": "DgfxkZmPQ4UJYyCP",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!bb2YnZLyesK9dj1h"
+}

@@ -1,0 +1,2023 @@
+{
+  "_id": "0NgJZYjiq2QXKPW3",
+  "name": "Oficio previo",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "El resultado 100 del d100 de Foundry equivale al 00 del libro.",
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "9As1gz3iM3GxyOVg",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Verdugo</strong> · Habilidad: Entrenamiento con armas · +5 a Fuerza · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        100,
+        100
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.9As1gz3iM3GxyOVg"
+    },
+    {
+      "_id": "5f4jDoGxcyxHeRQm",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Herrero</strong> · Habilidad: Artesanía · +5 a Fuerza · +5 a Resolución",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.5f4jDoGxcyxHeRQm"
+    },
+    {
+      "_id": "RevX0aSNoZaEeLi1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tejedor</strong> · Habilidad: Artesanía · +5 a Agilidad · +5 a Cordura",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.RevX0aSNoZaEeLi1"
+    },
+    {
+      "_id": "BXODny5A2c7eNAIW",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cazador</strong> · Habilidad: Tiro con arco · +5 a Agilidad · +5 a Miedo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.BXODny5A2c7eNAIW"
+    },
+    {
+      "_id": "t36sAnUaRxgRSCgC",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Panadero</strong> · Habilidad: Artesanía · +5 a Salud · +5 a Resolución",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.t36sAnUaRxgRSCgC"
+    },
+    {
+      "_id": "oa2Aoeb95qe4UkGk",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Artista</strong> · Habilidad: Arte · +5 a Presencia · +5 a Cordura",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.oa2Aoeb95qe4UkGk"
+    },
+    {
+      "_id": "KXjejfdpjWIV7Ysq",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Guardia</strong> · Habilidad: Entrenamiento con armas · +5 a Combate · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.KXjejfdpjWIV7Ysq"
+    },
+    {
+      "_id": "P0NgYag8Wth3TnML",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Curtidor</strong> · Habilidad: Artesanía · +5 a Fuerza · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.P0NgYag8Wth3TnML"
+    },
+    {
+      "_id": "RWPvhbJBmqcep4q6",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Notario</strong> · Habilidad: Leer y escribir · +5 a Intelecto · +5 a Cordura",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.RWPvhbJBmqcep4q6"
+    },
+    {
+      "_id": "U7LrJ00mqpwdi6qj",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Carretero</strong> · Habilidad: Artesanía · +5 a Agilidad · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.U7LrJ00mqpwdi6qj"
+    },
+    {
+      "_id": "JxWC3jZXvEvrByNq",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Alfarero</strong> · Habilidad: Artesanía · +5 a Agilidad · +5 a Resolución",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.JxWC3jZXvEvrByNq"
+    },
+    {
+      "_id": "M7ocxrrjFkB6SwAY",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Caballero</strong> · Habilidad: Entrenamiento militar · +5 a Combate · +5 a Miedo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.M7ocxrrjFkB6SwAY"
+    },
+    {
+      "_id": "FEoyQiKjGLOsak5b",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Barquero</strong> · Habilidad: Pilotar (agua) · +5 a Fuerza · +5 a Miedo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.FEoyQiKjGLOsak5b"
+    },
+    {
+      "_id": "Mg0SC9krPepGD3kb",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Minero</strong> · Habilidad: Artesanía · +5 a Fuerza · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        13,
+        13
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.Mg0SC9krPepGD3kb"
+    },
+    {
+      "_id": "g1ePrJKOSMkdlmwe",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Fabricante de armaduras</strong> · Habilidad: Artesanía · +5 a Fuerza · +5 a Resolución",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        14,
+        14
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.g1ePrJKOSMkdlmwe"
+    },
+    {
+      "_id": "oyy8o0YdQrunHFvt",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Molinero</strong> · Habilidad: Artesanía · +5 a Fuerza · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        15,
+        15
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.oyy8o0YdQrunHFvt"
+    },
+    {
+      "_id": "cUSuc7dNP78gStP2",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Granjero</strong> · Habilidad: Agricultura · +5 a Salud · +5 a Cordura",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        16,
+        16
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.cUSuc7dNP78gStP2"
+    },
+    {
+      "_id": "tAcYOLGHsBTkmxlg",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Techador</strong> · Habilidad: Soltura · +5 a Agilidad · +5 a Miedo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        17,
+        17
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.tAcYOLGHsBTkmxlg"
+    },
+    {
+      "_id": "SOJMZwUHQ6BzK1xk",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Vidriero</strong> · Habilidad: Artesanía · +5 a Agilidad · +5 a Resolución",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        18,
+        18
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.SOJMZwUHQ6BzK1xk"
+    },
+    {
+      "_id": "FYAihbH3vnXUkD0E",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Carnicero</strong> · Habilidad: Soltura · +5 a Salud · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        19,
+        19
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.FYAihbH3vnXUkD0E"
+    },
+    {
+      "_id": "dWaVkwUSd24titW7",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Comerciante</strong> · Habilidad: Regatear o matemáticas · +5 a Presencia · +5 a Cordura",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        20,
+        20
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.dWaVkwUSd24titW7"
+    },
+    {
+      "_id": "dNwWGTM595F2z0nW",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Barbero</strong> · Habilidad: Primeros auxilios · +5 a Agilidad · +5 a Resolución",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        21,
+        21
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.dNwWGTM595F2z0nW"
+    },
+    {
+      "_id": "NvJacSb4lHLr5jNp",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tendero</strong> · Habilidad: Regatear · +5 a Presencia · +5 a Resolución",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        22,
+        22
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.NvJacSb4lHLr5jNp"
+    },
+    {
+      "_id": "w1764gpLRoZTN5uK",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Escudero</strong> · Habilidad: Cortesía · +5 a Agilidad · +5 a Resolución",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        23,
+        23
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.w1764gpLRoZTN5uK"
+    },
+    {
+      "_id": "Vr1XQenY0MeOnmIN",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Escriba</strong> · Habilidad: Leer y escribir · +5 a Intelecto · +5 a Cordura",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        24,
+        24
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.Vr1XQenY0MeOnmIN"
+    },
+    {
+      "_id": "zPutJa26E4EQ0kBX",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Marinero</strong> · Habilidad: Pilotar (agua) · +5 a Fuerza · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        25,
+        25
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.zPutJa26E4EQ0kBX"
+    },
+    {
+      "_id": "TzD2lUYQqyhE0q6u",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Herborista</strong> · Habilidad: Herbología · +5 a Intelecto · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        26,
+        26
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.TzD2lUYQqyhE0q6u"
+    },
+    {
+      "_id": "0o0ylLnSi4VphfCr",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Armero</strong> · Habilidad: Herrería · +5 a Fuerza · +5 a Resolución",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        27,
+        27
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.0o0ylLnSi4VphfCr"
+    },
+    {
+      "_id": "qW1xxSbNhqAZ3z6G",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Zapatero</strong> · Habilidad: Artesanía · +5 a Agilidad · +5 a Resolución",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        28,
+        28
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.qW1xxSbNhqAZ3z6G"
+    },
+    {
+      "_id": "Jctl7VO6W3KyWfKt",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Pastor</strong> · Habilidad: Manejar animales · +5 a Fuerza · +5 a Miedo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        29,
+        29
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.Jctl7VO6W3KyWfKt"
+    },
+    {
+      "_id": "9fNE7sgenCERGHgc",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cordelero</strong> · Habilidad: Artesanía · +5 a Agilidad · +5 a Cordura",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        30,
+        30
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.9fNE7sgenCERGHgc"
+    },
+    {
+      "_id": "hxAHAvEQxtlTopJ5",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Abogado</strong> · Habilidad: Leer y escribir · +5 a Intelecto · +5 a Resolución",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        31,
+        31
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.hxAHAvEQxtlTopJ5"
+    },
+    {
+      "_id": "QVShiZ6OVRNBaXmX",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Vinatero</strong> · Habilidad: Artesanía · +5 a Intelecto · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        32,
+        32
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.QVShiZ6OVRNBaXmX"
+    },
+    {
+      "_id": "iIGldjP1oABf6pU5",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Astrólogo</strong> · Habilidad: Sabiduría antigua · +5 a Intelecto · +5 a Cordura",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        33,
+        33
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.iIGldjP1oABf6pU5"
+    },
+    {
+      "_id": "ehHpMkeWbY5aK5Cd",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cervecero</strong> · Habilidad: Artesanía · +5 a Fuerza · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        34,
+        34
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.ehHpMkeWbY5aK5Cd"
+    },
+    {
+      "_id": "YeXnau5UHyryVLKs",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Fabricante de arcos</strong> · Habilidad: Artesanía · +5 a Fuerza · +5 a Resolución",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        35,
+        35
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.YeXnau5UHyryVLKs"
+    },
+    {
+      "_id": "zMYXRvRImagwkowS",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Boticario</strong> · Habilidad: Herbología · +5 a Intelecto · +5 a Cordura",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        36,
+        36
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.zMYXRvRImagwkowS"
+    },
+    {
+      "_id": "JbW00taeOJm4jLXk",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Prestamista</strong> · Habilidad: Matemáticas · +5 a Intelecto · +5 a Miedo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        37,
+        37
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.JbW00taeOJm4jLXk"
+    },
+    {
+      "_id": "HNRdTjWxiBLfds7c",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Intermediario</strong> · Habilidad: Matemáticas · +5 a Presencia · +5 a Miedo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        38,
+        38
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.HNRdTjWxiBLfds7c"
+    },
+    {
+      "_id": "Hpa1bqWppRMwvD38",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Carpintero</strong> · Habilidad: Artesanía · +5 a Agilidad · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        39,
+        39
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.Hpa1bqWppRMwvD38"
+    },
+    {
+      "_id": "vl6fVUPtZ0gmVbPo",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Pescador</strong> · Habilidad: Cazar y pescar · +5 a Salud · +5 a Miedo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        40,
+        40
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.vl6fVUPtZ0gmVbPo"
+    },
+    {
+      "_id": "hc7cBWNfc6YuBez7",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cantero</strong> · Habilidad: Artesanía · +5 a Fuerza · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        41,
+        41
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.hc7cBWNfc6YuBez7"
+    },
+    {
+      "_id": "3xdPh6YUwQnRbNY0",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Fabricante de velas</strong> · Habilidad: Artesanía · +5 a Agilidad · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        42,
+        42
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.3xdPh6YUwQnRbNY0"
+    },
+    {
+      "_id": "9zl0VPj9CRi1hrbF",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mayordomo</strong> · Habilidad: Cortesía · +5 a Presencia · +5 a Resolución",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        43,
+        43
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.9zl0VPj9CRi1hrbF"
+    },
+    {
+      "_id": "BJra97YubnmA6z3f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Médico</strong> · Habilidad: Medicina · +5 a Intelecto · +5 a Resolución",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        44,
+        44
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.BJra97YubnmA6z3f"
+    },
+    {
+      "_id": "c6Qm4fhS3CIAUUmT",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sastre</strong> · Habilidad: Artesanía · +5 a Agilidad · +5 a Cordura",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        45,
+        45
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.c6Qm4fhS3CIAUUmT"
+    },
+    {
+      "_id": "QUlhME7XMnjBgwES",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tonelero</strong> · Habilidad: Artesanía · +5 a Fuerza · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        46,
+        46
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.QUlhME7XMnjBgwES"
+    },
+    {
+      "_id": "9WMTYadw6AcTyvUy",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Orfebre</strong> · Habilidad: Artesanía · +5 a Agilidad · +5 a Miedo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        47,
+        47
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.9WMTYadw6AcTyvUy"
+    },
+    {
+      "_id": "2aqMMioCufMZqQhd",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Bufón</strong> · Habilidad: Arte · +5 a Agilidad · +5 a Cordura",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        48,
+        48
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.2aqMMioCufMZqQhd"
+    },
+    {
+      "_id": "oYZ4aITUK805OE8h",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tintorero</strong> · Habilidad: Artesanía · +5 a Agilidad · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        49,
+        49
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.oYZ4aITUK805OE8h"
+    },
+    {
+      "_id": "h2Rko4x3t9ZJ5zdl",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cartógrafo</strong> · Habilidad: Arte · +5 a Agilidad · +5 a Miedo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        50,
+        50
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.h2Rko4x3t9ZJ5zdl"
+    },
+    {
+      "_id": "ScNdgOkE5p4PRY7D",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mercenario</strong> · Habilidad: Entrenamiento con armas · +5 a Combate · +5 a Miedo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        51,
+        51
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.ScNdgOkE5p4PRY7D"
+    },
+    {
+      "_id": "tyIE6aD06hPyejYC",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Paje</strong> · Habilidad: Cortesía · +5 a Presencia · +5 a Cordura",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        52,
+        52
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.tyIE6aD06hPyejYC"
+    },
+    {
+      "_id": "eJ85FYgKP7xjK74J",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Guardabosques</strong> · Habilidad: Supervivencia · +5 a Fuerza · +5 a Resolución",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        53,
+        53
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.eJ85FYgKP7xjK74J"
+    },
+    {
+      "_id": "7UR5z0gsd2Go2bTN",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Soldado</strong> · Habilidad: Entrenamiento con armas · +5 a Combate · +5 a Cordura",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        54,
+        54
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.7UR5z0gsd2Go2bTN"
+    },
+    {
+      "_id": "9m5bFunGoV2GVh12",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cerrajero</strong> · Habilidad: Artesanía · +5 a Agilidad · +5 a Miedo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        55,
+        55
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.9m5bFunGoV2GVh12"
+    },
+    {
+      "_id": "i58s2e8tOJQMlhF0",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Posadero</strong> · Habilidad: Matemáticas · +5 a Presencia · +5 a Resolución",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        56,
+        56
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.i58s2e8tOJQMlhF0"
+    },
+    {
+      "_id": "qJo5iv9eyDOtjIya",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Contrabandista</strong> · Habilidad: Bandidaje · +5 a Combate · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        57,
+        57
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.qJo5iv9eyDOtjIya"
+    },
+    {
+      "_id": "GJHmjeqK8nBBYaT7",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Actor</strong> · Habilidad: Arte · +5 a Presencia · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        58,
+        58
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.GJHmjeqK8nBBYaT7"
+    },
+    {
+      "_id": "rBwQHZLZ084J8cUn",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Poeta</strong> · Habilidad: Arte · +5 a Intelecto · +5 a Miedo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        59,
+        59
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.rBwQHZLZ084J8cUn"
+    },
+    {
+      "_id": "4raGFSJbQ9QtnXrP",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Malabarista</strong> · Habilidad: Soltura · +5 a Agilidad · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        60,
+        60
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.4raGFSJbQ9QtnXrP"
+    },
+    {
+      "_id": "fzOEi4LtyYyK7Jw6",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Acróbata</strong> · Habilidad: Soltura · +5 a Agilidad · +5 a Miedo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        61,
+        61
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.fzOEi4LtyYyK7Jw6"
+    },
+    {
+      "_id": "XjQUjdzgt2f8vBxE",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Músico</strong> · Habilidad: Arte (música) · +5 a Agilidad · +5 a Cordura",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        62,
+        62
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.XjQUjdzgt2f8vBxE"
+    },
+    {
+      "_id": "yGEVKcLWnwJytAZu",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Entrenador de animales</strong> · Habilidad: Manejar animales · +5 a Presencia · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        63,
+        63
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.yGEVKcLWnwJytAZu"
+    },
+    {
+      "_id": "Y6HPszvVkNNrP3em",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cantante</strong> · Habilidad: Arte (cantar) · +5 a Presencia · +5 a Miedo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        64,
+        64
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.Y6HPszvVkNNrP3em"
+    },
+    {
+      "_id": "RcSS00Mm3slsvJam",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Lutier</strong> · Habilidad: Arte · +5 a Agilidad · +5 a Cordura",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        65,
+        65
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.RcSS00Mm3slsvJam"
+    },
+    {
+      "_id": "MUco6ezSuVoxZWZS",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Abad</strong> · Habilidad: Religión · +5 a Presencia · +5 a Fe",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        66,
+        66
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.MUco6ezSuVoxZWZS"
+    },
+    {
+      "_id": "Ny4YYbG0GAIYMR2o",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Halconero</strong> · Habilidad: Manejar animales · +5 a Agilidad · +5 a Resolución",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        67,
+        67
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.Ny4YYbG0GAIYMR2o"
+    },
+    {
+      "_id": "0dZ0wOyDYzzkDg4z",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mozo de cuadra</strong> · Habilidad: Manejar animales · +5 a Fuerza · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        68,
+        68
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.0dZ0wOyDYzzkDg4z"
+    },
+    {
+      "_id": "aGiwmRReBCLIuxCQ",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Anacoreta</strong> · Habilidad: Religión · +5 a Intelecto · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        69,
+        69
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.aGiwmRReBCLIuxCQ"
+    },
+    {
+      "_id": "5DfjnsB0cxuwaOUE",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cocinero</strong> · Habilidad: Artesanía · +5 a Fuerza · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        70,
+        70
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.5DfjnsB0cxuwaOUE"
+    },
+    {
+      "_id": "eNm2Vqt56l38DbzH",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Preboste</strong> · Habilidad: Matemáticas · +5 a Intelecto · +5 a Cordura",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        71,
+        71
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.eNm2Vqt56l38DbzH"
+    },
+    {
+      "_id": "hg9tiZIEGhibZSKG",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Dramaturgo</strong> · Habilidad: Leer y escribir · +5 a Intelecto · +5 a Miedo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        72,
+        72
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.hg9tiZIEGhibZSKG"
+    },
+    {
+      "_id": "oP1x1JnDlRanoEZ0",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Fraile</strong> · Habilidad: Religión · +5 a Intelecto · +5 a Fe",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        73,
+        73
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.oP1x1JnDlRanoEZ0"
+    },
+    {
+      "_id": "moDxsy3gYqhoTsoJ",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Monje</strong> · Habilidad: Leer y escribir · +5 a Fuerza · +5 a Fe",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        74,
+        74
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.moDxsy3gYqhoTsoJ"
+    },
+    {
+      "_id": "o6QYcn1xASNin81d",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cantor</strong> · Habilidad: Arte (cantar) · +5 a Presencia · +5 a Fe",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        75,
+        75
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.o6QYcn1xASNin81d"
+    },
+    {
+      "_id": "PS3CqTawHmmWy6QH",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sacristán</strong> · Habilidad: Regatear · +5 a Intelecto · +5 a Fe",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        76,
+        76
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.PS3CqTawHmmWy6QH"
+    },
+    {
+      "_id": "10jjC7BCKpzYldII",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Obispo</strong> · Habilidad: Religión o cortesía · +5 a Presencia · +5 a Fe",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        77,
+        77
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.10jjC7BCKpzYldII"
+    },
+    {
+      "_id": "dhcAPP8eLHDJ8oeM",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Vicario</strong> · Habilidad: Leer y escribir · +5 a Presencia · +5 a Fe",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        78,
+        78
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.dhcAPP8eLHDJ8oeM"
+    },
+    {
+      "_id": "2CGNkdEHeyeKTTh9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Arquero</strong> · Habilidad: Tiro con arco · +5 a Combate · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        79,
+        79
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.2CGNkdEHeyeKTTh9"
+    },
+    {
+      "_id": "aKgg2lKPHAP0yYu9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Grabador</strong> · Habilidad: Leer y escribir · +5 a Agilidad · +5 a Cordura",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        80,
+        80
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.aKgg2lKPHAP0yYu9"
+    },
+    {
+      "_id": "SAmWq3zeupUpceJk",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Portaantorchas</strong> · Habilidad: Saber local · +5 a Agilidad · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        81,
+        81
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.SAmWq3zeupUpceJk"
+    },
+    {
+      "_id": "AVZgMbWinxJBX1Rb",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Carbonero</strong> · Habilidad: Saber local · +5 a Fuerza · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        82,
+        82
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.AVZgMbWinxJBX1Rb"
+    },
+    {
+      "_id": "J1o70OgjMndQENfa",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Fundidor</strong> · Habilidad: Manitas · +5 a Fuerza · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        83,
+        83
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.J1o70OgjMndQENfa"
+    },
+    {
+      "_id": "iszPxdArxz4QkLCD",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Arquitecto</strong> · Habilidad: Arte · +5 a Intelecto · +5 a Cordura",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        84,
+        84
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.iszPxdArxz4QkLCD"
+    },
+    {
+      "_id": "JF1kL09N1ZLKktQD",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Cazador de ratas</strong> · Habilidad: Soltura · +5 a Agilidad · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        85,
+        85
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.JF1kL09N1ZLKktQD"
+    },
+    {
+      "_id": "bj4Ol2LNmT7v8dQg",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Pregonero</strong> · Habilidad: Saber local · +5 a Presencia · +5 a Miedo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        86,
+        86
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.bj4Ol2LNmT7v8dQg"
+    },
+    {
+      "_id": "OFwsxR8L1UdGJWQv",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Conductor de carromato</strong> · Habilidad: Pilotar (tierra) · +5 a Agilidad · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        87,
+        87
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.OFwsxR8L1UdGJWQv"
+    },
+    {
+      "_id": "ulgehaZArJ2ioz8G",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Alguacil</strong> · Habilidad: Entrenamiento con armas · +5 a Presencia · +5 a Miedo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        88,
+        88
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.ulgehaZArJ2ioz8G"
+    },
+    {
+      "_id": "xfADY9RihjgLJfOO",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Herrero de reliquias</strong> · Habilidad: Herrería · +5 a Agilidad · +5 a Resolución",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        89,
+        89
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.xfADY9RihjgLJfOO"
+    },
+    {
+      "_id": "aUYwrzHT1tpomfw0",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Grabador de reliquias</strong> · Habilidad: Artesanía · +5 a Agilidad · +5 a Fe",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        90,
+        90
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.aUYwrzHT1tpomfw0"
+    },
+    {
+      "_id": "jl4LoseCGxXMzTZ2",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Desarticulador de reliquias</strong> · Habilidad: Artesanía · +5 a Fuerza · +5 a Fe",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        91,
+        91
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.jl4LoseCGxXMzTZ2"
+    },
+    {
+      "_id": "9E3HqbXd4BaPEaWe",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Guardia de caravana</strong> · Habilidad: E. armas o Tiro con arco · +5 a Combate · +5 a Cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        92,
+        92
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.9E3HqbXd4BaPEaWe"
+    },
+    {
+      "_id": "ufZPN0Ra8igihMIW",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Peregrino</strong> · Habilidad: Saber local · +5 a A elegir · +5 a Resolución",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        93,
+        93
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.ufZPN0Ra8igihMIW"
+    },
+    {
+      "_id": "7fvivaaFrvJO0OyG",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Quesero</strong> · Habilidad: Artesanía · +5 a Fuerza · +5 a Resolución",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        94,
+        94
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.7fvivaaFrvJO0OyG"
+    },
+    {
+      "_id": "uOPbzgVCZel99HS1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Inscriptor de oraciones</strong> · Habilidad: Artesanía · +5 a Intelecto · +5 a Fe",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        95,
+        95
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.uOPbzgVCZel99HS1"
+    },
+    {
+      "_id": "tJKZpnMxuQaLMHJU",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Flagelante</strong> · Habilidad: Primeros auxilios · +5 a Salud · +5 a Fe",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        96,
+        96
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.tJKZpnMxuQaLMHJU"
+    },
+    {
+      "_id": "t1NB9IfVaOiXH9qP",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sacerdote guerrero</strong> · Habilidad: Entrenamiento con armas · +5 a Combate · +5 a Fe",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        97,
+        97
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.t1NB9IfVaOiXH9qP"
+    },
+    {
+      "_id": "RMrzMBwSSGiReqAC",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Perseguidor de demonios</strong> · Habilidad: Religión · +5 a Intelecto · +5 a Resolución",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        98,
+        98
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.RMrzMBwSSGiReqAC"
+    },
+    {
+      "_id": "JG045eXUGIPgGeGY",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Inquisidor</strong> · Habilidad: Religión · +5 a A elegir · +5 a Fe",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        99,
+        99
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!0NgJZYjiq2QXKPW3.JG045eXUGIPgGeGY"
+    }
+  ],
+  "folder": "yt83RetOKxsdqezw",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!0NgJZYjiq2QXKPW3"
+}

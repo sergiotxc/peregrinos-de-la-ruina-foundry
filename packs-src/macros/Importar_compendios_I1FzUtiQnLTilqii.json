@@ -1,0 +1,20 @@
+{
+  "_id": "I1FzUtiQnLTilqii",
+  "name": "Importar compendios",
+  "type": "script",
+  "command": "game.peregrinos.importarCompendios();",
+  "img": "icons/svg/book.svg",
+  "scope": "global",
+  "folder": null,
+  "sort": 6,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!macros!I1FzUtiQnLTilqii"
+}

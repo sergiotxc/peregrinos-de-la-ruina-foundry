@@ -1,0 +1,65 @@
+{
+  "_id": "Bsg3n99GW2gOY2ZH",
+  "name": "Hay solaz en la calidez de las escrituras",
+  "type": "plegaria",
+  "img": "icons/svg/holy-shield.svg",
+  "system": {
+    "tipo": "hablada",
+    "longitud": "3 asaltos",
+    "efecto": "Un objetivo que se ofrezca cae en un profundo sueño toda una noche (+5 a Salud).",
+    "duracion": "8 horas",
+    "coste": "",
+    "descripcion": "<p><strong>Longitud:</strong> 3 asaltos · <strong>Duración:</strong> 8 horas</p><p><strong>Efecto:</strong> Un objetivo que se ofrezca cae en un profundo sueño toda una noche (+5 a Salud).</p><p>Las plegarias habladas se aprenden durante el extenso entrenamiento que recibe el clero. Deben ser pronunciadas con precisión además de oídas para surtir efecto. El clero puede elevar estas plegarias con una tirada exitosa de Fe.</p>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "curar",
+        "etiqueta": "Al despertar: +5 de Salud",
+        "formula": "5",
+        "clave": "",
+        "nombre": "",
+        "texto": "",
+        "objetivo": "objetivos",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "gdqqlUc7U56smUAa",
+  "sort": 3,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!Bsg3n99GW2gOY2ZH"
+}

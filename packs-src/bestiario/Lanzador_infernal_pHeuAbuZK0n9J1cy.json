@@ -1,0 +1,266 @@
+{
+  "_id": "pHeuAbuZK0n9J1cy",
+  "name": "Lanzador infernal",
+  "type": "criatura",
+  "img": "icons/svg/combat.svg",
+  "folder": "v1Wd85xHZxDv9Taa",
+  "sort": 48,
+  "system": {
+    "grupo": "Soldados infernales",
+    "combate": 55,
+    "instinto": 35,
+    "pa": {
+      "value": 1,
+      "max": 1
+    },
+    "heridas": {
+      "value": 0,
+      "max": 2
+    },
+    "salud": {
+      "value": 10,
+      "max": 10
+    },
+    "ee": {
+      "value": 0,
+      "max": 0
+    },
+    "nivelDemonio": 0,
+    "feEspectadores": 0,
+    "heridasExtra": "",
+    "pagina": "76",
+    "origen": "basico",
+    "descripcion": "<p class=\"pdr-stat\"><strong>C: 55 · PA: 1 · I: 35 · H: 2(10)</strong></p><p>Algunas bocas del Infierno son capaces de escupir criaturas físicas del averno. Estos seres infernales podrían ser las almas de los condenados, reencarnadas en carne infernal y transformadas en armas, o demonios menores capaces de tomar forma gracias a la concentración de energía de una boca del Infierno cercana.</p><p>Cuerpos modificados para arrojar, disparar y lanzar proyectiles (de alcance variable, se indica a continuación).</p>\n<p><strong>Boca escupidora:</strong> Ojos enormes y una gran boca distendida. Alcance de adyacente (1d5 objetivos) a tiro de piedra (1d5 objetivos, tirada de Agilidad para esquivarlo). Cada lanzador infernal produce un tipo distinto de vómito.</p>\n<ul><li><strong>Ácido:</strong> Ataca la armadura, destruyendo 1d5 PA cada asalto y causando 1d10 de daño corrosivo una vez la armadura ha sido destruida.</li>\n<li><strong>Pegajoso:</strong> Te deja inmóvil hasta que pases una tirada de Fuerza.</li>\n<li><strong>Infeccioso:</strong> Salvación de cuerpo o contraes una enfermedad de la tabla de enfermedades.</li></ul>\n<p><strong>Brazos arco:</strong> Brazos retorcidos con ligamentos como cuerdas. Alcance de tiro de piedra a arco, infligiendo 1d10 de daño perforante a un objetivo.</p>\n<p><strong>Lanzadores de pólvora:</strong> Cubiertos de hollín y cenizas, los acompaña el hedor del azufre y la madera quemada. Tienen grandes vientres y extremidades reemplazados por cañones metálicos.</p>\n<ul><li><strong>Cañones de brazos:</strong> De tiro de piedra a arco, y de ahí a fuera de alcance (hasta 500 pasos), infligiendo 3d10 de daño a un objetivo y 2d10 a cualquiera cerca.</li>\n<li><strong>Barriga trabuco:</strong> De adyacente a tiro de piedra, inflige 3d5 de daño a 1d5 objetivos.</li></ul><p><strong>Ataques:</strong> Vómito ácido  (Ataca la armadura: destruye 1d5 PA cada asalto y causa 1d10 de daño corrosivo una vez destruida la armadura. De adyacente (1d5 objetivos) a tiro de piedra (1d5 objetivos, tirada de Agilidad para esquivarlo).); Brazos arco 1d10 (De tiro de piedra a arco, a un objetivo.); Cañones de brazos 3d10 (Hasta 500 pasos; 2d10 a cualquiera cerca.); Barriga trabuco 3d5 (De adyacente a tiro de piedra.)</p>",
+    "demonio": true
+  },
+  "items": [
+    {
+      "_id": "JsepKLKAZmiJmOiu",
+      "name": "Vómito ácido",
+      "type": "ataque",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "tirada": "combate",
+        "modo": "",
+        "herida": "",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "1d10",
+        "danoExtraTexto": "Daño corrosivo (armadura ya destruida)",
+        "tiradaLibre": "1d5",
+        "tiradaLibreTexto": "PA destruida este asalto",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "",
+        "especial": "Ataca la armadura: destruye 1d5 PA cada asalto y causa 1d10 de daño corrosivo una vez destruida la armadura. De adyacente (1d5 objetivos) a tiro de piedra (1d5 objetivos, tirada de Agilidad para esquivarlo).",
+        "descripcion": "<p>Ataca la armadura: destruye 1d5 PA cada asalto y causa 1d10 de daño corrosivo una vez destruida la armadura. De adyacente (1d5 objetivos) a tiro de piedra (1d5 objetivos, tirada de Agilidad para esquivarlo).</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!pHeuAbuZK0n9J1cy.JsepKLKAZmiJmOiu"
+    },
+    {
+      "_id": "KTQllZ1QWoJ9tFbZ",
+      "name": "Brazos arco",
+      "type": "ataque",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "tirada": "combate",
+        "modo": "",
+        "herida": "perforante",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "1d10",
+        "especial": "De tiro de piedra a arco, a un objetivo.",
+        "descripcion": "<p>De tiro de piedra a arco, a un objetivo.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!pHeuAbuZK0n9J1cy.KTQllZ1QWoJ9tFbZ"
+    },
+    {
+      "_id": "UGQjMbGyQbFrlAg4",
+      "name": "Cañones de brazos",
+      "type": "ataque",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "tirada": "combate",
+        "modo": "",
+        "herida": "fuego",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "2d10",
+        "danoExtraTexto": "A cualquiera cerca",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "3d10",
+        "especial": "Hasta 500 pasos; 2d10 a cualquiera cerca.",
+        "descripcion": "<p>Hasta 500 pasos; 2d10 a cualquiera cerca.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 2,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!pHeuAbuZK0n9J1cy.UGQjMbGyQbFrlAg4"
+    },
+    {
+      "_id": "PKoCUZnbOIk6QqOZ",
+      "name": "Barriga trabuco",
+      "type": "ataque",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "tirada": "combate",
+        "modo": "",
+        "herida": "fuego",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "1d5",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "1d5",
+        "tiradaLibreTexto": "objetivos",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "3d5",
+        "especial": "De adyacente a tiro de piedra.",
+        "descripcion": "<p>De adyacente a tiro de piedra.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 3,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!pHeuAbuZK0n9J1cy.PKoCUZnbOIk6QqOZ"
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "prototypeToken": {
+    "name": "Lanzador infernal",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "bar2": {
+      "attribute": "heridas"
+    },
+    "texture": {
+      "src": "icons/svg/combat.svg"
+    },
+    "width": 1,
+    "height": 1,
+    "sight": {
+      "enabled": false
+    }
+  },
+  "_key": "!actors!pHeuAbuZK0n9J1cy"
+}

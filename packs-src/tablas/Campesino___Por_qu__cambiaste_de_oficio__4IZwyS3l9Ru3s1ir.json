@@ -1,0 +1,123 @@
+{
+  "_id": "4IZwyS3l9Ru3s1ir",
+  "name": "Campesino: ¿Por qué cambiaste de oficio?",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d5",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "gZXRrW6NT4jzm6GS",
+      "type": "text",
+      "name": "",
+      "description": "Te despertaste sin recuerdos de tu vida anterior.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!4IZwyS3l9Ru3s1ir.gZXRrW6NT4jzm6GS"
+    },
+    {
+      "_id": "o1h6uEO5egKvs1M4",
+      "type": "text",
+      "name": "",
+      "description": "Te viste forzado a trabajar con tus manos a resultas de un proceso legal (secular o religioso).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!4IZwyS3l9Ru3s1ir.o1h6uEO5egKvs1M4"
+    },
+    {
+      "_id": "zabURQONU4IeMHeH",
+      "type": "text",
+      "name": "",
+      "description": "La forma que tenías antes de ganarte la vida fue destruida por completo. ¿Cómo?",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!4IZwyS3l9Ru3s1ir.zabURQONU4IeMHeH"
+    },
+    {
+      "_id": "zVmNkxWssTt2H2OF",
+      "type": "text",
+      "name": "",
+      "description": "Odiabas tu trabajo anterior. ¿Por qué?",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!4IZwyS3l9Ru3s1ir.zVmNkxWssTt2H2OF"
+    },
+    {
+      "_id": "N6U7koXUpCiWGJ6c",
+      "type": "text",
+      "name": "",
+      "description": "Es una penitencia autoimpuesta para escapar de tu pasado pecaminoso.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!4IZwyS3l9Ru3s1ir.N6U7koXUpCiWGJ6c"
+    }
+  ],
+  "folder": "yt83RetOKxsdqezw",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!4IZwyS3l9Ru3s1ir"
+}

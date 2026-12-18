@@ -1,0 +1,223 @@
+{
+  "_id": "XTymro8iylFxjLvM",
+  "name": "Juramentados: armas de la banda",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "HfUiDRZcKQwt5Fb5",
+      "type": "text",
+      "name": "",
+      "description": "Tahalí Azul: látigos/garrotes",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!XTymro8iylFxjLvM.HfUiDRZcKQwt5Fb5"
+    },
+    {
+      "_id": "xSg7llIwKrcbBCIx",
+      "type": "text",
+      "name": "",
+      "description": "Candallero: hachas de batalla/frascos de aceite",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!XTymro8iylFxjLvM.xSg7llIwKrcbBCIx"
+    },
+    {
+      "_id": "c7UJkcdqRemgKNAn",
+      "type": "text",
+      "name": "",
+      "description": "Flat Jack/Jane: dagas oxidadas",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!XTymro8iylFxjLvM.c7UJkcdqRemgKNAn"
+    },
+    {
+      "_id": "B7lCes4aB9HCzKCn",
+      "type": "text",
+      "name": "",
+      "description": "Necio Dorado: espadas con tinte dorado",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!XTymro8iylFxjLvM.B7lCes4aB9HCzKCn"
+    },
+    {
+      "_id": "KQEozaokfz0sjkMz",
+      "type": "text",
+      "name": "",
+      "description": "Pushermun: dardos/dagas",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!XTymro8iylFxjLvM.KQEozaokfz0sjkMz"
+    },
+    {
+      "_id": "afyPfPcOThxH3lFW",
+      "type": "text",
+      "name": "",
+      "description": "Saffright: ballestas/bastones",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!XTymro8iylFxjLvM.afyPfPcOThxH3lFW"
+    },
+    {
+      "_id": "bjnqOAzpwpKHcy6f",
+      "type": "text",
+      "name": "",
+      "description": "Aguafiestas: mazas/guadañas de guerra",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!XTymro8iylFxjLvM.bjnqOAzpwpKHcy6f"
+    },
+    {
+      "_id": "WHKhScbBQ68yVuwc",
+      "type": "text",
+      "name": "",
+      "description": "Bruja del Trueque: armas de asta",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!XTymro8iylFxjLvM.WHKhScbBQ68yVuwc"
+    },
+    {
+      "_id": "2rBS4uZ4wOZ4Mv8a",
+      "type": "text",
+      "name": "",
+      "description": "Templario de las Borlas: espadas/arcos",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!XTymro8iylFxjLvM.2rBS4uZ4wOZ4Mv8a"
+    },
+    {
+      "_id": "por3hmfXnXllJZ4F",
+      "type": "text",
+      "name": "",
+      "description": "Voz del Vacío: látigo/dagas",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!XTymro8iylFxjLvM.por3hmfXnXllJZ4F"
+    }
+  ],
+  "folder": "tC09hQ8dJHRS6qGi",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!XTymro8iylFxjLvM"
+}

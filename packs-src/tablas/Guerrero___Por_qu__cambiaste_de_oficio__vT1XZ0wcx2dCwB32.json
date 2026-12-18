@@ -1,0 +1,123 @@
+{
+  "_id": "vT1XZ0wcx2dCwB32",
+  "name": "Guerrero: ¿Por qué cambiaste de oficio?",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d5",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "eiCRWEwI9f4mNWVV",
+      "type": "text",
+      "name": "",
+      "description": "Encontraste armas y armadura en un cadáver y te las quedaste.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!vT1XZ0wcx2dCwB32.eiCRWEwI9f4mNWVV"
+    },
+    {
+      "_id": "ZTFpbzvW2hdGYSNW",
+      "type": "text",
+      "name": "",
+      "description": "Se convirtió en tu sueño tras oír demasiados cuentos de gloria.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!vT1XZ0wcx2dCwB32.ZTFpbzvW2hdGYSNW"
+    },
+    {
+      "_id": "57bffWpDskP5xueB",
+      "type": "text",
+      "name": "",
+      "description": "Siempre quisiste pelear y se te daba bastante bien.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!vT1XZ0wcx2dCwB32.57bffWpDskP5xueB"
+    },
+    {
+      "_id": "Bhy7PbdJo7rTnMcN",
+      "type": "text",
+      "name": "",
+      "description": "Necesitabas vengar el asesinato de un ser querido. ¿Quién fue?",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!vT1XZ0wcx2dCwB32.Bhy7PbdJo7rTnMcN"
+    },
+    {
+      "_id": "FALDhiar9ddfpPbW",
+      "type": "text",
+      "name": "",
+      "description": "Te reclutaron.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!vT1XZ0wcx2dCwB32.FALDhiar9ddfpPbW"
+    }
+  ],
+  "folder": "yt83RetOKxsdqezw",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!vT1XZ0wcx2dCwB32"
+}

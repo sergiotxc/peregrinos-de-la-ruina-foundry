@@ -1,0 +1,119 @@
+{
+  "_id": "JieY90gOtbR5SmPA",
+  "name": "Infante infernal",
+  "type": "criatura",
+  "img": "icons/svg/terror.svg",
+  "folder": "TU1W6zHsXFrjxZds",
+  "sort": 50,
+  "system": {
+    "grupo": "Bestias infernales",
+    "combate": 55,
+    "instinto": 25,
+    "pa": {
+      "value": 2,
+      "max": 2
+    },
+    "heridas": {
+      "value": 0,
+      "max": 2
+    },
+    "salud": {
+      "value": 10,
+      "max": 10
+    },
+    "ee": {
+      "value": 0,
+      "max": 0
+    },
+    "nivelDemonio": 0,
+    "feEspectadores": 0,
+    "heridasExtra": "",
+    "pagina": "77",
+    "origen": "basico",
+    "descripcion": "<p class=\"pdr-stat\"><strong>C: 55 · PA: 2 · I: 25 · H: 2(10)</strong></p><p>Humanoides con rasgos demoníacos como ojos brillantes, cuernos, escamas, garras y múltiples ojos y bocas.</p><p><strong>Ataques:</strong> Arma como su arma (El daño de su arma se basa en la tabla de armas en la guarda frontal del libro.)</p>",
+    "demonio": true
+  },
+  "items": [
+    {
+      "_id": "fpOKX9v5ciIzSR2F",
+      "name": "Arma",
+      "type": "ataque",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "tirada": "combate",
+        "modo": "",
+        "herida": "",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "@arma",
+        "especial": "El daño de su arma se basa en la tabla de armas en la guarda frontal del libro.",
+        "descripcion": "<p>El daño de su arma se basa en la tabla de armas en la guarda frontal del libro.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!JieY90gOtbR5SmPA.fpOKX9v5ciIzSR2F"
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "prototypeToken": {
+    "name": "Infante infernal",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "bar2": {
+      "attribute": "heridas"
+    },
+    "texture": {
+      "src": "icons/svg/terror.svg"
+    },
+    "width": 1,
+    "height": 1,
+    "sight": {
+      "enabled": false
+    }
+  },
+  "_key": "!actors!JieY90gOtbR5SmPA"
+}

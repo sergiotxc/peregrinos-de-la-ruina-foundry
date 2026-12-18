@@ -1,0 +1,223 @@
+{
+  "_id": "N7sVVqXRYP7zVOyl",
+  "name": "Soberano Olvidado: nombre",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "cVTgSVbOnavKlbjq",
+      "type": "text",
+      "name": "",
+      "description": "Windsor",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!N7sVVqXRYP7zVOyl.cVTgSVbOnavKlbjq"
+    },
+    {
+      "_id": "61L1o3sRJEmr1ffZ",
+      "type": "text",
+      "name": "",
+      "description": "Byron",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!N7sVVqXRYP7zVOyl.61L1o3sRJEmr1ffZ"
+    },
+    {
+      "_id": "oAsaANZ64ALPZMYY",
+      "type": "text",
+      "name": "",
+      "description": "Stroud",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!N7sVVqXRYP7zVOyl.oAsaANZ64ALPZMYY"
+    },
+    {
+      "_id": "L5UjOOzIUNz7HzON",
+      "type": "text",
+      "name": "",
+      "description": "Lightfoot",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!N7sVVqXRYP7zVOyl.L5UjOOzIUNz7HzON"
+    },
+    {
+      "_id": "KsefjElMBSEUgvjs",
+      "type": "text",
+      "name": "",
+      "description": "Gregarin",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!N7sVVqXRYP7zVOyl.KsefjElMBSEUgvjs"
+    },
+    {
+      "_id": "MYuGsXJihzW7IfTF",
+      "type": "text",
+      "name": "",
+      "description": "Macheze",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!N7sVVqXRYP7zVOyl.MYuGsXJihzW7IfTF"
+    },
+    {
+      "_id": "5wokrMCA6goENgal",
+      "type": "text",
+      "name": "",
+      "description": "Dewthorne",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!N7sVVqXRYP7zVOyl.5wokrMCA6goENgal"
+    },
+    {
+      "_id": "oCUFLGX8N6WczAKR",
+      "type": "text",
+      "name": "",
+      "description": "Ironhand",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!N7sVVqXRYP7zVOyl.oCUFLGX8N6WczAKR"
+    },
+    {
+      "_id": "gToYiQJor49A1K1v",
+      "type": "text",
+      "name": "",
+      "description": "Volfe",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!N7sVVqXRYP7zVOyl.gToYiQJor49A1K1v"
+    },
+    {
+      "_id": "4wegEgacgaeEI4Jw",
+      "type": "text",
+      "name": "",
+      "description": "Braunhauer",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!N7sVVqXRYP7zVOyl.4wegEgacgaeEI4Jw"
+    }
+  ],
+  "folder": "tC09hQ8dJHRS6qGi",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!N7sVVqXRYP7zVOyl"
+}

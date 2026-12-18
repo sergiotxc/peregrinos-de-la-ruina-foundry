@@ -1,0 +1,45 @@
+{
+  "_id": "m5XRlfsZZ4F8T6Dh",
+  "name": "Pluma, tintero, pergamino",
+  "type": "equipo",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "categoria": "general",
+    "cantidad": 1,
+    "coste": "8",
+    "efecto": "",
+    "caracteristica": "",
+    "origen": "basico",
+    "descripcion": "<p><strong>Coste:</strong> 8</p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!m5XRlfsZZ4F8T6Dh"
+}

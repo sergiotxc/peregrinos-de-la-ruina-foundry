@@ -1,0 +1,26 @@
+{
+  "_id": "Rve5r86urCGOaMWr",
+  "name": "Cazar y pescar",
+  "type": "habilidad",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "nivel": "aprendiz",
+    "docta": false,
+    "segmentos": 0,
+    "origen": "basico",
+    "descripcion": "<p>El conocimiento de los rastros y hábitos de la fauna, así como la forma de matarla y limpiarla.</p>"
+  },
+  "effects": [],
+  "folder": "cGxSoLNsmOOppfaY",
+  "sort": 5,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!Rve5r86urCGOaMWr"
+}

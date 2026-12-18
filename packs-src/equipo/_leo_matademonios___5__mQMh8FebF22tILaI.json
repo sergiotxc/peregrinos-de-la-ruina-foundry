@@ -1,0 +1,77 @@
+{
+  "_id": "mQMh8FebF22tILaI",
+  "name": "Óleo matademonios (×5)",
+  "type": "equipo",
+  "img": "icons/svg/acid.svg",
+  "system": {
+    "categoria": "unto",
+    "cantidad": 1,
+    "coste": "100",
+    "efecto": "Ignora la invulnerabilidad de un demonio y añade 1d5 extra al daño cuando se aplica al arma. Dura todo un combate.",
+    "caracteristica": "",
+    "origen": "basico",
+    "descripcion": "<p><strong>Efecto:</strong> Ignora la invulnerabilidad de un demonio y añade 1d5 extra al daño cuando se aplica al arma. Dura todo un combate.</p><p><strong>Coste:</strong> 100</p>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "efecto",
+        "etiqueta": "Aplicar a un arma (todo el combate)",
+        "formula": "",
+        "clave": "",
+        "nombre": "Óleo matademonios",
+        "texto": "",
+        "objetivo": "arma",
+        "duracion": "combate",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [
+          {
+            "clave": "",
+            "valor": 0,
+            "modo": "bono",
+            "habilidad": "",
+            "condicion": "",
+            "soloCuerpo": false,
+            "danoDemonios": "1d5",
+            "hiereDemonios": true
+          }
+        ],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 5,
+      "max": 5
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!mQMh8FebF22tILaI"
+}

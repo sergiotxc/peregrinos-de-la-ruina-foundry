@@ -1,0 +1,54 @@
+{
+  "_id": "0qkaAaHVp0hE3eTO",
+  "name": "Globo ocular en líquido de Scibyn",
+  "type": "reliquia",
+  "img": "icons/svg/holy-shield.svg",
+  "system": {
+    "santo": "Scibyn",
+    "patronazgo": "Secretos y fórmulas",
+    "poder": "+5 a sabiduría antigua",
+    "resonancia": 3,
+    "descripcion": "<p><strong>Santo:</strong> Scibyn · <strong>Patronazgo:</strong> Secretos y fórmulas</p><p><strong>Reliquia:</strong> Globo ocular en líquido · <strong>Poder:</strong> +5 a sabiduría antigua · <strong>Resonancia:</strong> 3</p><p><em>La resonancia es el poder emitido por las reliquias. Muchos espíritus creen que pueden usar ese poder para trascender el plano mortal que los mantiene atrapados o regresar a una forma física. La resonancia de todas las reliquias que lleve un grupo se suma y se aplica al porcentaje de encontrarse con fantasmas y espíritus en ruinas.</em></p>",
+    "mods": [
+      {
+        "clave": "",
+        "valor": 5,
+        "modo": "bono",
+        "habilidad": "Sabiduría antigua",
+        "condicion": "",
+        "soloCuerpo": false,
+        "danoDemonios": "",
+        "hiereDemonios": false
+      }
+    ],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 15,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!0qkaAaHVp0hE3eTO"
+}

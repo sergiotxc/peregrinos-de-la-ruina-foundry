@@ -1,0 +1,123 @@
+{
+  "_id": "yDnxNhzkGxzTgGq6",
+  "name": "Clérigo: ¿Por qué cambiaste de oficio?",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d5",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "5CLeAoofT6JMZqAH",
+      "type": "text",
+      "name": "",
+      "description": "Te encontraste con un ángel que te inspiró.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!yDnxNhzkGxzTgGq6.5CLeAoofT6JMZqAH"
+    },
+    {
+      "_id": "jNNAJldsg2Bpp8B8",
+      "type": "text",
+      "name": "",
+      "description": "Asumiste la vida religiosa después de que todos los representantes de la Iglesia en tu pueblo murieran.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!yDnxNhzkGxzTgGq6.jNNAJldsg2Bpp8B8"
+    },
+    {
+      "_id": "t2o3XINfK5nW1OpI",
+      "type": "text",
+      "name": "",
+      "description": "Temías por el destino de tu alma. ¿Por qué?",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!yDnxNhzkGxzTgGq6.t2o3XINfK5nW1OpI"
+    },
+    {
+      "_id": "5MnEIKNzcmNyceB5",
+      "type": "text",
+      "name": "",
+      "description": "Tu amo y señor te forzó a ingresar en el servicio religioso.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!yDnxNhzkGxzTgGq6.5MnEIKNzcmNyceB5"
+    },
+    {
+      "_id": "rMOoeawzVU8SKYDd",
+      "type": "text",
+      "name": "",
+      "description": "Cuando una terrible tragedia te azotó a ti y toda tu familia, solo la Iglesia se apiadó de vosotros.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!yDnxNhzkGxzTgGq6.rMOoeawzVU8SKYDd"
+    }
+  ],
+  "folder": "yt83RetOKxsdqezw",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!yDnxNhzkGxzTgGq6"
+}

@@ -1,0 +1,68 @@
+{
+  "_id": "tsI5CmcZ5hLAXa5X",
+  "name": "Profecía",
+  "type": "afliccion",
+  "img": "icons/svg/terror.svg",
+  "system": {
+    "tipo": "desesperacion",
+    "gravedad": "",
+    "efecto": "Recibes 1d5 de Pesar y Fe.",
+    "duracion": "",
+    "activa": true,
+    "desventajas": [],
+    "criticosAPifias": false,
+    "desesperacionConD": false,
+    "descripcion": "<p><strong>5. Profecía:</strong> Recibes 1d5 de Pesar y Fe.</p>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "valor",
+        "etiqueta": "",
+        "formula": "1d5",
+        "clave": "pesar,fe",
+        "nombre": "",
+        "texto": "",
+        "objetivo": "propio",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "lPrbgJv9NqQQggWc",
+  "sort": 5,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!tsI5CmcZ5hLAXa5X"
+}

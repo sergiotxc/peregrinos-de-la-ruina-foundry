@@ -1,0 +1,47 @@
+{
+  "_id": "rVaQbu1Z7OFGKGb6",
+  "name": "Te conocen",
+  "type": "afliccion",
+  "img": "icons/svg/terror.svg",
+  "system": {
+    "tipo": "desesperacion",
+    "gravedad": "",
+    "efecto": "Es más probable que atraigas demonios porque ahora saben tu nombre.*",
+    "duracion": "",
+    "activa": true,
+    "desventajas": [],
+    "criticosAPifias": false,
+    "desesperacionConD": false,
+    "descripcion": "<p><strong>18. Te conocen:</strong> Es más probable que atraigas demonios porque ahora saben tu nombre.*</p><p><em>*Se cura estando convaleciente y usando el tratamiento que tenga más sentido (consulta «Curación y convalecencia» en las reglas).</em></p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "lPrbgJv9NqQQggWc",
+  "sort": 18,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!rVaQbu1Z7OFGKGb6"
+}

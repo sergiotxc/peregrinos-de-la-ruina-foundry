@@ -1,0 +1,311 @@
+{
+  "id": "peregrinos-ruina",
+  "title": "Peregrinos de la Ruina (no oficial, en español)",
+  "description": "Sistema no oficial para jugar a Peregrinos de la Ruina (Panic Engine) en Foundry VTT v13, con todos los textos en español y la expansión Chain Censer #1 traducida. Tiradas d100 con críticos, pifias, Pesar y desesperación; fichas de personaje, empleado y criatura; creación de personaje guiada; Mesa del Maestresala; descanso, viajes, exorcismos y generadores; compendios de clases, habilidades, equipo, bestiario, tablas y reglas.",
+  "version": "1.0.0",
+  "license": "LICENSE.txt",
+  "url": "https://github.com/sergiotxc/peregrinos-de-la-ruina-foundry",
+  "manifest": "https://raw.githubusercontent.com/sergiotxc/peregrinos-de-la-ruina-foundry/main/system.json",
+  "download": "https://github.com/sergiotxc/peregrinos-de-la-ruina-foundry/releases/download/v1.0.0/peregrinos-ruina.zip",
+  "readme": "https://github.com/sergiotxc/peregrinos-de-la-ruina-foundry#readme",
+  "bugs": "https://github.com/sergiotxc/peregrinos-de-la-ruina-foundry/issues",
+  "changelog": "https://github.com/sergiotxc/peregrinos-de-la-ruina-foundry/blob/main/CHANGELOG.md",
+  "authors": [
+    {
+      "name": "sergiotxc",
+      "url": "https://github.com/sergiotxc"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "esmodules": [
+    "module/peregrinos.mjs"
+  ],
+  "styles": [
+    "styles/peregrinos.css"
+  ],
+  "languages": [
+    {
+      "lang": "es",
+      "name": "Español",
+      "path": "lang/es.json"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "personaje": {
+        "htmlFields": [
+          "biografia",
+          "notas"
+        ]
+      },
+      "empleado": {
+        "htmlFields": [
+          "biografia"
+        ]
+      },
+      "criatura": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      }
+    },
+    "Item": {
+      "arma": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "armadura": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "equipo": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "habilidad": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "clase": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "plegaria": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "tatuaje": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "reliquia": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "afliccion": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "poder": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "ataque": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      }
+    }
+  },
+  "packs": [
+    {
+      "name": "reglas",
+      "label": "Reglas de Peregrinos de la Ruina",
+      "path": "packs/reglas",
+      "type": "JournalEntry",
+      "system": "peregrinos-ruina",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "chain-censer",
+      "label": "Chain Censer #1: reglas",
+      "path": "packs/chain-censer",
+      "type": "JournalEntry",
+      "system": "peregrinos-ruina",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "clases",
+      "label": "Clases",
+      "path": "packs/clases",
+      "type": "Item",
+      "system": "peregrinos-ruina",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "habilidades",
+      "label": "Habilidades",
+      "path": "packs/habilidades",
+      "type": "Item",
+      "system": "peregrinos-ruina",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "armas",
+      "label": "Armas",
+      "path": "packs/armas",
+      "type": "Item",
+      "system": "peregrinos-ruina",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "armaduras",
+      "label": "Armaduras",
+      "path": "packs/armaduras",
+      "type": "Item",
+      "system": "peregrinos-ruina",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "equipo",
+      "label": "Equipo",
+      "path": "packs/equipo",
+      "type": "Item",
+      "system": "peregrinos-ruina",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "plegarias",
+      "label": "Plegarias",
+      "path": "packs/plegarias",
+      "type": "Item",
+      "system": "peregrinos-ruina",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "tatuajes",
+      "label": "Tatuajes de poder",
+      "path": "packs/tatuajes",
+      "type": "Item",
+      "system": "peregrinos-ruina",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "reliquias",
+      "label": "Reliquias de los santos",
+      "path": "packs/reliquias",
+      "type": "Item",
+      "system": "peregrinos-ruina",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "aflicciones",
+      "label": "Estados, enfermedades y plagas",
+      "path": "packs/aflicciones",
+      "type": "Item",
+      "system": "peregrinos-ruina",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "poderes",
+      "label": "Poderes demoníacos",
+      "path": "packs/poderes",
+      "type": "Item",
+      "system": "peregrinos-ruina",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "bestiario",
+      "label": "Bestiario",
+      "path": "packs/bestiario",
+      "type": "Actor",
+      "system": "peregrinos-ruina",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "tablas",
+      "label": "Tablas",
+      "path": "packs/tablas",
+      "type": "RollTable",
+      "system": "peregrinos-ruina",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "macros",
+      "label": "Macros",
+      "path": "packs/macros",
+      "type": "Macro",
+      "system": "peregrinos-ruina",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Peregrinos de la Ruina",
+      "sorting": "m",
+      "color": "#7a2420",
+      "packs": [
+        "reglas",
+        "chain-censer",
+        "clases",
+        "habilidades",
+        "armas",
+        "armaduras",
+        "equipo",
+        "plegarias",
+        "tatuajes",
+        "reliquias",
+        "aflicciones",
+        "poderes",
+        "bestiario",
+        "tablas",
+        "macros"
+      ]
+    }
+  ],
+  "grid": {
+    "distance": 1,
+    "units": "pasos"
+  },
+  "primaryTokenAttribute": "salud",
+  "secondaryTokenAttribute": "pesar",
+  "initiative": "1d100"
+}

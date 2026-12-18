@@ -1,0 +1,77 @@
+{
+  "_id": "JQdNpgDbxcIAeWg2",
+  "name": "Raíz de coágulo*",
+  "type": "equipo",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "categoria": "general",
+    "cantidad": 1,
+    "coste": "75",
+    "efecto": "Salvaciones de Cordura con (V) al «invocar» durante las siguientes 1d10+5 horas. Tiñe de rojo oscuro dientes, lengua y labios. *Puede causar miedo o una reacción negativa entre la población supersticiosa.",
+    "caracteristica": "",
+    "origen": "chain",
+    "descripcion": "<p><strong>Efecto:</strong> Salvaciones de Cordura con (V) al «invocar» durante las siguientes 1d10+5 horas. Tiñe de rojo oscuro dientes, lengua y labios. *Puede causar miedo o una reacción negativa entre la población supersticiosa.</p><p><strong>Coste:</strong> 75</p><p><em>Fuente: Chain Censer #1 (traducción).</em></p>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "efecto",
+        "etiqueta": "",
+        "formula": "",
+        "clave": "",
+        "nombre": "Raíz de coágulo",
+        "texto": "",
+        "objetivo": "propio",
+        "duracion": "1d10+5 horas",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [
+          {
+            "clave": "cordura",
+            "valor": 0,
+            "modo": "ventaja",
+            "habilidad": "",
+            "condicion": "al invocar",
+            "soloCuerpo": false,
+            "danoDemonios": "",
+            "hiereDemonios": false
+          }
+        ],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 1,
+      "max": 1
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!JQdNpgDbxcIAeWg2"
+}

@@ -1,0 +1,216 @@
+{
+  "_id": "CE85u1JQOgswdwdl",
+  "name": "Necrófago",
+  "type": "criatura",
+  "img": "icons/svg/terror.svg",
+  "folder": "NX8ZWKHmBfFSGIyX",
+  "sort": 35,
+  "system": {
+    "grupo": "Demonios menores",
+    "combate": 65,
+    "instinto": 55,
+    "pa": {
+      "value": 3,
+      "max": 3
+    },
+    "heridas": {
+      "value": 0,
+      "max": 2
+    },
+    "salud": {
+      "value": 20,
+      "max": 20
+    },
+    "ee": {
+      "value": 0,
+      "max": 3
+    },
+    "nivelDemonio": 0,
+    "feEspectadores": 0,
+    "heridasExtra": "",
+    "pagina": "69",
+    "origen": "basico",
+    "descripcion": "<p class=\"pdr-stat\"><strong>C: 65 · PA: 3 · I: 55 · H: 2(20) · EE: 3</strong></p><p>Los manipuladores son demonios menores capaces de animar cuerpos muertos. La posesión de un cadáver puede producir diferentes variantes con distinta fuerza. Estas manifestaciones particulares a menudo producen un cuerpo putrefacto que se arrastra hasta perder toda la piel y carne, dejando un esqueleto andante. Los manipuladores siempre desean carne fresca y a veces se especializan en órganos específicos. Cuando el cuerpo huésped es destruido, el demonio se desmaterializa. Si se exorciza a un manipulador, el cuerpo huésped deja de estar animado.</p><p><strong>Ataques:</strong> Garras 2d5; Mordisco 1d10 (Saliva paralizante.)</p><p><strong>Saliva paralizante:</strong> Salvación de Cuerpo o las toxinas dejan a la víctima mordida inerte durante 1d10 asaltos.</p>",
+    "demonio": true
+  },
+  "items": [
+    {
+      "_id": "pMTYmToapnG4SqdU",
+      "name": "Garras",
+      "type": "ataque",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "tirada": "combate",
+        "modo": "",
+        "herida": "cortante",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "2d5",
+        "especial": "",
+        "descripcion": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!CE85u1JQOgswdwdl.pMTYmToapnG4SqdU"
+    },
+    {
+      "_id": "X7FOYzftFTPyCw6R",
+      "name": "Mordisco",
+      "type": "ataque",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "tirada": "combate",
+        "modo": "",
+        "herida": "perforante",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "1d10",
+        "tiradaLibreTexto": "asaltos inerte",
+        "salvacion": {
+          "clave": "cuerpo",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": "las toxinas lo dejan inerte durante 1d10 asaltos"
+        },
+        "dano": "1d10",
+        "especial": "Saliva paralizante.",
+        "descripcion": "<p>Saliva paralizante.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 1,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!CE85u1JQOgswdwdl.X7FOYzftFTPyCw6R"
+    },
+    {
+      "_id": "craF2xcnlbTiUuIS",
+      "name": "Saliva paralizante",
+      "type": "poder",
+      "img": "icons/svg/fire.svg",
+      "system": {
+        "tirada": "",
+        "modo": "",
+        "herida": "",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "",
+        "descripcion": "<p>Salvación de Cuerpo o las toxinas dejan a la víctima mordida inerte durante 1d10 asaltos.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!CE85u1JQOgswdwdl.craF2xcnlbTiUuIS"
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "prototypeToken": {
+    "name": "Necrófago",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "bar2": {
+      "attribute": "heridas"
+    },
+    "texture": {
+      "src": "icons/svg/terror.svg"
+    },
+    "width": 1,
+    "height": 1,
+    "sight": {
+      "enabled": false
+    }
+  },
+  "_key": "!actors!CE85u1JQOgswdwdl"
+}

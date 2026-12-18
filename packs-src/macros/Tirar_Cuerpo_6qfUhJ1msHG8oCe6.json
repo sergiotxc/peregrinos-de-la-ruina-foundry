@@ -1,0 +1,20 @@
+{
+  "_id": "6qfUhJ1msHG8oCe6",
+  "name": "Tirar Cuerpo",
+  "type": "script",
+  "command": "game.peregrinos.tirar(\"cuerpo\");",
+  "img": "icons/svg/d20-black.svg",
+  "scope": "global",
+  "folder": null,
+  "sort": 25,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!macros!6qfUhJ1msHG8oCe6"
+}

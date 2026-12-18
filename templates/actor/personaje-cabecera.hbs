@@ -1,0 +1,42 @@
+<header class="pdr-cabecera">
+  <img class="pdr-retrato" src="{{actor.img}}" data-edit="img" data-action="editImage" alt="{{actor.name}}">
+  <div class="pdr-cab-datos">
+    <div class="pdr-fila-nombre">
+      <input class="pdr-nombre" type="text" name="name" value="{{actor.name}}" placeholder="Nombre">
+      {{#if editable}}
+      {{#unless system.creado}}<button type="button" class="pdr-boton-cab pdr-principal" data-action="crear" data-tooltip="Asistente de creación de personaje"><i class="fa-solid fa-feather"></i> Crear personaje</button>{{/unless}}
+      {{#if enDescanso}}<button type="button" class="pdr-boton-cab" data-action="descanso" data-tooltip="Actividades de descanso"><i class="fa-solid fa-campground"></i> Descanso</button>{{/if}}
+      {{#if puedeGastarPM}}<button type="button" class="pdr-boton-cab pdr-oro" data-action="gastarPM" data-tooltip="Gastar puntos de mejora (atributos, salvaciones, habilidades, Salud máxima)"><i class="fa-solid fa-arrow-up-right-dots"></i> Gastar {{system.pm}} PM</button>{{/if}}
+      {{#if isGM}}{{#if system.creado}}<details class="pdr-desplegable pdr-desplegable-cab"><summary aria-label="Más acciones">⋯</summary><div class="pdr-menu">
+        <button type="button" data-action="crear"><i class="fa-solid fa-feather"></i> Recrear con el asistente</button>
+        {{#unless enDescanso}}<button type="button" data-action="descanso"><i class="fa-solid fa-campground"></i> Descanso de este personaje</button>{{/unless}}
+      </div></details>{{/if}}{{/if}}
+      {{/if}}
+    </div>
+    <div class="pdr-fila-info">
+      <label>Clase <input type="text" name="system.clase" value="{{system.clase}}"></label>
+      <label>Oficio previo <input type="text" name="system.oficio" value="{{system.oficio}}"></label>
+      <label class="corto">Nivel <input type="number" name="system.nivel" value="{{system.nivel}}"></label>
+      <label class="corto">PX <input type="number" name="system.px" value="{{system.px}}"></label>
+      <label class="corto">PM <input type="number" name="system.pm" value="{{system.pm}}"></label>
+    </div>
+    <div class="pdr-medidores">
+      <div class="pdr-medidor pdr-pesar">
+        <a class="pdr-etq" data-action="desesperacion" data-tooltip="Tirada de desesperación: 1d20 ≥ Pesar"><i class="fa-solid fa-heart-crack"></i> Pesar</a>
+        <div class="pdr-valores"><input type="number" name="system.pesar.value" value="{{system.pesar.value}}"><span class="pdr-sep">mín.</span><input type="number" name="system.pesar.min" value="{{system.pesar.min}}"></div>
+      </div>
+      <div class="pdr-medidor pdr-salud">
+        <span class="pdr-etq"><i class="fa-solid fa-heart"></i> Salud</span>
+        <div class="pdr-valores"><input type="number" name="system.salud.value" value="{{system.salud.value}}"><span class="pdr-sep">/</span>{{#if system.salud.bono}}<span class="pdr-bono" data-tooltip="Salud máxima extra de tatuajes y reliquias">+{{system.salud.bono}}</span>{{/if}}<input type="number" name="system.salud.max" value="{{system.salud.max}}"></div>
+      </div>
+      <div class="pdr-medidor pdr-heridas">
+        <a class="pdr-etq" data-action="tablaHeridas" data-tooltip="Tirar en la tabla de Heridas"><i class="fa-solid fa-droplet"></i> Heridas</a>
+        <div class="pdr-valores"><input type="number" name="system.heridas.value" value="{{system.heridas.value}}"><span class="pdr-sep">/</span><input type="number" name="system.heridas.max" value="{{system.heridas.max}}"></div>
+      </div>
+      <div class="pdr-medidor pdr-pa">
+        <span class="pdr-etq"><i class="fa-solid fa-shield-halved"></i> PA</span>
+        <div class="pdr-valores"><span class="pdr-num">{{system.pa}}</span></div>
+      </div>
+    </div>
+  </div>
+</header>

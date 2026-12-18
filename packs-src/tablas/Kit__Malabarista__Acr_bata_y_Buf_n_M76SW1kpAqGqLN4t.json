@@ -1,0 +1,123 @@
+{
+  "_id": "M76SW1kpAqGqLN4t",
+  "name": "Kit: Malabarista, Acróbata y Bufón",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d5",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "PHLryolbZwGX5iMw",
+      "type": "text",
+      "name": "",
+      "description": "Pelotas (6, cuero y corcho), atuendo llamativo (PA 1), cuerda (15 m), yesquero, cascabeles",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!M76SW1kpAqGqLN4t.PHLryolbZwGX5iMw"
+    },
+    {
+      "_id": "EsuXO9vrt9WNd3ni",
+      "type": "text",
+      "name": "",
+      "description": "Pelotas (5, piedra pulida, 1d5), ropa colorida (PA 1), cuerno, antorchas (2), saco",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!M76SW1kpAqGqLN4t.EsuXO9vrt9WNd3ni"
+    },
+    {
+      "_id": "k20oCM3KczP0jugX",
+      "type": "text",
+      "name": "",
+      "description": "Dagas (4, de malabares, 1d5), cuero (PA 3), frasco de aceite (2), gancho de escalada",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!M76SW1kpAqGqLN4t.k20oCM3KczP0jugX"
+    },
+    {
+      "_id": "98SLa92zWASasTYJ",
+      "type": "text",
+      "name": "",
+      "description": "Mazas (3, 1d5), ropa manchada (PA 1), tambor (sencillo), pandereta, dados (3)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!M76SW1kpAqGqLN4t.98SLa92zWASasTYJ"
+    },
+    {
+      "_id": "R0c5abiLanxQUM5a",
+      "type": "text",
+      "name": "",
+      "description": "Túnica colorida (PA 1), anillas (pequeñas, 5), aros (grandes, 2), pértiga (3 m), flauta",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!M76SW1kpAqGqLN4t.R0c5abiLanxQUM5a"
+    }
+  ],
+  "folder": "pdoPGk60OMAUEq2H",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!M76SW1kpAqGqLN4t"
+}

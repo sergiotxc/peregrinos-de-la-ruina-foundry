@@ -1,0 +1,47 @@
+{
+  "_id": "yS2qJR50lcvie6TB",
+  "name": "Desesperado",
+  "type": "afliccion",
+  "img": "icons/svg/terror.svg",
+  "system": {
+    "tipo": "desesperacion",
+    "gravedad": "",
+    "efecto": "Todos los críticos se convierten en pifias.*",
+    "duracion": "",
+    "activa": true,
+    "desventajas": [],
+    "criticosAPifias": true,
+    "desesperacionConD": false,
+    "descripcion": "<p><strong>10. Desesperado:</strong> Todos los críticos se convierten en pifias.*</p><p><em>*Se cura estando convaleciente y usando el tratamiento que tenga más sentido (consulta «Curación y convalecencia» en las reglas).</em></p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "lPrbgJv9NqQQggWc",
+  "sort": 10,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!yS2qJR50lcvie6TB"
+}

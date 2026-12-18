@@ -1,0 +1,363 @@
+{
+  "_id": "cYuldL6MoIh7F4Cg",
+  "name": "Poderes demoníacos (al azar)",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d17",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "KvAiVbpdiTongadL",
+      "type": "text",
+      "name": "",
+      "description": "Adormecer: Una ola de calor hace que pierdas la sensibilidad en la extremidades y cuerpo. Salvación de Cuerpo para evitar perder 1d10 de Agilidad (objetivo adicional por cada nivel impar).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!cYuldL6MoIh7F4Cg.KvAiVbpdiTongadL"
+    },
+    {
+      "_id": "0aCeO4tTPYL9Wy1c",
+      "type": "text",
+      "name": "",
+      "description": "Azote: Un látigo, cola o tentáculo que trata de agarrarte o hacerte caer: tirada de Agilidad para evitarlo. Dejas caer el arma o escudo si ataca el brazo o te derriba si ataca la pierna.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!cYuldL6MoIh7F4Cg.0aCeO4tTPYL9Wy1c"
+    },
+    {
+      "_id": "EOHgKcQI8IGginth",
+      "type": "text",
+      "name": "",
+      "description": "Bola de fuego: Una explosión de fuego. 2d10 de daño a todos los que estén a tiro de piedra. Salvación de Cuerpo o prendes en llamas (1d10 de daño hasta que se apague).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!cYuldL6MoIh7F4Cg.EOHgKcQI8IGginth"
+    },
+    {
+      "_id": "pm71DOYWH9TcilXR",
+      "type": "text",
+      "name": "",
+      "description": "Congelar: Ausencia de calor. 1d10 de daño, salvación de Cuerpo para reducirlo a la mitad (+1d5 de daño por nivel del demonio y objetivo adicional por cada nivel impar).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!cYuldL6MoIh7F4Cg.pm71DOYWH9TcilXR"
+    },
+    {
+      "_id": "6Rl7uHO8QIyDpF5S",
+      "type": "text",
+      "name": "",
+      "description": "Grito: Un horrible grito fuerza una salvación de Miedo a todos los que estén adyacentes y a tiro de piedra. 1d10 de daño (la mitad si pasas la salvación) y +1d5 de Pesar.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!cYuldL6MoIh7F4Cg.6Rl7uHO8QIyDpF5S"
+    },
+    {
+      "_id": "b1yStUUJHTaoGx3U",
+      "type": "text",
+      "name": "",
+      "description": "Enjambre: Emite un enjambre de moscas, arañas o escarabajos. 1d5 de daño por asalto y (D) a las tiradas de Combate y Agilidad (objetivo adicional por cada nivel impar).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!cYuldL6MoIh7F4Cg.b1yStUUJHTaoGx3U"
+    },
+    {
+      "_id": "QtDfpRsihx7cr8i2",
+      "type": "text",
+      "name": "",
+      "description": "Envolver: Te oprime con brazos, tentáculos, alas, etc. 1d5 de daño a PA y Salud por asalto (+1d5 de daño por nivel del demonio y objetivo adicional por cada nivel impar). Tirada de Fuerza para escapar.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!cYuldL6MoIh7F4Cg.QtDfpRsihx7cr8i2"
+    },
+    {
+      "_id": "UaUTzFKETSKmW7Uo",
+      "type": "text",
+      "name": "",
+      "description": "Estigmatizar: Te llenas de dudas e inseguridades. Haz una salvación de Fe o pierdes 1d10 de Presencia (objetivo adicional por cada nivel impar).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!cYuldL6MoIh7F4Cg.UaUTzFKETSKmW7Uo"
+    },
+    {
+      "_id": "Ea7DrBYmThzFbbrb",
+      "type": "text",
+      "name": "",
+      "description": "Fundir: Ataque contra metales. Pierdes 1d5 PA o el daño de un arma se reduce en 1d5 (objetivo adicional por cada nivel impar).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!cYuldL6MoIh7F4Cg.Ea7DrBYmThzFbbrb"
+    },
+    {
+      "_id": "7qmp0ZPf1yqrTH6s",
+      "type": "text",
+      "name": "",
+      "description": "Herir: Un toque horrible absorbe la vitalidad de la víctima. Haz una salvación de Fe. Si fallas, el objetivo recibe una Herida (tira 1d5+2 en la tabla de heridas).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!cYuldL6MoIh7F4Cg.7qmp0ZPf1yqrTH6s"
+    },
+    {
+      "_id": "9dCN8GZw6heRTgyb",
+      "type": "text",
+      "name": "",
+      "description": "Hervir: Te calienta el cuerpo desde dentro. 1d10 de daño, salvación de Cuerpo para reducirlo a la mitad. Añade un objetivo adicional por cada nivel impar del demonio.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!cYuldL6MoIh7F4Cg.9dCN8GZw6heRTgyb"
+    },
+    {
+      "_id": "JkVcMByYcfyB6DBT",
+      "type": "text",
+      "name": "",
+      "description": "Llamas: Lanza un chorro de llamas por sus manos, boca u ojos. 2d5 de daño por cada chorro (gana uno adicional por cada nivel impar).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!cYuldL6MoIh7F4Cg.JkVcMByYcfyB6DBT"
+    },
+    {
+      "_id": "1f8sjsT4U3pspIbl",
+      "type": "text",
+      "name": "",
+      "description": "Marchitar: Te roba fuerza. Salvación de Resolución o recibes 1d5 de daño y pierdes 1d10 de Fuerza (objetivo adicional por cada nivel impar).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        13,
+        13
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!cYuldL6MoIh7F4Cg.1f8sjsT4U3pspIbl"
+    },
+    {
+      "_id": "IVTGZTpWMyeRHVpR",
+      "type": "text",
+      "name": "",
+      "description": "Mentiras: Palabras viles que retuercen la mente. Haz una tirada de Intelecto o les das crédito y debes tirar 1d10. Con 1-5 te marchas, con 6-10 empiezas a atacar a los aliados.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        14,
+        14
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!cYuldL6MoIh7F4Cg.IVTGZTpWMyeRHVpR"
+    },
+    {
+      "_id": "esberVnOMNKnD2ez",
+      "type": "text",
+      "name": "",
+      "description": "Pesadilla: Este ataque mental te hace vivir una pesadilla. Haz una salvación de Cordura o te pierdes en ella 2d10 minutos durante los cuales tus únicas acciones son gritar, llorar o pedir clemencia.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        15,
+        15
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!cYuldL6MoIh7F4Cg.esberVnOMNKnD2ez"
+    },
+    {
+      "_id": "XbVcEXxGAoQxC22S",
+      "type": "text",
+      "name": "",
+      "description": "Ráfaga: Una ola de aire caliente emerge de sus alas o boca. 1d5 de daño (+1d5 adicional por nivel) y tirada de Agilidad o te derriba un asalto.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        16,
+        16
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!cYuldL6MoIh7F4Cg.XbVcEXxGAoQxC22S"
+    },
+    {
+      "_id": "yLyZ3bWmh6V69UgX",
+      "type": "text",
+      "name": "",
+      "description": "Tragar: Una boca distendida se traga entera a la víctima. 1d5 de daño. Salvación de Resolución para poder actuar tras ser tragado y recibes 1d10 de daño automático cada asalto hasta salir del estómago.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        17,
+        17
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!cYuldL6MoIh7F4Cg.yLyZ3bWmh6V69UgX"
+    }
+  ],
+  "folder": "3HEBgHiZdjfdHlDE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!cYuldL6MoIh7F4Cg"
+}

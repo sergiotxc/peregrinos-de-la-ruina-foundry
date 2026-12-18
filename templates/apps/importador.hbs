@@ -1,0 +1,22 @@
+<div class="pdr-importador-cuerpo">
+  <p class="pdr-pista">Marca los compendios que quieres traer al mundo. Se crean en la carpeta «Peregrinos de la Ruina» de cada pestaña, con las carpetas del compendio. Lo que ya está importado se salta.</p>
+  <div class="pdr-importador-botones">
+    <a class="pdr-boton peque" data-action="todos"><i class="fa-solid fa-square-check"></i> Todos</a>
+    <a class="pdr-boton peque" data-action="ninguno"><i class="fa-regular fa-square"></i> Ninguno</a>
+  </div>
+  <table class="pdr-tabla pdr-importador-tabla">
+    <thead><tr><th></th><th>Compendio</th><th>Tipo</th><th>En el mundo</th></tr></thead>
+    <tbody>
+      {{#each filas}}
+      <tr class="{{#if completo}}pdr-completo{{/if}}">
+        <td><input type="checkbox" name="pack" value="{{id}}" {{#if marcado}}checked{{/if}}></td>
+        <td><i class="fa-solid {{icono}}"></i> {{nombre}}</td>
+        <td>{{tipo}}</td>
+        <td>{{hechos}} / {{total}}{{#if completo}} <i class="fa-solid fa-check" data-tooltip="Ya importado"></i>{{/if}}</td>
+      </tr>
+      {{/each}}
+    </tbody>
+  </table>
+  <label class="pdr-fila-casilla"><input type="checkbox" name="reemplazar"> Reemplazar lo ya importado con la versión del compendio</label>
+  <button type="button" class="pdr-boton pdr-importador-ok" data-action="importar"><i class="fa-solid fa-file-import"></i> Importar los marcados</button>
+</div>

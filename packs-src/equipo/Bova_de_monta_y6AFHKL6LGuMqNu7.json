@@ -1,0 +1,66 @@
+{
+  "_id": "y6AFHKL6LGuMqNu7",
+  "name": "Bova de monta",
+  "type": "equipo",
+  "img": "icons/svg/pawprint.svg",
+  "system": {
+    "categoria": "animal",
+    "cantidad": 1,
+    "coste": "75",
+    "efecto": "Estadísticas: C: 35 cuernos 1d10 daño PA: 0 I: 60 H: 2(15) Embestida",
+    "caracteristica": "",
+    "origen": "basico",
+    "descripcion": "<p><strong>Efecto:</strong> Estadísticas: C: 35 cuernos 1d10 daño PA: 0 I: 60 H: 2(15) Embestida</p><p><strong>Coste:</strong> 75</p>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "criatura",
+        "etiqueta": "Crear la ficha de Bova de monta",
+        "formula": "",
+        "clave": "",
+        "nombre": "Bova de monta",
+        "texto": "",
+        "objetivo": "propio",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!y6AFHKL6LGuMqNu7"
+}

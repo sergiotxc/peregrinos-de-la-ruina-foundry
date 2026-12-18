@@ -1,0 +1,86 @@
+{
+  "_id": "4ItYnf2Rmrb8AwAw",
+  "name": "Mirrosh (×5)",
+  "type": "equipo",
+  "img": "icons/svg/acid.svg",
+  "system": {
+    "categoria": "unto",
+    "cantidad": 1,
+    "coste": "100",
+    "efecto": "Se aplica a las vendas. Evita la infección y restaura 2d5 de salud.",
+    "caracteristica": "",
+    "origen": "basico",
+    "descripcion": "<p><strong>Efecto:</strong> Se aplica a las vendas. Evita la infección y restaura 2d5 de salud.</p><p><strong>Coste:</strong> 100</p>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "curar",
+        "etiqueta": "",
+        "formula": "2d5",
+        "clave": "",
+        "nombre": "",
+        "texto": "",
+        "objetivo": "objetivos",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      },
+      {
+        "tipo": "quitarAfliccion",
+        "etiqueta": "Evita la infección",
+        "formula": "",
+        "clave": "",
+        "nombre": "Infección",
+        "texto": "",
+        "objetivo": "objetivos",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 5,
+      "max": 5
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!4ItYnf2Rmrb8AwAw"
+}

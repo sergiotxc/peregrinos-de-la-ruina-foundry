@@ -1,0 +1,68 @@
+{
+  "_id": "8WB5Iebnt4ef6SDm",
+  "name": "Mazas de malabares (3)",
+  "type": "arma",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "modos": [
+      {
+        "nombre": "Golpe o lanzamiento",
+        "dano": "1d5",
+        "herida": "contundente",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "distancia": false,
+        "sangrado": 0,
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        }
+      }
+    ],
+    "alcance": "Adyacente-Piedra",
+    "coste": "",
+    "especial": "Aparecen en los kits de malabarista, acróbata y bufón con 1d5 de daño.",
+    "dosManos": false,
+    "cantidad": 1,
+    "equipada": false,
+    "categoria": "arma",
+    "origen": "chain",
+    "descripcion": "<p><strong>Daño:</strong> 1d5 · <strong>Alcance:</strong> Adyacente - a tiro de piedra · <strong>Coste:</strong> — · <strong>Herida:</strong> contundente</p><p><strong>Especial:</strong> Aparecen en los kits de malabarista, acróbata y bufón con 1d5 de daño.</p><p><em>Fuente: Chain Censer #1 (traducción).</em></p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": "7iwVjBOJJPiW5vn6",
+  "sort": 3,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!8WB5Iebnt4ef6SDm"
+}

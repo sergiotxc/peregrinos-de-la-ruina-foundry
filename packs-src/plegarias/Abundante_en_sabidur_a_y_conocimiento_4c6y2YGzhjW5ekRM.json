@@ -1,0 +1,76 @@
+{
+  "_id": "4c6y2YGzhjW5ekRM",
+  "name": "Abundante en sabiduría y conocimiento",
+  "type": "plegaria",
+  "img": "icons/svg/holy-shield.svg",
+  "system": {
+    "tipo": "hablada",
+    "longitud": "3 asaltos",
+    "efecto": "+10 temporal a Intelecto.",
+    "duracion": "½ hora",
+    "coste": "",
+    "descripcion": "<p><strong>Longitud:</strong> 3 asaltos · <strong>Duración:</strong> ½ hora</p><p><strong>Efecto:</strong> +10 temporal a Intelecto.</p><p>Las plegarias habladas se aprenden durante el extenso entrenamiento que recibe el clero. Deben ser pronunciadas con precisión además de oídas para surtir efecto. El clero puede elevar estas plegarias con una tirada exitosa de Fe.</p>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "efecto",
+        "etiqueta": "",
+        "formula": "",
+        "clave": "",
+        "nombre": "Abundante en sabiduría",
+        "texto": "",
+        "objetivo": "objetivos",
+        "duracion": "½ hora",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [
+          {
+            "clave": "intelecto",
+            "valor": 10,
+            "modo": "bono",
+            "habilidad": "",
+            "condicion": "",
+            "soloCuerpo": false,
+            "danoDemonios": "",
+            "hiereDemonios": false
+          }
+        ],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "gdqqlUc7U56smUAa",
+  "sort": 6,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!4c6y2YGzhjW5ekRM"
+}

@@ -1,0 +1,20 @@
+{
+  "_id": "z8W5XsxIYxeRFWvL",
+  "name": "Tirar Resolución",
+  "type": "script",
+  "command": "game.peregrinos.tirar(\"resolucion\");",
+  "img": "icons/svg/d20-black.svg",
+  "scope": "global",
+  "folder": null,
+  "sort": 28,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!macros!z8W5XsxIYxeRFWvL"
+}

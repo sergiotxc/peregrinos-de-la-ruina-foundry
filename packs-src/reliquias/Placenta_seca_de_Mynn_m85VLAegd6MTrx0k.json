@@ -1,0 +1,54 @@
+{
+  "_id": "m85VLAegd6MTrx0k",
+  "name": "Placenta seca de Mynn",
+  "type": "reliquia",
+  "img": "icons/svg/holy-shield.svg",
+  "system": {
+    "santo": "Mynn",
+    "patronazgo": "Maternidad y nacimiento",
+    "poder": "+4 a Salud",
+    "resonancia": 2,
+    "descripcion": "<p><strong>Santo:</strong> Mynn · <strong>Patronazgo:</strong> Maternidad y nacimiento</p><p><strong>Reliquia:</strong> Placenta seca · <strong>Poder:</strong> +4 a Salud · <strong>Resonancia:</strong> 2</p><p><em>La resonancia es el poder emitido por las reliquias. Muchos espíritus creen que pueden usar ese poder para trascender el plano mortal que los mantiene atrapados o regresar a una forma física. La resonancia de todas las reliquias que lleve un grupo se suma y se aplica al porcentaje de encontrarse con fantasmas y espíritus en ruinas.</em></p>",
+    "mods": [
+      {
+        "clave": "saludMax",
+        "valor": 4,
+        "modo": "bono",
+        "habilidad": "",
+        "condicion": "",
+        "soloCuerpo": false,
+        "danoDemonios": "",
+        "hiereDemonios": false
+      }
+    ],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 13,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!m85VLAegd6MTrx0k"
+}

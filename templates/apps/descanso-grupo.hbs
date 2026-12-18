@@ -1,0 +1,33 @@
+<div class="pdr-descanso-cuerpo">
+  {{#unless hayDescanso}}
+  <p class="pdr-pista">Empieza un periodo de descanso para: <strong>{{#if candidatos}}{{candidatos}}{{else}}nadie (marca personajes en el visor){{/if}}</strong>. Se anotan las acciones de cada uno hasta que lo termines.</p>
+  <a class="pdr-boton" data-action="empezar"><i class="fa-solid fa-campground"></i> Empezar descanso</a>
+  {{else}}
+  <table class="pdr-descanso-tabla">
+    <thead><tr><th></th><th>Personaje</th><th>Salud</th><th>Pesar</th><th>PX</th><th>Nivel</th><th>Fatiga</th><th>Acciones</th><th>Le cuida al dormir</th><th></th></tr></thead>
+    <tbody>
+      {{#each filas}}
+      <tr data-actor-id="{{id}}">
+        <td><img src="{{img}}" width="28" height="28"></td>
+        <td>{{nombre}}</td><td>{{salud}}</td><td>{{pesar}}</td><td>{{px}}</td><td>{{nivel}}</td><td>{{fatiga}}</td>
+        <td class="pdr-descanso-acc">{{#if acciones}}{{acciones}}{{else}}—{{/if}}</td>
+        <td><select name="cuidador-{{id}}"><option value="">Nadie</option>{{#each cuidadores}}<option value="{{id}}">{{nombre}}</option>{{/each}}</select></td>
+        <td><a class="pdr-boton peque" data-action="abrir" data-tooltip="Acciones de este personaje"><i class="fa-solid fa-list-check"></i></a></td>
+      </tr>
+      {{/each}}
+    </tbody>
+  </table>
+
+  <fieldset><legend>Dormir (todo el grupo)</legend>
+    <label>Bloques de 6 horas de sueño <input type="number" name="bloques" value="1" min="1"></label>
+    <label class="check"><input type="checkbox" name="ideal" checked> Condiciones ideales (si no, cada uno tira Cuerpo para que la curación tenga éxito)</label>
+    <p class="pdr-pista">Solo pueden cuidar quienes tienen una habilidad apropiada (primeros auxilios, herbología, medicina, botica, sabiduría antigua o cirugía); cuidar cuenta como acción de descanso.</p>
+    <a class="pdr-boton" data-action="dormirTodos"><i class="fa-solid fa-bed"></i> Dormir todos</a>
+  </fieldset>
+
+  <div class="pdr-botones">
+    <a class="pdr-boton" data-action="fatigaTodos"><i class="fa-solid fa-sun"></i> Día de descanso completo (−1 fatiga a todos)</a>
+    <a class="pdr-boton" data-action="terminar"><i class="fa-solid fa-flag-checkered"></i> Terminar descanso (resumen)</a>
+  </div>
+  {{/unless}}
+</div>

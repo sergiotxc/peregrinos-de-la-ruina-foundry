@@ -1,0 +1,88 @@
+{
+  "_id": "dziXU7vQHjHM7VI6",
+  "name": "Sangrado",
+  "type": "afliccion",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "tipo": "estado",
+    "gravedad": "",
+    "efecto": "Para detener el sangrado se pueden usar ungüentos, vendas, cauterización, etc.  En combate, si se indica «sangrado (n)», n es la cantidad de puntos de Salud que se pierden cada asalto.  Fuera de comba",
+    "duracion": "",
+    "activa": true,
+    "desventajas": [],
+    "criticosAPifias": false,
+    "desesperacionConD": false,
+    "descripcion": "<ul><li>Para detener el sangrado se pueden usar ungüentos, vendas, cauterización, etc.</li><li>En combate, si se indica «sangrado (n)», n es la cantidad de puntos de Salud que se pierden cada asalto.</li><li>Fuera de combate se pierden 1d5 de Salud cada asalto (aproximadamente 10 segundos) a menos que se atienda la herida.</li></ul>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "danoPropio",
+        "etiqueta": "Fuera de combate: 1d5 este asalto",
+        "formula": "1d5",
+        "clave": "",
+        "nombre": "",
+        "texto": "",
+        "objetivo": "propio",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      },
+      {
+        "tipo": "sangrado",
+        "etiqueta": "",
+        "formula": "detener",
+        "clave": "",
+        "nombre": "",
+        "texto": "",
+        "objetivo": "propio",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "spTqj5WpGRhsd7MS",
+  "sort": 5,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!dziXU7vQHjHM7VI6"
+}

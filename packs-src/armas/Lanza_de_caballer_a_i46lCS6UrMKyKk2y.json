@@ -1,0 +1,68 @@
+{
+  "_id": "i46lCS6UrMKyKk2y",
+  "name": "Lanza de caballería",
+  "type": "arma",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "modos": [
+      {
+        "nombre": "Carga",
+        "dano": "2d10",
+        "herida": "perforante",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "distancia": false,
+        "sangrado": 0,
+        "salvacion": {
+          "clave": "combate",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": "cae del caballo (descabalgado)"
+        }
+      }
+    ],
+    "alcance": "Adyacente",
+    "coste": "10",
+    "especial": "Descabalga: el oponente debe pasar una tirada de Combate o cae. 50 % de posibilidades de romperse al golpear.",
+    "dosManos": false,
+    "cantidad": 1,
+    "equipada": false,
+    "categoria": "arma",
+    "origen": "basico",
+    "descripcion": "<p>Lanza de caballería: 2d10 de daño. Tipo de daño: perforante. Especial: descabalga.</p><p><strong>Daño:</strong> 2d10 · <strong>Alcance:</strong> Adyacente · <strong>Coste:</strong> 10 · <strong>Herida:</strong> perforante</p><p><strong>Especial:</strong> Descabalga: el oponente debe pasar una tirada de Combate o cae. 50 % de posibilidades de romperse al golpear.</p><p><em>50 % de posibilidades de romperse al golpear.</em></p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": "Lm3C3A9Ldi0gg6Ik",
+  "sort": 13,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!i46lCS6UrMKyKk2y"
+}

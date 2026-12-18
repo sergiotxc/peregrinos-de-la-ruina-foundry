@@ -1,0 +1,43 @@
+{
+  "_id": "FpubYD088Tu3IFEJ",
+  "name": "Huesos carpianos de Rakhil de Bufarla",
+  "type": "reliquia",
+  "img": "icons/svg/holy-shield.svg",
+  "system": {
+    "santo": "Rakhil de Bufarla",
+    "patronazgo": "Lenguaje y verdad",
+    "poder": "+1 a lenguas",
+    "resonancia": 4,
+    "descripcion": "<p><strong>Santo:</strong> Rakhil de Bufarla · <strong>Patronazgo:</strong> Lenguaje y verdad</p><p><strong>Reliquia:</strong> Huesos carpianos · <strong>Poder:</strong> +1 a lenguas · <strong>Resonancia:</strong> 4</p><p><em>La resonancia es el poder emitido por las reliquias. Muchos espíritus creen que pueden usar ese poder para trascender el plano mortal que los mantiene atrapados o regresar a una forma física. La resonancia de todas las reliquias que lleve un grupo se suma y se aplica al porcentaje de encontrarse con fantasmas y espíritus en ruinas.</em></p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 9,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!FpubYD088Tu3IFEJ"
+}

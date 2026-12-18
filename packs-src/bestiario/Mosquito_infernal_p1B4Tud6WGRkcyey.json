@@ -1,0 +1,215 @@
+{
+  "_id": "p1B4Tud6WGRkcyey",
+  "name": "Mosquito infernal",
+  "type": "criatura",
+  "img": "icons/svg/terror.svg",
+  "folder": "TU1W6zHsXFrjxZds",
+  "sort": 51,
+  "system": {
+    "grupo": "Bestias infernales",
+    "combate": 35,
+    "instinto": 40,
+    "pa": {
+      "value": 0,
+      "max": 0
+    },
+    "heridas": {
+      "value": 0,
+      "max": 2
+    },
+    "salud": {
+      "value": 6,
+      "max": 6
+    },
+    "ee": {
+      "value": 0,
+      "max": 0
+    },
+    "nivelDemonio": 0,
+    "feEspectadores": 0,
+    "heridasExtra": "",
+    "pagina": "77",
+    "origen": "basico",
+    "descripcion": "<p class=\"pdr-stat\"><strong>C: 35 · PA: 0 · I: 40 · H: 2(6)</strong></p><p><strong>Ataques:</strong> Picadura 1d5</p><p><strong>Chupar sangre:</strong> Con un éxito, el mosquito infernal introduce su probóscide en el objetivo, infligiendo 1d10 de daño y restando 1d5 de Cuerpo en los siguientes asaltos hasta que se pase una tirada de Fuerza o Agilidad para zafarse.</p><p><strong>Enfermedad:</strong> Salvación de Cuerpo o contraes una enfermedad de la tabla de enfermedades.</p>",
+    "demonio": true
+  },
+  "items": [
+    {
+      "_id": "wcrgcUv8JxtuzCkA",
+      "name": "Picadura",
+      "type": "ataque",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "tirada": "combate",
+        "modo": "",
+        "herida": "perforante",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "1d5",
+        "especial": "",
+        "descripcion": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!p1B4Tud6WGRkcyey.wcrgcUv8JxtuzCkA"
+    },
+    {
+      "_id": "wY2RqOydEbdqSxTs",
+      "name": "Chupar sangre",
+      "type": "poder",
+      "img": "icons/svg/fire.svg",
+      "system": {
+        "tirada": "",
+        "modo": "",
+        "herida": "",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "1d5",
+        "tiradaLibreTexto": "Cuerpo perdido este asalto (hasta zafarse con Fuerza o Agilidad)",
+        "dano": "1d10",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "descripcion": "<p>Con un éxito, el mosquito infernal introduce su probóscide en el objetivo, infligiendo 1d10 de daño y restando 1d5 de Cuerpo en los siguientes asaltos hasta que se pase una tirada de Fuerza o Agilidad para zafarse.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!p1B4Tud6WGRkcyey.wY2RqOydEbdqSxTs"
+    },
+    {
+      "_id": "ebDqf9nEU5AHegiJ",
+      "name": "Enfermedad",
+      "type": "poder",
+      "img": "icons/svg/fire.svg",
+      "system": {
+        "tirada": "",
+        "modo": "",
+        "herida": "",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "cuerpo",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": "contrae una enfermedad de la tabla de enfermedades"
+        },
+        "dano": "",
+        "descripcion": "<p>Salvación de Cuerpo o contraes una enfermedad de la tabla de enfermedades.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!p1B4Tud6WGRkcyey.ebDqf9nEU5AHegiJ"
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "prototypeToken": {
+    "name": "Mosquito infernal",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "bar2": {
+      "attribute": "heridas"
+    },
+    "texture": {
+      "src": "icons/svg/terror.svg"
+    },
+    "width": 1,
+    "height": 1,
+    "sight": {
+      "enabled": false
+    }
+  },
+  "_key": "!actors!p1B4Tud6WGRkcyey"
+}

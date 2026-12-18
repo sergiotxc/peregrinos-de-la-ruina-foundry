@@ -1,0 +1,54 @@
+{
+  "_id": "Cn11nl0uDHsCR2Y8",
+  "name": "Dientes y mandíbula de Tuelan y Tuelash",
+  "type": "reliquia",
+  "img": "icons/svg/holy-shield.svg",
+  "system": {
+    "santo": "Tuelan y Tuelash",
+    "patronazgo": "Batallas y luchas",
+    "poder": "+5 a combate cuerpo a cuerpo",
+    "resonancia": 3,
+    "descripcion": "<p><strong>Santo:</strong> Tuelan y Tuelash · <strong>Patronazgo:</strong> Batallas y luchas</p><p><strong>Reliquia:</strong> Dientes y mandíbula · <strong>Poder:</strong> +5 a combate cuerpo a cuerpo · <strong>Resonancia:</strong> 3</p><p><em>La resonancia es el poder emitido por las reliquias. Muchos espíritus creen que pueden usar ese poder para trascender el plano mortal que los mantiene atrapados o regresar a una forma física. La resonancia de todas las reliquias que lleve un grupo se suma y se aplica al porcentaje de encontrarse con fantasmas y espíritus en ruinas.</em></p>",
+    "mods": [
+      {
+        "clave": "combate",
+        "valor": 5,
+        "modo": "bono",
+        "habilidad": "",
+        "condicion": "",
+        "soloCuerpo": true,
+        "danoDemonios": "",
+        "hiereDemonios": false
+      }
+    ],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 16,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!Cn11nl0uDHsCR2Y8"
+}

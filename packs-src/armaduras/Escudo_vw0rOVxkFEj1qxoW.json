@@ -1,0 +1,48 @@
+{
+  "_id": "vw0rOVxkFEj1qxoW",
+  "name": "Escudo",
+  "type": "armadura",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "pa": {
+      "value": 1,
+      "max": 1
+    },
+    "coste": "15",
+    "especial": "Está hecho para recibir daño y no pierde PA con normalidad a menos que se decida absorber todo el daño de un ataque. Esto convierte el escudo en una pila de astillas.",
+    "escudo": true,
+    "equipada": false,
+    "origen": "basico",
+    "descripcion": "<p><strong>Protección de Armadura:</strong> 1 · <strong>Coste:</strong> 15</p><p>Está hecho para recibir daño y no pierde PA con normalidad a menos que se decida absorber todo el daño de un ataque. Esto convierte el escudo en una pila de astillas.</p><p><em>Cada golpe exitoso reduce la PA de la armadura en 1 a menos que la descripción del arma especifique otra cosa. La armadura con 0 PA no otorga protección hasta que se repare.</em></p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!vw0rOVxkFEj1qxoW"
+}

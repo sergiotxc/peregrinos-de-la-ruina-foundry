@@ -1,0 +1,223 @@
+{
+  "_id": "CbzNAKPAbnqJVzD8",
+  "name": "Soberano Olvidado: símbolo de poder",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "EdZFRHw8cWrRdAV0",
+      "type": "text",
+      "name": "",
+      "description": "Tablilla",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!CbzNAKPAbnqJVzD8.EdZFRHw8cWrRdAV0"
+    },
+    {
+      "_id": "vLmC6bX9OfW1ipca",
+      "type": "text",
+      "name": "",
+      "description": "Cetro",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!CbzNAKPAbnqJVzD8.vLmC6bX9OfW1ipca"
+    },
+    {
+      "_id": "qbEfVWzHld8asaqn",
+      "type": "text",
+      "name": "",
+      "description": "Vara",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!CbzNAKPAbnqJVzD8.qbEfVWzHld8asaqn"
+    },
+    {
+      "_id": "nDQFbk3qqR4Rjwp9",
+      "type": "text",
+      "name": "",
+      "description": "Báculo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!CbzNAKPAbnqJVzD8.nDQFbk3qqR4Rjwp9"
+    },
+    {
+      "_id": "79ImDoguANVqX2vQ",
+      "type": "text",
+      "name": "",
+      "description": "Balanza",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!CbzNAKPAbnqJVzD8.79ImDoguANVqX2vQ"
+    },
+    {
+      "_id": "wA8CXCL7uwn8YVRU",
+      "type": "text",
+      "name": "",
+      "description": "Espada",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!CbzNAKPAbnqJVzD8.wA8CXCL7uwn8YVRU"
+    },
+    {
+      "_id": "PoU3acYtsvuuJvAj",
+      "type": "text",
+      "name": "",
+      "description": "Incensario",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!CbzNAKPAbnqJVzD8.PoU3acYtsvuuJvAj"
+    },
+    {
+      "_id": "ZieCd64zGYGh1sJZ",
+      "type": "text",
+      "name": "",
+      "description": "Calavera",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!CbzNAKPAbnqJVzD8.ZieCd64zGYGh1sJZ"
+    },
+    {
+      "_id": "lahMGY0tOomsaPRw",
+      "type": "text",
+      "name": "",
+      "description": "Cornucopia",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!CbzNAKPAbnqJVzD8.lahMGY0tOomsaPRw"
+    },
+    {
+      "_id": "m2itrJXgPeXhcGSW",
+      "type": "text",
+      "name": "",
+      "description": "Copa",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!CbzNAKPAbnqJVzD8.m2itrJXgPeXhcGSW"
+    }
+  ],
+  "folder": "tC09hQ8dJHRS6qGi",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!CbzNAKPAbnqJVzD8"
+}

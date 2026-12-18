@@ -1,0 +1,102 @@
+{
+ "ambientes": [
+  [
+   "viento",
+   "Viento helado"
+  ],
+  [
+   "lluvia",
+   "Lluvia"
+  ],
+  [
+   "tormenta",
+   "Tormenta"
+  ],
+  [
+   "hoguera",
+   "Hoguera"
+  ],
+  [
+   "cripta",
+   "Cripta"
+  ],
+  [
+   "coro",
+   "Canto monástico"
+  ],
+  [
+   "campanas",
+   "Campanas lejanas"
+  ],
+  [
+   "bosque",
+   "Bosque de noche"
+  ],
+  [
+   "tension",
+   "Tensión"
+  ]
+ ],
+ "efectos": [
+  [
+   "campanada",
+   "Campanada"
+  ],
+  [
+   "trueno",
+   "Trueno"
+  ],
+  [
+   "latido",
+   "Latido"
+  ],
+  [
+   "acero",
+   "Choque de acero"
+  ],
+  [
+   "punetazo",
+   "Golpe"
+  ],
+  [
+   "cadenas",
+   "Cadenas"
+  ],
+  [
+   "puerta",
+   "Llaman a la puerta"
+  ],
+  [
+   "grito",
+   "Grito demoníaco"
+  ],
+  [
+   "susurros",
+   "Susurros"
+  ],
+  [
+   "llamarada",
+   "Llamarada"
+  ],
+  [
+   "flecha",
+   "Flecha"
+  ],
+  [
+   "coro-angelical",
+   "Coro angelical"
+  ],
+  [
+   "critico",
+   "Crítico"
+  ],
+  [
+   "pifia",
+   "Pifia"
+  ],
+  [
+   "desesperacion",
+   "Desesperación"
+  ]
+ ]
+}

@@ -1,0 +1,46 @@
+<section class="tab pdr-tab {{tab.cssClass}}" data-group="primary" data-tab="equipo">
+  <div class="pdr-combate-resumen">
+    <label class="pdr-monedas"><i class="fa-solid fa-coins"></i> Monedas <input type="number" name="system.monedas" value="{{system.monedas}}"></label>
+    <span class="pdr-pista">Carga cómoda: {{system.carga}} objetos grandes · Resonancia de reliquias: {{system.resonancia}}</span>
+  </div>
+
+  <h2 class="pdr-titulo">Equipo
+    {{#if editable}}<a class="pdr-mas" data-action="crearItem" data-tipo="equipo" data-categoria="general"><i class="fa-solid fa-plus"></i></a>{{/if}}</h2>
+  {{#each equipoPorCategoria}}
+  <h3 class="pdr-subtitulo">{{label}}</h3>
+  <ol class="pdr-lista">
+    {{#each items}}
+    <li class="pdr-lista-fila draggable" data-item-id="{{id}}">
+      <a class="grande pdr-tirable" data-action="usarItem" data-tooltip="Usar"><img src="{{img}}"> {{name}}{{#if system.acciones.length}} <i class="fa-solid fa-hand-sparkles pdr-auto-ico"></i>{{/if}}</a>
+      <span class="medio"><small>{{system.efecto}}</small></span>
+      {{#if system.usos.max}}<span class="corto" data-tooltip="Usos"><input class="pdr-item-input" type="number" data-campo="system.usos.value" value="{{system.usos.value}}">/{{system.usos.max}}</span>
+      {{else}}<span class="corto"><input class="pdr-item-input" type="number" data-campo="system.cantidad" value="{{system.cantidad}}" data-tooltip="Cantidad"></span>{{/if}}
+      <span class="ctrl"><a data-action="editarItem"><i class="fa-solid fa-pen"></i></a>{{#if @root.editable}}<a data-action="borrarItem"><i class="fa-solid fa-trash"></i></a>{{/if}}</span>
+    </li>
+    {{/each}}
+  </ol>
+  {{else}}<p class="pdr-vacio">Sin equipo. Arrastra objetos desde el compendio «Equipo».</p>{{/each}}
+
+  <h2 class="pdr-titulo">Reliquias {{#if editable}}<a class="pdr-mas" data-action="crearItem" data-tipo="reliquia"><i class="fa-solid fa-plus"></i></a>{{/if}}</h2>
+  <ol class="pdr-lista">
+    <li class="pdr-lista-cab"><span class="grande">Reliquia</span><span class="medio">Poder</span><span class="corto">Res.</span><span class="ctrl"></span></li>
+    {{#each items.reliquias}}
+    <li class="pdr-lista-fila draggable" data-item-id="{{id}}">
+      <a class="grande pdr-tirable" data-action="usarItem"><img src="{{img}}"> {{name}}</a>
+      <span class="medio"><small>{{system.poder}}</small></span><span class="corto">{{system.resonancia}}</span>
+      <span class="ctrl"><a data-action="alternarActivo" data-tooltip="La lleva encima (activa)"><i class="fa-solid {{#if system.activo}}fa-toggle-on{{else}}fa-toggle-off{{/if}}"></i></a><a data-action="editarItem"><i class="fa-solid fa-pen"></i></a>{{#if ../editable}}<a data-action="borrarItem"><i class="fa-solid fa-trash"></i></a>{{/if}}</span>
+    </li>
+    {{else}}<li class="pdr-vacio">Sin reliquias.</li>{{/each}}
+  </ol>
+
+  <h2 class="pdr-titulo">Tatuajes de poder {{#if editable}}<a class="pdr-mas" data-action="crearItem" data-tipo="tatuaje"><i class="fa-solid fa-plus"></i></a>{{/if}}</h2>
+  <ol class="pdr-lista">
+    {{#each items.tatuajes}}
+    <li class="pdr-lista-fila draggable" data-item-id="{{id}}">
+      <a class="grande pdr-tirable" data-action="usarItem"><img src="{{img}}"> {{name}}</a>
+      <span class="medio"><small>{{system.efecto}}</small></span>
+      <span class="ctrl">{{#if system.diario}}<a data-action="alternarUsado" data-tooltip="Usado hoy (se reinicia al dormir)"><i class="fa-solid {{#if system.usadoHoy}}fa-calendar-check{{else}}fa-calendar{{/if}}"></i></a>{{/if}}<a data-action="editarItem"><i class="fa-solid fa-pen"></i></a>{{#if ../editable}}<a data-action="borrarItem"><i class="fa-solid fa-trash"></i></a>{{/if}}</span>
+    </li>
+    {{else}}<li class="pdr-vacio">Sin tatuajes.</li>{{/each}}
+  </ol>
+</section>

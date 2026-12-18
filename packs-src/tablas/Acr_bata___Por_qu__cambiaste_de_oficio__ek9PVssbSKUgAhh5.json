@@ -1,0 +1,223 @@
+{
+  "_id": "ek9PVssbSKUgAhh5",
+  "name": "Acróbata: ¿Por qué cambiaste de oficio?",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "ayJnt3qjmypMBBl7",
+      "type": "text",
+      "name": "",
+      "description": "Siempre ansiaste tener público.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!ek9PVssbSKUgAhh5.ayJnt3qjmypMBBl7"
+    },
+    {
+      "_id": "XtaLhceUQR06mE7v",
+      "type": "text",
+      "name": "",
+      "description": "Llevas huyendo desde la infancia. Sigues huyendo. ¿Por qué?",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!ek9PVssbSKUgAhh5.XtaLhceUQR06mE7v"
+    },
+    {
+      "_id": "jIuFTPUSw3aVsYcg",
+      "type": "text",
+      "name": "",
+      "description": "Naciste en una familia de artistas.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!ek9PVssbSKUgAhh5.jIuFTPUSw3aVsYcg"
+    },
+    {
+      "_id": "R1BIi23iaA0NGm4m",
+      "type": "text",
+      "name": "",
+      "description": "Es literalmente lo único que se te da bien.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!ek9PVssbSKUgAhh5.R1BIi23iaA0NGm4m"
+    },
+    {
+      "_id": "FuoGBzAd49M59bfH",
+      "type": "text",
+      "name": "",
+      "description": "Estás casi seguro de que la compañía te secuestró.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!ek9PVssbSKUgAhh5.FuoGBzAd49M59bfH"
+    },
+    {
+      "_id": "fn9zhGIuaMJekWbl",
+      "type": "text",
+      "name": "",
+      "description": "Es la mejor forma de que un espía se mueva de un sitio a otro.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!ek9PVssbSKUgAhh5.fn9zhGIuaMJekWbl"
+    },
+    {
+      "_id": "BqBxKx63XghDFFLM",
+      "type": "text",
+      "name": "",
+      "description": "Simplemente se te da muy bien.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!ek9PVssbSKUgAhh5.BqBxKx63XghDFFLM"
+    },
+    {
+      "_id": "87hxJa5TxN7hJx8n",
+      "type": "text",
+      "name": "",
+      "description": "Te prometieron a la Iglesia, pero huiste.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!ek9PVssbSKUgAhh5.87hxJa5TxN7hJx8n"
+    },
+    {
+      "_id": "ycjAUj4sr62IIpLo",
+      "type": "text",
+      "name": "",
+      "description": "Necesitas saldar una deuda.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!ek9PVssbSKUgAhh5.ycjAUj4sr62IIpLo"
+    },
+    {
+      "_id": "At5Sn6onlVlt5lzf",
+      "type": "text",
+      "name": "",
+      "description": "Eras un luchador bastante bueno hasta que te lesionaste.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!ek9PVssbSKUgAhh5.At5Sn6onlVlt5lzf"
+    }
+  ],
+  "folder": "yt83RetOKxsdqezw",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!ek9PVssbSKUgAhh5"
+}

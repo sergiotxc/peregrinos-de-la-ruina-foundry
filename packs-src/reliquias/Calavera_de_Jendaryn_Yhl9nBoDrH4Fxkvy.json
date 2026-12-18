@@ -1,0 +1,54 @@
+{
+  "_id": "Yhl9nBoDrH4Fxkvy",
+  "name": "Calavera de Jendaryn",
+  "type": "reliquia",
+  "img": "icons/svg/holy-shield.svg",
+  "system": {
+    "santo": "Jendaryn",
+    "patronazgo": "Navegación",
+    "poder": "+5 a pilotar por mar",
+    "resonancia": 2,
+    "descripcion": "<p><strong>Santo:</strong> Jendaryn · <strong>Patronazgo:</strong> Navegación</p><p><strong>Reliquia:</strong> Calavera · <strong>Poder:</strong> +5 a pilotar por mar · <strong>Resonancia:</strong> 2</p><p><em>La resonancia es el poder emitido por las reliquias. Muchos espíritus creen que pueden usar ese poder para trascender el plano mortal que los mantiene atrapados o regresar a una forma física. La resonancia de todas las reliquias que lleve un grupo se suma y se aplica al porcentaje de encontrarse con fantasmas y espíritus en ruinas.</em></p>",
+    "mods": [
+      {
+        "clave": "",
+        "valor": 5,
+        "modo": "bono",
+        "habilidad": "Pilotar",
+        "condicion": "por mar",
+        "soloCuerpo": false,
+        "danoDemonios": "",
+        "hiereDemonios": false
+      }
+    ],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 6,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!Yhl9nBoDrH4Fxkvy"
+}

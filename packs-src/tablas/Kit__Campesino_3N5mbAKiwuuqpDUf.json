@@ -1,0 +1,123 @@
+{
+  "_id": "3N5mbAKiwuuqpDUf",
+  "name": "Kit: Campesino",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d5",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "BBOHuABkQF9xXTn1",
+      "type": "text",
+      "name": "",
+      "description": "Vasijas de encurtidos (2), cuerda de 15 metros, túnica de cáñamo (PA 1), látigo (1d5)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!3N5mbAKiwuuqpDUf.BBOHuABkQF9xXTn1"
+    },
+    {
+      "_id": "cw8qpl83YYKOeCdb",
+      "type": "text",
+      "name": "",
+      "description": "3 kilos de patatas, delantal de cuero (PA 3), pala (1d5), yesca y pedernal",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!3N5mbAKiwuuqpDUf.cw8qpl83YYKOeCdb"
+    },
+    {
+      "_id": "XYV4It20RwFpbiCV",
+      "type": "text",
+      "name": "",
+      "description": "2 kilos de nabos, pala (1d5), ropa tosca (PA 1), daga (1d5)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!3N5mbAKiwuuqpDUf.XYV4It20RwFpbiCV"
+    },
+    {
+      "_id": "1Roj442Mgcp5uD3C",
+      "type": "text",
+      "name": "",
+      "description": "Rueda de queso de 5 kilos, chaleco de lana (PA 2), azada (1d10)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!3N5mbAKiwuuqpDUf.1Roj442Mgcp5uD3C"
+    },
+    {
+      "_id": "IcSzwW4OJ5BXwsV0",
+      "type": "text",
+      "name": "",
+      "description": "Salchichas secas (10), bastón (1d5), ropa de lana (PA 1)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!3N5mbAKiwuuqpDUf.IcSzwW4OJ5BXwsV0"
+    }
+  ],
+  "folder": "pdoPGk60OMAUEq2H",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!3N5mbAKiwuuqpDUf"
+}

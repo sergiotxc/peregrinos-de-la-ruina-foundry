@@ -1,0 +1,54 @@
+{
+  "_id": "ydqhtvDHO6n0GAcF",
+  "name": "Pluma negra de Gyrsonnat",
+  "type": "reliquia",
+  "img": "icons/svg/holy-shield.svg",
+  "system": {
+    "santo": "Gyrsonnat",
+    "patronazgo": "Ira",
+    "poder": "+5 a Fuerza",
+    "resonancia": 4,
+    "descripcion": "<p><strong>Santo:</strong> Gyrsonnat · <strong>Patronazgo:</strong> Ira</p><p><strong>Reliquia:</strong> Pluma negra · <strong>Poder:</strong> +5 a Fuerza · <strong>Resonancia:</strong> 4</p><p><em>La resonancia es el poder emitido por las reliquias. Muchos espíritus creen que pueden usar ese poder para trascender el plano mortal que los mantiene atrapados o regresar a una forma física. La resonancia de todas las reliquias que lleve un grupo se suma y se aplica al porcentaje de encontrarse con fantasmas y espíritus en ruinas.</em></p>",
+    "mods": [
+      {
+        "clave": "fuerza",
+        "valor": 5,
+        "modo": "bono",
+        "habilidad": "",
+        "condicion": "",
+        "soloCuerpo": false,
+        "danoDemonios": "",
+        "hiereDemonios": false
+      }
+    ],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 17,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!ydqhtvDHO6n0GAcF"
+}

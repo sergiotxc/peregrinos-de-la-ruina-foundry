@@ -1,0 +1,103 @@
+{
+  "_id": "rQ7XFzk7mKdJBdvG",
+  "name": "Encuentros: Ruinas",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "Los rangos del libro (00-99) están desplazados en +1 para el d100 de Foundry (1-100).",
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "xNpH1AFs1aXZxHnQ",
+      "type": "text",
+      "name": "",
+      "description": "Animal",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        15
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!rQ7XFzk7mKdJBdvG.xNpH1AFs1aXZxHnQ"
+    },
+    {
+      "_id": "TD3in3DKYMJUMZJ5",
+      "type": "text",
+      "name": "",
+      "description": "Bandido",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        16,
+        46
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!rQ7XFzk7mKdJBdvG.TD3in3DKYMJUMZJ5"
+    },
+    {
+      "_id": "6TbQKy04K7gEMWJD",
+      "type": "text",
+      "name": "",
+      "description": "Espíritu",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        47,
+        89
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!rQ7XFzk7mKdJBdvG.6TbQKy04K7gEMWJD"
+    },
+    {
+      "_id": "EIvJ8CemK66EH5RY",
+      "type": "text",
+      "name": "",
+      "description": "No muerto",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        90,
+        100
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!rQ7XFzk7mKdJBdvG.EIvJ8CemK66EH5RY"
+    }
+  ],
+  "folder": "RQ1hfIoLoWx38uuv",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!rQ7XFzk7mKdJBdvG"
+}

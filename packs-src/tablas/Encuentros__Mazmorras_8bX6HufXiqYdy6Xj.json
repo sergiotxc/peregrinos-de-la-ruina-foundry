@@ -1,0 +1,143 @@
+{
+  "_id": "8bX6HufXiqYdy6Xj",
+  "name": "Encuentros: Mazmorras",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "Los rangos del libro (00-99) están desplazados en +1 para el d100 de Foundry (1-100).",
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "v1YswpdCfK5Y6VSD",
+      "type": "text",
+      "name": "",
+      "description": "Animal",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        15
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!8bX6HufXiqYdy6Xj.v1YswpdCfK5Y6VSD"
+    },
+    {
+      "_id": "7Dgup8G4PJkStzRC",
+      "type": "text",
+      "name": "",
+      "description": "Bandido",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        16,
+        26
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!8bX6HufXiqYdy6Xj.7Dgup8G4PJkStzRC"
+    },
+    {
+      "_id": "vITqSxk9P0YcGhSu",
+      "type": "text",
+      "name": "",
+      "description": "Demonio",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        27,
+        41
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!8bX6HufXiqYdy6Xj.vITqSxk9P0YcGhSu"
+    },
+    {
+      "_id": "AERtgFbhhoU3ibEO",
+      "type": "text",
+      "name": "",
+      "description": "Espíritu",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        42,
+        57
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!8bX6HufXiqYdy6Xj.AERtgFbhhoU3ibEO"
+    },
+    {
+      "_id": "mcQeiliAt2qcWcN9",
+      "type": "text",
+      "name": "",
+      "description": "Soldado",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        58,
+        69
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!8bX6HufXiqYdy6Xj.mcQeiliAt2qcWcN9"
+    },
+    {
+      "_id": "LncsPizGbwArKucy",
+      "type": "text",
+      "name": "",
+      "description": "No muerto",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        70,
+        100
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!8bX6HufXiqYdy6Xj.LncsPizGbwArKucy"
+    }
+  ],
+  "folder": "RQ1hfIoLoWx38uuv",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!8bX6HufXiqYdy6Xj"
+}

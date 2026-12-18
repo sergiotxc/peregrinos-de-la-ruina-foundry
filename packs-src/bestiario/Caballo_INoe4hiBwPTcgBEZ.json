@@ -1,0 +1,119 @@
+{
+  "_id": "INoe4hiBwPTcgBEZ",
+  "name": "Caballo",
+  "type": "criatura",
+  "img": "icons/svg/pawprint.svg",
+  "folder": "eMO0voaoCotm1YuL",
+  "sort": 19,
+  "system": {
+    "grupo": "Animales y bestias",
+    "combate": 40,
+    "instinto": 50,
+    "pa": {
+      "value": 0,
+      "max": 0
+    },
+    "heridas": {
+      "value": 0,
+      "max": 2
+    },
+    "salud": {
+      "value": 15,
+      "max": 15
+    },
+    "ee": {
+      "value": 0,
+      "max": 0
+    },
+    "nivelDemonio": 0,
+    "feEspectadores": 0,
+    "heridasExtra": "",
+    "pagina": "23",
+    "origen": "basico",
+    "descripcion": "<p class=\"pdr-stat\"><strong>C: 40 · PA: 0 · I: 50 · H: 2(15)</strong></p><p><strong>Ataques:</strong> Cascos 1d5</p>",
+    "demonio": false
+  },
+  "items": [
+    {
+      "_id": "jSHH8XjX227W9A66",
+      "name": "Cascos",
+      "type": "ataque",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "tirada": "combate",
+        "modo": "",
+        "herida": "contundente",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "1d5",
+        "especial": "",
+        "descripcion": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!INoe4hiBwPTcgBEZ.jSHH8XjX227W9A66"
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "prototypeToken": {
+    "name": "Caballo",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": 0,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "bar2": {
+      "attribute": "heridas"
+    },
+    "texture": {
+      "src": "icons/svg/pawprint.svg"
+    },
+    "width": 1,
+    "height": 1,
+    "sight": {
+      "enabled": false
+    }
+  },
+  "_key": "!actors!INoe4hiBwPTcgBEZ"
+}

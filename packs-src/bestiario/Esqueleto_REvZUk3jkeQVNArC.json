@@ -1,0 +1,119 @@
+{
+  "_id": "REvZUk3jkeQVNArC",
+  "name": "Esqueleto",
+  "type": "criatura",
+  "img": "icons/svg/terror.svg",
+  "folder": "NX8ZWKHmBfFSGIyX",
+  "sort": 34,
+  "system": {
+    "grupo": "Demonios menores",
+    "combate": 60,
+    "instinto": 45,
+    "pa": {
+      "value": 4,
+      "max": 4
+    },
+    "heridas": {
+      "value": 0,
+      "max": 2
+    },
+    "salud": {
+      "value": 15,
+      "max": 15
+    },
+    "ee": {
+      "value": 0,
+      "max": 2
+    },
+    "nivelDemonio": 0,
+    "feEspectadores": 0,
+    "heridasExtra": "",
+    "pagina": "69",
+    "origen": "basico",
+    "descripcion": "<p class=\"pdr-stat\"><strong>C: 60 · PA: 4 · I: 45 · H: 2(15) · EE: 2</strong></p><p>Los manipuladores son demonios menores capaces de animar cuerpos muertos. La posesión de un cadáver puede producir diferentes variantes con distinta fuerza. Estas manifestaciones particulares a menudo producen un cuerpo putrefacto que se arrastra hasta perder toda la piel y carne, dejando un esqueleto andante. Los manipuladores siempre desean carne fresca y a veces se especializan en órganos específicos. Cuando el cuerpo huésped es destruido, el demonio se desmaterializa. Si se exorciza a un manipulador, el cuerpo huésped deja de estar animado.</p><p><strong>Ataques:</strong> Arma como su arma (Daño como su arma.)</p>",
+    "demonio": true
+  },
+  "items": [
+    {
+      "_id": "W8vCDy0U9fAO58EH",
+      "name": "Arma",
+      "type": "ataque",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "tirada": "combate",
+        "modo": "",
+        "herida": "",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "@arma",
+        "especial": "Daño como su arma.",
+        "descripcion": "<p>Daño como su arma.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!REvZUk3jkeQVNArC.W8vCDy0U9fAO58EH"
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "prototypeToken": {
+    "name": "Esqueleto",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "bar2": {
+      "attribute": "heridas"
+    },
+    "texture": {
+      "src": "icons/svg/terror.svg"
+    },
+    "width": 1,
+    "height": 1,
+    "sight": {
+      "enabled": false
+    }
+  },
+  "_key": "!actors!REvZUk3jkeQVNArC"
+}

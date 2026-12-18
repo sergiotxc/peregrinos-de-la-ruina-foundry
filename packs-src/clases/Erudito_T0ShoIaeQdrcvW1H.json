@@ -1,0 +1,58 @@
+{
+  "_id": "T0ShoIaeQdrcvW1H",
+  "name": "Erudito",
+  "type": "clase",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "bonos": {
+      "intelecto": 20,
+      "cordura": 20,
+      "resolucion": 10
+    },
+    "libre": 0,
+    "heridas": 0,
+    "textoBonos": [
+      "+20 a Intelecto",
+      "+20 a Cordura",
+      "+10 a Resolución"
+    ],
+    "iniciales": "Leer y escribir y Matemáticas",
+    "inicialesOpciones": [
+      [
+        "Leer y escribir"
+      ],
+      [
+        "Matemáticas"
+      ]
+    ],
+    "extra": "1 habilidad docta a nivel maestro",
+    "monedas": "2d10*10",
+    "monedasTexto": "2d10 x 10",
+    "tituloPorQue": "¿Por qué cambiaste de oficio?",
+    "porQue": [
+      "Un benefactor secreto pagó tus estudios.",
+      "Fuiste autodidacta.",
+      "El Maestro mismo te iluminó mediante un acto de voluntad divina.",
+      "Fuiste aprendiz de un maestro erudito como forma de saldar una deuda.",
+      "En la lotería de un gremio de sabios salió tu ficha de entre una pila de aspirantes."
+    ],
+    "kit": "Erudito",
+    "nota": "",
+    "origen": "basico",
+    "pagina": "8",
+    "descripcion": "<p>La universidad los ha formado muy bien en las artes y las ciencias, así que los eruditos dominan la lectura, la escritura y las bases de la matemática y las ciencias. Todos están bien formados en un campo, en el que tienen una habilidad docta a nivel maestro.</p><p>Suman los siguientes bonificadores a sus atributos y salvaciones:</p><ul><li>+20 a Intelecto</li><li>+20 a Cordura</li><li>+10 a Resolución</li></ul><p><strong>Habilidades iniciales:</strong> Leer y escribir y Matemáticas</p><p><strong>Habilidades extra:</strong> 1 habilidad docta a nivel maestro</p><p><strong>Monedas iniciales:</strong> 2d10 x 10</p><h3>¿Por qué cambiaste de oficio?</h3><table><thead><tr><th>1d5</th><th>¿Por qué cambiaste de oficio?</th></tr></thead><tbody><tr><td>1</td><td>Un benefactor secreto pagó tus estudios.</td></tr><tr><td>2</td><td>Fuiste autodidacta.</td></tr><tr><td>3</td><td>El Maestro mismo te iluminó mediante un acto de voluntad divina.</td></tr><tr><td>4</td><td>Fuiste aprendiz de un maestro erudito como forma de saldar una deuda.</td></tr><tr><td>5</td><td>En la lotería de un gremio de sabios salió tu ficha de entre una pila de aspirantes.</td></tr></tbody></table>"
+  },
+  "effects": [],
+  "folder": "wZ5Lygaj3pf0wdv2",
+  "sort": 20,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!T0ShoIaeQdrcvW1H"
+}

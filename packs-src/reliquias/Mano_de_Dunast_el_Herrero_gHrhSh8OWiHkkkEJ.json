@@ -1,0 +1,54 @@
+{
+  "_id": "gHrhSh8OWiHkkkEJ",
+  "name": "Mano de Dunast el Herrero",
+  "type": "reliquia",
+  "img": "icons/svg/holy-shield.svg",
+  "system": {
+    "santo": "Dunast el Herrero",
+    "patronazgo": "Herrería",
+    "poder": "+5 a herrería",
+    "resonancia": 2,
+    "descripcion": "<p><strong>Santo:</strong> Dunast el Herrero · <strong>Patronazgo:</strong> Herrería</p><p><strong>Reliquia:</strong> Mano · <strong>Poder:</strong> +5 a herrería · <strong>Resonancia:</strong> 2</p><p><em>La resonancia es el poder emitido por las reliquias. Muchos espíritus creen que pueden usar ese poder para trascender el plano mortal que los mantiene atrapados o regresar a una forma física. La resonancia de todas las reliquias que lleve un grupo se suma y se aplica al porcentaje de encontrarse con fantasmas y espíritus en ruinas.</em></p>",
+    "mods": [
+      {
+        "clave": "",
+        "valor": 5,
+        "modo": "bono",
+        "habilidad": "Herrería",
+        "condicion": "",
+        "soloCuerpo": false,
+        "danoDemonios": "",
+        "hiereDemonios": false
+      }
+    ],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 5,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!gHrhSh8OWiHkkkEJ"
+}

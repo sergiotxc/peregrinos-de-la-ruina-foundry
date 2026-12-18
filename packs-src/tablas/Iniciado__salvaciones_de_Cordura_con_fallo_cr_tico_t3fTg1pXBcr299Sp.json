@@ -1,0 +1,223 @@
+{
+  "_id": "t3fTg1pXBcr299Sp",
+  "name": "Iniciado: salvaciones de Cordura con fallo crítico",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "AKpNVGhe8MFQ7ee8",
+      "type": "text",
+      "name": "",
+      "description": "El demonio no responderá hasta que el iniciado consuma carne cruda.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!t3fTg1pXBcr299Sp.AKpNVGhe8MFQ7ee8"
+    },
+    {
+      "_id": "nhdQArcqoFk97Idi",
+      "type": "text",
+      "name": "",
+      "description": "El demonio no responderá hasta que el iniciado se trague dos huevos crudos.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!t3fTg1pXBcr299Sp.nhdQArcqoFk97Idi"
+    },
+    {
+      "_id": "yp2ClKQEWeJ1l2Op",
+      "type": "text",
+      "name": "",
+      "description": "El demonio no responderá hasta que el iniciado beba sangre animal.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!t3fTg1pXBcr299Sp.yp2ClKQEWeJ1l2Op"
+    },
+    {
+      "_id": "jL8OolQF9QPkXqDz",
+      "type": "text",
+      "name": "",
+      "description": "El demonio no responderá hasta que el iniciado duerma 8 horas.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!t3fTg1pXBcr299Sp.jL8OolQF9QPkXqDz"
+    },
+    {
+      "_id": "zIc4RWxuZ0yxnr7R",
+      "type": "text",
+      "name": "",
+      "description": "El demonio duerme hasta que el iniciado se corte con una daga (1d5 de daño).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!t3fTg1pXBcr299Sp.zIc4RWxuZ0yxnr7R"
+    },
+    {
+      "_id": "Ow2MBBgpuc5eDVtK",
+      "type": "text",
+      "name": "",
+      "description": "La invocación se vuelve en su contra y el efecto se aplica al iniciado; tira 1d5 en esta tabla.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!t3fTg1pXBcr299Sp.Ow2MBBgpuc5eDVtK"
+    },
+    {
+      "_id": "rQDiWUz1eFoH5TC3",
+      "type": "text",
+      "name": "",
+      "description": "La invocación alcanza a un objetivo al azar a alcance adyacente; tira 1d5 en esta tabla.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!t3fTg1pXBcr299Sp.rQDiWUz1eFoH5TC3"
+    },
+    {
+      "_id": "JeYrxt5QeKzQNoxL",
+      "type": "text",
+      "name": "",
+      "description": "La invocación alcanza a un objetivo al azar a tiro de piedra; tira 1d5 en esta tabla.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!t3fTg1pXBcr299Sp.JeYrxt5QeKzQNoxL"
+    },
+    {
+      "_id": "Kf3Z5OFcgfnO8Gdi",
+      "type": "text",
+      "name": "",
+      "description": "El demonio araña desde dentro (1d5+5 de daño). Hay que arreglar el tatuaje de vinculación o se aplica automáticamente el resultado 10 en el siguiente fallo con el mismo demonio.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!t3fTg1pXBcr299Sp.Kf3Z5OFcgfnO8Gdi"
+    },
+    {
+      "_id": "9I2lWOvckzrN8uHD",
+      "type": "text",
+      "name": "",
+      "description": "El demonio sale explotando del cuerpo del iniciado y le causa 1 Herida al escapar.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!t3fTg1pXBcr299Sp.9I2lWOvckzrN8uHD"
+    }
+  ],
+  "folder": "tC09hQ8dJHRS6qGi",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!t3fTg1pXBcr299Sp"
+}

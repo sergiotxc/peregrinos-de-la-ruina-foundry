@@ -1,0 +1,20 @@
+{
+  "_id": "n8Ll6GWpfOoc1eyz",
+  "name": "Tirar Fe",
+  "type": "script",
+  "command": "game.peregrinos.tirar(\"fe\");",
+  "img": "icons/svg/d20-black.svg",
+  "scope": "global",
+  "folder": null,
+  "sort": 29,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!macros!n8Ll6GWpfOoc1eyz"
+}

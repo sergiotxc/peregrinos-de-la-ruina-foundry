@@ -1,0 +1,263 @@
+{
+  "_id": "abHeacNc6R3Uum0d",
+  "name": "Candallero",
+  "type": "criatura",
+  "img": "icons/svg/skull.svg",
+  "folder": "5wT3tVmG6CcMzcox",
+  "sort": 71,
+  "system": {
+    "grupo": "Juramentados del Vicio",
+    "combate": 60,
+    "instinto": 50,
+    "pa": {
+      "value": 5,
+      "max": 5
+    },
+    "heridas": {
+      "value": 0,
+      "max": 3
+    },
+    "salud": {
+      "value": 15,
+      "max": 15
+    },
+    "ee": {
+      "value": 0,
+      "max": 0
+    },
+    "nivelDemonio": 0,
+    "feEspectadores": 0,
+    "heridasExtra": "",
+    "pagina": "CC 17",
+    "origen": "chain",
+    "descripcion": "<p class=\"pdr-stat\"><strong>C: 60 · PA: 5 · I: 50 · H: 3(15)</strong></p><p><em>Caballeros vencidos por la tentación. Bandidos que se revuelcan en el libertinaje. Mercenarios que han vendido su alma además de su espada… Estos hombres y mujeres de armas han sucumbido a su vicio y han jurado sus vidas y almas al servicio de su pecado.</em></p><p><strong>Vicio:</strong> Ira</p><p>Las llamas de la ira apenas contenida de este juramentado arden sin llama en todo momento, y sus ojos brillan como ascuas. Cuando se enfurece, su cabeza estalla en llamas, quemando la carne de su cráneo mientras la ira lo consume. El odio del Candallero es contagioso en la batalla y hace que el amigo luche contra el amigo hasta que solo quede uno para cargar él mismo con el manto de la ira.</p><blockquote>Hay un cuento campesino sobre un gran héroe, Samar de Barnald, que fue a liberar una aldea de las garras de un Candallero. Samar se acercó y el juramentado de la ira estalló en una columna de fuego tan caliente que el suelo se convirtió en arena, y en ese lugar no crece ninguna cosecha hasta el día de hoy. La batalla fue feroz y larga. Con las casas ardiendo por las chispas que despedía el Candallero, Samar asestó por fin el golpe mortal, y el juramentado se deslizó lentamente por la hoja del valiente caballero, convirtiéndose en espesas nubes de humo negro y aceitoso. Y entonces ocurrió algo extraño. Mientras las llamas del Candallero se extinguían, se encendieron fuegos en los ojos de Samar. Gritó que había demonios por todas partes a su alrededor mientras abatía salvajemente a todos y cada uno de los aldeanos que le habían suplicado que los liberara del Candallero.</blockquote><p><strong>Ataques:</strong> Arma llameante como su arma+1d5 (Daño como su arma +1d5 de fuego.)</p><p><strong>Odio ardiente:</strong> Todos los PJ en combate o con un arma desenvainada que puedan ver al Candallero deben hacer una salvación de Cordura. Si fallan, el PJ es incapaz de distinguir a los aliados de los enemigos y debe atacar a objetivos al azar durante 1d5 asaltos. Los PJ con el vicio de la ira hacen esta salvación con (D).</p><p><strong>Llamas de la ira:</strong> Siempre que el Candallero recibe daño, el atacante debe hacer una salvación de Resolución o será incapaz de destrabarse del combate hasta acabar con todos los enemigos que perciba.</p><p><strong>Arma llameante:</strong> Con un ataque exitoso con el arma ardiente, +1d5 de daño de fuego y salvación de Cuerpo. Si se falla, el daño se repite cada asalto hasta superar la salvación.</p><p><em>Fuente: Chain Censer #1 (traducción).</em></p>",
+    "demonio": false
+  },
+  "items": [
+    {
+      "_id": "KFtT89YnDbqQLITt",
+      "name": "Arma llameante",
+      "type": "ataque",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "tirada": "combate",
+        "modo": "",
+        "herida": "",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "1d5",
+        "danoExtraTexto": "Fuego, cada asalto hasta superar la salvación",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "cuerpo",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": "el daño de fuego (1d5) se repite cada asalto hasta superar la salvación"
+        },
+        "dano": "@arma+1d5",
+        "especial": "Daño como su arma +1d5 de fuego.",
+        "descripcion": "<p>Daño como su arma +1d5 de fuego.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!abHeacNc6R3Uum0d.KFtT89YnDbqQLITt"
+    },
+    {
+      "_id": "B0CynhGbWV3KVNpQ",
+      "name": "Odio ardiente",
+      "type": "poder",
+      "img": "icons/svg/fire.svg",
+      "system": {
+        "tirada": "",
+        "modo": "",
+        "herida": "",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "1d5",
+        "tiradaLibreTexto": "asaltos atacando al azar",
+        "salvacion": {
+          "clave": "cordura",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": "no distingue aliados de enemigos y ataca a objetivos al azar durante 1d5 asaltos (con el vicio de la ira, la salvación con (D))"
+        },
+        "dano": "",
+        "descripcion": "<p>Todos los PJ en combate o con un arma desenvainada que puedan ver al Candallero deben hacer una salvación de Cordura. Si fallan, el PJ es incapaz de distinguir a los aliados de los enemigos y debe atacar a objetivos al azar durante 1d5 asaltos. Los PJ con el vicio de la ira hacen esta salvación con (D).</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!abHeacNc6R3Uum0d.B0CynhGbWV3KVNpQ"
+    },
+    {
+      "_id": "INhbA5NEBr6d0Wob",
+      "name": "Llamas de la ira",
+      "type": "poder",
+      "img": "icons/svg/fire.svg",
+      "system": {
+        "tirada": "",
+        "modo": "",
+        "herida": "",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "resolucion",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": "no puede destrabarse del combate hasta acabar con todos los enemigos que perciba"
+        },
+        "dano": "",
+        "descripcion": "<p>Siempre que el Candallero recibe daño, el atacante debe hacer una salvación de Resolución o será incapaz de destrabarse del combate hasta acabar con todos los enemigos que perciba.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!abHeacNc6R3Uum0d.INhbA5NEBr6d0Wob"
+    },
+    {
+      "_id": "TyTA68wx9McJbrrk",
+      "name": "Arma llameante",
+      "type": "poder",
+      "img": "icons/svg/fire.svg",
+      "system": {
+        "tirada": "",
+        "modo": "",
+        "herida": "",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "",
+        "descripcion": "<p>Con un ataque exitoso con el arma ardiente, +1d5 de daño de fuego y salvación de Cuerpo. Si se falla, el daño se repite cada asalto hasta superar la salvación.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!abHeacNc6R3Uum0d.TyTA68wx9McJbrrk"
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "prototypeToken": {
+    "name": "Candallero",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "bar2": {
+      "attribute": "heridas"
+    },
+    "texture": {
+      "src": "icons/svg/skull.svg"
+    },
+    "width": 1,
+    "height": 1,
+    "sight": {
+      "enabled": false
+    }
+  },
+  "_key": "!actors!abHeacNc6R3Uum0d"
+}

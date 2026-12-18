@@ -1,0 +1,68 @@
+{
+  "_id": "mFfA7gREiwrxtEmQ",
+  "name": "Hacha de mano",
+  "type": "arma",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "modos": [
+      {
+        "nombre": "Tajo",
+        "dano": "1d10",
+        "herida": "cortante",
+        "ignoraPA": 1,
+        "paExtra": 0,
+        "distancia": false,
+        "sangrado": 0,
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        }
+      }
+    ],
+    "alcance": "Adyacente",
+    "coste": "25",
+    "especial": "Ignora 1 de PA.",
+    "dosManos": false,
+    "cantidad": 1,
+    "equipada": false,
+    "categoria": "arma",
+    "origen": "basico",
+    "descripcion": "<p><strong>Daño:</strong> 1d10 · <strong>Alcance:</strong> Adyacente · <strong>Coste:</strong> 25 · <strong>Herida:</strong> cortante</p><p><strong>Especial:</strong> Ignora 1 de PA.</p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": "Lm3C3A9Ldi0gg6Ik",
+  "sort": 11,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!mFfA7gREiwrxtEmQ"
+}

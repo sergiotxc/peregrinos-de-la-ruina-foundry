@@ -1,0 +1,76 @@
+{
+  "_id": "MG3cEre1B8LK9Hd0",
+  "name": "No hay motivo para temer",
+  "type": "plegaria",
+  "img": "icons/svg/holy-shield.svg",
+  "system": {
+    "tipo": "hablada",
+    "longitud": "Mientras se recita",
+    "efecto": "Da ventaja a las salvaciones de Miedo.",
+    "duracion": "Mientras se recite",
+    "coste": "",
+    "descripcion": "<p><strong>Longitud:</strong> Mientras se recita · <strong>Duración:</strong> Mientras se recite</p><p><strong>Efecto:</strong> Da ventaja a las salvaciones de Miedo.</p><p>Las plegarias habladas se aprenden durante el extenso entrenamiento que recibe el clero. Deben ser pronunciadas con precisión además de oídas para surtir efecto. El clero puede elevar estas plegarias con una tirada exitosa de Fe.</p>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "efecto",
+        "etiqueta": "",
+        "formula": "",
+        "clave": "",
+        "nombre": "No hay motivo para temer",
+        "texto": "",
+        "objetivo": "objetivos",
+        "duracion": "Mientras se recite",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [
+          {
+            "clave": "miedo",
+            "valor": 0,
+            "modo": "ventaja",
+            "habilidad": "",
+            "condicion": "",
+            "soloCuerpo": false,
+            "danoDemonios": "",
+            "hiereDemonios": false
+          }
+        ],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "gdqqlUc7U56smUAa",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!MG3cEre1B8LK9Hd0"
+}

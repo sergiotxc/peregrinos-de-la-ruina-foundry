@@ -1,0 +1,77 @@
+{
+  "_id": "UfnFj1e3X3GfbCkV",
+  "name": "Bálsamo dulce",
+  "type": "equipo",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "categoria": "incienso",
+    "cantidad": 1,
+    "coste": "50",
+    "efecto": "La tirada de Instinto de un demonio se hace con (D) a tiro de arco cuando huele este incienso penetrante.",
+    "caracteristica": "",
+    "origen": "chain",
+    "descripcion": "<p><strong>Efecto:</strong> La tirada de Instinto de un demonio se hace con (D) a tiro de arco cuando huele este incienso penetrante.</p><p><strong>Coste:</strong> 50</p><p><em>Fuente: Chain Censer #1 (traducción).</em></p>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "efecto",
+        "etiqueta": "Aplicar a los demonios marcados: (D) a Instinto",
+        "formula": "",
+        "clave": "",
+        "nombre": "Bálsamo dulce",
+        "texto": "",
+        "objetivo": "objetivos",
+        "duracion": "1 hora",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [
+          {
+            "clave": "instinto",
+            "valor": 0,
+            "modo": "desventaja",
+            "habilidad": "",
+            "condicion": "si es un demonio a tiro de arco",
+            "soloCuerpo": false,
+            "danoDemonios": "",
+            "hiereDemonios": false
+          }
+        ],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 1,
+      "max": 1
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!UfnFj1e3X3GfbCkV"
+}

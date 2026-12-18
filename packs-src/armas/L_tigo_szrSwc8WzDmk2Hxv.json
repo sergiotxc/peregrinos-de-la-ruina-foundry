@@ -1,0 +1,68 @@
+{
+  "_id": "szrSwc8WzDmk2Hxv",
+  "name": "Látigo",
+  "type": "arma",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "modos": [
+      {
+        "nombre": "Latigazo",
+        "dano": "1d5",
+        "herida": "cortante",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "distancia": false,
+        "sangrado": 0,
+        "salvacion": {
+          "clave": "agilidad",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": "cae al suelo; tarda 1 asalto en levantarse"
+        }
+      }
+    ],
+    "alcance": "Piedra",
+    "coste": "20",
+    "especial": "El objetivo cae si falla una tirada de Agilidad. 1 asalto para levantarse.",
+    "dosManos": false,
+    "cantidad": 1,
+    "equipada": false,
+    "categoria": "arma",
+    "origen": "basico",
+    "descripcion": "<p><strong>Daño:</strong> 1d5 · <strong>Alcance:</strong> A tiro de piedra · <strong>Coste:</strong> 20 · <strong>Herida:</strong> cortante</p><p><strong>Especial:</strong> El objetivo cae si falla una tirada de Agilidad. 1 asalto para levantarse.</p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": "Lm3C3A9Ldi0gg6Ik",
+  "sort": 15,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!szrSwc8WzDmk2Hxv"
+}

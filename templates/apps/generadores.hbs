@@ -1,0 +1,61 @@
+<div class="pdr-generadores-cuerpo">
+  <p class="pdr-pista">Los actores generados se crean en la carpeta «Generados» del directorio de actores. Todo sale de las tablas y plantillas del libro.</p>
+
+  <fieldset><legend>Gente armada</legend>
+    <p class="pdr-pista">Plantillas con «daño como su arma»: el arma elegida se equipa y su daño se usa sin preguntar.</p>
+    <label>Plantilla <select name="plantilla">{{#each plantillas}}<option value="{{uuid}}">{{nombre}}</option>{{/each}}</select></label>
+    <label>Arma <select name="arma">{{#each armas}}<option value="{{uuid}}">{{nombre}}</option>{{/each}}</select></label>
+    <a class="pdr-boton" data-action="gente"><i class="fa-solid fa-user-shield"></i> Crear</a>
+  </fieldset>
+
+  <fieldset><legend>Demonio por nivel</legend>
+    <p class="pdr-pista">Demonio básico con las mejoras acumulativas de su título, posesión, invulnerabilidad, vil cacofonía (desde Soldado) y poderes al azar (desde Senescal).</p>
+    <label>Nivel <select name="nivelDem">{{#each niveles}}<option value="{{v}}">{{t}}</option>{{/each}}</select></label>
+    <label>Vil cacofonía contra <select name="vcDem">{{#each objetivosVC}}<option value="{{@key}}">{{this}}</option>{{/each}}</select></label>
+    <label>Nombre (opcional) <input type="text" name="nombreDem" placeholder="Demonio vasallo (nivel 1)"></label>
+    <a class="pdr-boton" data-action="demonio"><i class="fa-solid fa-skull-crossbones"></i> Crear demonio</a>
+  </fieldset>
+
+  <fieldset><legend>Demonios y bestias</legend>
+    <div class="pdr-botones">
+      <a class="pdr-boton" data-action="soberano" data-tooltip="Título, nombre, descriptor, símbolo de poder y recompensas"><i class="fa-solid fa-crown"></i> Soberano Olvidado</a>
+      <a class="pdr-boton" data-action="coro" data-tooltip="Instrumentos que tocan sus brazos"><i class="fa-solid fa-music"></i> Coro infernal: instrumentos</a>
+    </div>
+    <label>Bestia infernal: tiradas en «¿Qué partes?» <input type="number" name="partes" value="2" min="1" max="6"></label>
+    <a class="pdr-boton" data-action="bestia"><i class="fa-solid fa-dragon"></i> Bestia infernal</a>
+  </fieldset>
+
+  <fieldset><legend>Lugares</legend>
+    <a class="pdr-boton" data-action="boca" data-tooltip="Crea un diario con la boca y un encuentro"><i class="fa-solid fa-dungeon"></i> Boca del Infierno</a>
+  </fieldset>
+
+  <fieldset><legend>Huéspedes poseídos</legend>
+    <label>Animal <select name="animal">{{#each animales}}<option value="{{uuid}}">{{nombre}}</option>{{/each}}</select></label>
+    <label>Mejoras (1d10) <input type="number" name="animalMejoras" value="1" min="1"></label>
+    <a class="pdr-boton" data-action="animal"><i class="fa-solid fa-paw"></i> Crear animal poseído</a>
+    <label>Huésped del Gharra (opcional) <input type="text" name="huesped"></label>
+    <a class="pdr-boton" data-action="gharra"><i class="fa-solid fa-hand-back-fist"></i> Crear Gharra implantado</a>
+  </fieldset>
+
+  <fieldset><legend>Banda de Juramentados</legend>
+    <label>Juramentado <select name="juramentado">{{#each juramentados}}<option>{{this}}</option>{{/each}}</select></label>
+    <a class="pdr-boton" data-action="banda"><i class="fa-solid fa-people-group"></i> Tirar la banda</a>
+  </fieldset>
+
+  <fieldset><legend>Empleado</legend>
+    <p class="pdr-pista">Lealtad 2d10+10. El Instinto y el resto de valores se rellenan en la ficha; solo los mercenarios combaten.</p>
+    <label>Nombre <input type="text" name="empNombre"></label>
+    <label>Oficio <input type="text" name="empOficio" placeholder="Mercenario, guía, porteador…"></label>
+    <label>Paga mensual <input type="text" name="empPaga"></label>
+    <label>Motivación o secreto <input type="text" name="empMotivacion"></label>
+    <label>Contratante <select name="empContratante"><option value="">Nadie</option>{{#each contratantes}}<option value="{{id}}">{{nombre}}</option>{{/each}}</select></label>
+    <a class="pdr-boton" data-action="empleado"><i class="fa-solid fa-user-plus"></i> Crear empleado</a>
+  </fieldset>
+
+  <fieldset><legend>Botín: «¿Qué llevaban?»</legend>
+    <p class="pdr-pista">De 1 a 3 tiradas al saquear cuerpos.</p>
+    <label>Tiradas <input type="number" name="botinVeces" value="1" min="1" max="3"></label>
+    <label>Para <select name="destino"><option value="">Nadie (solo anunciar)</option>{{#each destinos}}<option value="{{id}}">{{nombre}}</option>{{/each}}</select></label>
+    <a class="pdr-boton" data-action="botin"><i class="fa-solid fa-sack-dollar"></i> Saquear</a>
+  </fieldset>
+</div>

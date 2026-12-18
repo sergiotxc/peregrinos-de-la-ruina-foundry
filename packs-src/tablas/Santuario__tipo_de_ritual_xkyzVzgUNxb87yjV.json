@@ -1,0 +1,223 @@
+{
+  "_id": "xkyzVzgUNxb87yjV",
+  "name": "Santuario: tipo de ritual",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "vMp4rOE5r41tYK02",
+      "type": "text",
+      "name": "",
+      "description": "Quemar incienso.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!xkyzVzgUNxb87yjV.vMp4rOE5r41tYK02"
+    },
+    {
+      "_id": "enTJu2TroSSVeAog",
+      "type": "text",
+      "name": "",
+      "description": "Recitar una oración.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!xkyzVzgUNxb87yjV.enTJu2TroSSVeAog"
+    },
+    {
+      "_id": "SupcPg2mzfTlAIGI",
+      "type": "text",
+      "name": "",
+      "description": "Lectura devocional diaria.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!xkyzVzgUNxb87yjV.SupcPg2mzfTlAIGI"
+    },
+    {
+      "_id": "iK44lOWR3VBVzDej",
+      "type": "text",
+      "name": "",
+      "description": "Construir un santuario en miniatura con piedrecitas.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!xkyzVzgUNxb87yjV.iK44lOWR3VBVzDej"
+    },
+    {
+      "_id": "wxP7GEbS2qPzoDg3",
+      "type": "text",
+      "name": "",
+      "description": "Construir un tótem con ramas y hierba.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!xkyzVzgUNxb87yjV.wxP7GEbS2qPzoDg3"
+    },
+    {
+      "_id": "8JupcwuTC0JilbRG",
+      "type": "text",
+      "name": "",
+      "description": "Escribir palabras y quemar el papel.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!xkyzVzgUNxb87yjV.8JupcwuTC0JilbRG"
+    },
+    {
+      "_id": "he3eUEekUTNMk9eT",
+      "type": "text",
+      "name": "",
+      "description": "Orar sobre una comida e ingerirla.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!xkyzVzgUNxb87yjV.he3eUEekUTNMk9eT"
+    },
+    {
+      "_id": "GbVI4QvCgVMz9GDb",
+      "type": "text",
+      "name": "",
+      "description": "Dibujar un glifo sagrado en una piedra pequeña.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!xkyzVzgUNxb87yjV.GbVI4QvCgVMz9GDb"
+    },
+    {
+      "_id": "SaCQPkj96cmrYsG2",
+      "type": "text",
+      "name": "",
+      "description": "Meditación matutina.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!xkyzVzgUNxb87yjV.SaCQPkj96cmrYsG2"
+    },
+    {
+      "_id": "PscDcdtoTj6IJ0Dx",
+      "type": "text",
+      "name": "",
+      "description": "Ofrenda de sangre propia.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!xkyzVzgUNxb87yjV.PscDcdtoTj6IJ0Dx"
+    }
+  ],
+  "folder": "qLciO91oxwQguSn4",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!xkyzVzgUNxb87yjV"
+}

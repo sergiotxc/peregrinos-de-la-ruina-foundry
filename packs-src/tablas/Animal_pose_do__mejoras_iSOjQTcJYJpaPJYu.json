@@ -1,0 +1,223 @@
+{
+  "_id": "iSOjQTcJYJpaPJYu",
+  "name": "Animal poseído: mejoras",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "dbetTNBfwjCRaHGV",
+      "type": "text",
+      "name": "",
+      "description": "Agrandado: Mayor de lo normal: +1d5 Heridas.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!iSOjQTcJYJpaPJYu.dbetTNBfwjCRaHGV"
+    },
+    {
+      "_id": "RgPz3UJO3QIlT8Y8",
+      "type": "text",
+      "name": "",
+      "description": "Alas: Alas de murciélago: puede volar.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!iSOjQTcJYJpaPJYu.RgPz3UJO3QIlT8Y8"
+    },
+    {
+      "_id": "EOhBpAP8yMLqx3hl",
+      "type": "text",
+      "name": "",
+      "description": "Blindado: Osteodermos adicionales: +1d5 PA.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!iSOjQTcJYJpaPJYu.EOhBpAP8yMLqx3hl"
+    },
+    {
+      "_id": "9V4ZgxT3Ed3oDzrw",
+      "type": "text",
+      "name": "",
+      "description": "Cola: Cola huesuda como un látigo: ataque extra de 1d10. Si golpea, debes pasar una tirada de Agilidad o te derriba un asalto.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!iSOjQTcJYJpaPJYu.9V4ZgxT3Ed3oDzrw"
+    },
+    {
+      "_id": "NWr8JazMFQxVhNGg",
+      "type": "text",
+      "name": "",
+      "description": "Dientes: Colmillos extra grandes: +3d5 de daño.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!iSOjQTcJYJpaPJYu.NWr8JazMFQxVhNGg"
+    },
+    {
+      "_id": "NKjQGLUeMDFRVuIR",
+      "type": "text",
+      "name": "",
+      "description": "Espinas: Cubierto de espinas y pinchos que causan 2d5 de daño a atacantes que golpeen al animal poseído con éxito.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!iSOjQTcJYJpaPJYu.NKjQGLUeMDFRVuIR"
+    },
+    {
+      "_id": "J6Fi9cyw05NNfvNP",
+      "type": "text",
+      "name": "",
+      "description": "Musculoso: Hinchado por exceso de musculatura: +1d10×3 a Combate.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!iSOjQTcJYJpaPJYu.J6Fi9cyw05NNfvNP"
+    },
+    {
+      "_id": "bHpJPOcMA0baQA7E",
+      "type": "text",
+      "name": "",
+      "description": "Poder: Sus ojos brillan con una luz siniestra: 1d5/2 poderes demoníacos al azar.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!iSOjQTcJYJpaPJYu.bHpJPOcMA0baQA7E"
+    },
+    {
+      "_id": "HMv024DBVItMJPxd",
+      "type": "text",
+      "name": "",
+      "description": "Veneno: Cada asalto pierdes 1d5 de daño y 1d5 puntos de un atributo al azar. Tira 1d5: (1) Combate, (2) Fuerza, (3) Intelecto, (4) Agilidad, (5) Presencia.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!iSOjQTcJYJpaPJYu.HMv024DBVItMJPxd"
+    },
+    {
+      "_id": "Pg6jP4RWgKFSsaaQ",
+      "type": "text",
+      "name": "",
+      "description": "Vil cacofonía: Ataque mental: si fallas una salvación de Resolución, recibes 1d5 de daño, pierdes 1d5 de Miedo y 1 de Resolución.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!iSOjQTcJYJpaPJYu.Pg6jP4RWgKFSsaaQ"
+    }
+  ],
+  "folder": "3HEBgHiZdjfdHlDE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!iSOjQTcJYJpaPJYu"
+}

@@ -1,0 +1,45 @@
+{
+  "_id": "TbpS5h3gMEypJARA",
+  "name": "Flauta de pan",
+  "type": "equipo",
+  "img": "icons/svg/sound.svg",
+  "system": {
+    "categoria": "instrumento",
+    "cantidad": 1,
+    "coste": "15-125",
+    "efecto": "",
+    "caracteristica": "Melódico, relajante",
+    "origen": "chain",
+    "descripcion": "<p><strong>Coste:</strong> 15-125</p><p><strong>Característica:</strong> Melódico, relajante</p><p><em>Fuente: Chain Censer #1 (traducción).</em></p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!TbpS5h3gMEypJARA"
+}

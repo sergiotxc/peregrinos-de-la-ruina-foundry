@@ -1,0 +1,223 @@
+{
+  "_id": "PNAL4G7wP62BIhNN",
+  "name": "Pushermun: desencadenante",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "FqSDv57aStipvvQ4",
+      "type": "text",
+      "name": "",
+      "description": "Beber agua limpia",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!PNAL4G7wP62BIhNN.FqSDv57aStipvvQ4"
+    },
+    {
+      "_id": "QNOQ32H4ZEYXvARF",
+      "type": "text",
+      "name": "",
+      "description": "Comer",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!PNAL4G7wP62BIhNN.QNOQ32H4ZEYXvARF"
+    },
+    {
+      "_id": "gvGZTyenDbsIZyZf",
+      "type": "text",
+      "name": "",
+      "description": "Contacto piel con piel",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!PNAL4G7wP62BIhNN.gvGZTyenDbsIZyZf"
+    },
+    {
+      "_id": "0wsOlKg2vgGqFqG1",
+      "type": "text",
+      "name": "",
+      "description": "Hacer una compra",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!PNAL4G7wP62BIhNN.0wsOlKg2vgGqFqG1"
+    },
+    {
+      "_id": "cfQQsoCBAcQ72FwU",
+      "type": "text",
+      "name": "",
+      "description": "Lavarse el cuerpo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!PNAL4G7wP62BIhNN.cfQQsoCBAcQ72FwU"
+    },
+    {
+      "_id": "4iX2gjcoOfeBAKTF",
+      "type": "text",
+      "name": "",
+      "description": "Cantar o bailar",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!PNAL4G7wP62BIhNN.4iX2gjcoOfeBAKTF"
+    },
+    {
+      "_id": "mgXXCjsKJFUNe2lW",
+      "type": "text",
+      "name": "",
+      "description": "Rezar",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!PNAL4G7wP62BIhNN.mgXXCjsKJFUNe2lW"
+    },
+    {
+      "_id": "OCGKylDVzuer2nVb",
+      "type": "text",
+      "name": "",
+      "description": "Apostar",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!PNAL4G7wP62BIhNN.OCGKylDVzuer2nVb"
+    },
+    {
+      "_id": "H58MmI90c3QprHV9",
+      "type": "text",
+      "name": "",
+      "description": "Mantener relaciones sexuales",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!PNAL4G7wP62BIhNN.H58MmI90c3QprHV9"
+    },
+    {
+      "_id": "iUs7F2g50f5OSjRd",
+      "type": "text",
+      "name": "",
+      "description": "Hacerse un tatuaje",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!PNAL4G7wP62BIhNN.iUs7F2g50f5OSjRd"
+    }
+  ],
+  "folder": "tC09hQ8dJHRS6qGi",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!PNAL4G7wP62BIhNN"
+}

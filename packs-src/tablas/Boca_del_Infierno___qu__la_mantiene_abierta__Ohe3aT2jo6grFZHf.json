@@ -1,0 +1,223 @@
+{
+  "_id": "Ohe3aT2jo6grFZHf",
+  "name": "Boca del Infierno: ¿qué la mantiene abierta?",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "lSYYm59QlDdPDlYg",
+      "type": "text",
+      "name": "",
+      "description": "Patas quitinosas de insecto.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Ohe3aT2jo6grFZHf.lSYYm59QlDdPDlYg"
+    },
+    {
+      "_id": "Vytd3lwYgspmPtHL",
+      "type": "text",
+      "name": "",
+      "description": "Muchos brazos peludos unidos.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Ohe3aT2jo6grFZHf.Vytd3lwYgspmPtHL"
+    },
+    {
+      "_id": "lRXqa1TzCtmXdGva",
+      "type": "text",
+      "name": "",
+      "description": "Runas ardientes.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Ohe3aT2jo6grFZHf.lRXqa1TzCtmXdGva"
+    },
+    {
+      "_id": "0r3hUelSEDjMhz2B",
+      "type": "text",
+      "name": "",
+      "description": "Una oleaginosa red negra.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Ohe3aT2jo6grFZHf.0r3hUelSEDjMhz2B"
+    },
+    {
+      "_id": "t0rafhAP9A09oiAm",
+      "type": "text",
+      "name": "",
+      "description": "Colmillos largos, retorcidos y amarillos.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Ohe3aT2jo6grFZHf.t0rafhAP9A09oiAm"
+    },
+    {
+      "_id": "DQU3YcacvViIiAgt",
+      "type": "text",
+      "name": "",
+      "description": "Cientos de dedos sangrientos.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Ohe3aT2jo6grFZHf.DQU3YcacvViIiAgt"
+    },
+    {
+      "_id": "GIs3ERJWP02gqelf",
+      "type": "text",
+      "name": "",
+      "description": "Garras putrefactas.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Ohe3aT2jo6grFZHf.GIs3ERJWP02gqelf"
+    },
+    {
+      "_id": "mXjL7WqKhq9qj4qb",
+      "type": "text",
+      "name": "",
+      "description": "Tiras de tendón ensangrentado.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Ohe3aT2jo6grFZHf.mXjL7WqKhq9qj4qb"
+    },
+    {
+      "_id": "e0YRgS7aWoD2RtDD",
+      "type": "text",
+      "name": "",
+      "description": "Lanzas y garfios de hueso.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Ohe3aT2jo6grFZHf.e0YRgS7aWoD2RtDD"
+    },
+    {
+      "_id": "KuPzbJrlsLVHQ5Cs",
+      "type": "text",
+      "name": "",
+      "description": "Cuerpos retorcidos.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Ohe3aT2jo6grFZHf.KuPzbJrlsLVHQ5Cs"
+    }
+  ],
+  "folder": "gV6BqAVvDLRHpOiQ",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!Ohe3aT2jo6grFZHf"
+}

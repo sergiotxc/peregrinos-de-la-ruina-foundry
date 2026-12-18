@@ -1,0 +1,223 @@
+{
+  "_id": "4RbeMAmVjYIt6dUW",
+  "name": "Juramentados: elementos (soldados infernales)",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "Elementos (máscaras, yelmos, estandartes) y partes híbridas de los soldados infernales. Fila del libro: Tahalí Azul, Candallero, Flat Jack/Jane, Necio Dorado, Pushermun, Saffright, Aguafiestas, Bruja del Trueque, Templario de las Borlas, Voz del Vacío.",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "i2x4IaL6CL4cWhYm",
+      "type": "text",
+      "name": "",
+      "description": "Cabra/oveja",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!4RbeMAmVjYIt6dUW.i2x4IaL6CL4cWhYm"
+    },
+    {
+      "_id": "vfTX2SSEDXohrzyP",
+      "type": "text",
+      "name": "",
+      "description": "Serpiente/lagarto",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!4RbeMAmVjYIt6dUW.vfTX2SSEDXohrzyP"
+    },
+    {
+      "_id": "BdONQba9xLjkbynx",
+      "type": "text",
+      "name": "",
+      "description": "Insecto/gusano",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!4RbeMAmVjYIt6dUW.BdONQba9xLjkbynx"
+    },
+    {
+      "_id": "Kuo6dWjRj1ipMRBr",
+      "type": "text",
+      "name": "",
+      "description": "Cangrejo/pez",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!4RbeMAmVjYIt6dUW.Kuo6dWjRj1ipMRBr"
+    },
+    {
+      "_id": "a23ghlh4CcuyFlR1",
+      "type": "text",
+      "name": "",
+      "description": "Rata/sapo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!4RbeMAmVjYIt6dUW.a23ghlh4CcuyFlR1"
+    },
+    {
+      "_id": "89CUdLhflQTZ6Udr",
+      "type": "text",
+      "name": "",
+      "description": "Murciélago/caracol",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!4RbeMAmVjYIt6dUW.89CUdLhflQTZ6Udr"
+    },
+    {
+      "_id": "yrRQTPdoiNgHu3OI",
+      "type": "text",
+      "name": "",
+      "description": "Cerdo/oso",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!4RbeMAmVjYIt6dUW.yrRQTPdoiNgHu3OI"
+    },
+    {
+      "_id": "Nik9zchtHeeiW2Ay",
+      "type": "text",
+      "name": "",
+      "description": "Pulpo/pavo real",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!4RbeMAmVjYIt6dUW.Nik9zchtHeeiW2Ay"
+    },
+    {
+      "_id": "T4UjKFYt3jhWlJCQ",
+      "type": "text",
+      "name": "",
+      "description": "Águila/loro",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!4RbeMAmVjYIt6dUW.T4UjKFYt3jhWlJCQ"
+    },
+    {
+      "_id": "udWnDd0xWanLugq2",
+      "type": "text",
+      "name": "",
+      "description": "Burro/alce",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!4RbeMAmVjYIt6dUW.udWnDd0xWanLugq2"
+    }
+  ],
+  "folder": "tC09hQ8dJHRS6qGi",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!4RbeMAmVjYIt6dUW"
+}

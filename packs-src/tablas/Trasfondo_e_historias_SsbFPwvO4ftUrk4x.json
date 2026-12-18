@@ -1,0 +1,423 @@
+{
+  "_id": "SsbFPwvO4ftUrk4x",
+  "name": "Trasfondo e historias",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "0u5wWILpZbS2iJla",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Te abandonaron en los bosques de niño.</strong> Beneficio: Habilidad de supervivencia. Defecto: -5 a Presencia.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SsbFPwvO4ftUrk4x.0u5wWILpZbS2iJla"
+    },
+    {
+      "_id": "zO7NizKueiQCJhOn",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Asesinaste a un amigo de la infancia por accidente.</strong> Beneficio: +5 a Resolución y Cordura. Defecto: +1 al Pesar mínimo.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SsbFPwvO4ftUrk4x.zO7NizKueiQCJhOn"
+    },
+    {
+      "_id": "WhXUVm9ThIZxvvae",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Te pillaron robando y te pusieron en el cepo.</strong> Beneficio: +5 a Agilidad y Resolución. Defecto: Tatuaje de ladrón en una oreja.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SsbFPwvO4ftUrk4x.WhXUVm9ThIZxvvae"
+    },
+    {
+      "_id": "tu8Gz4I73BJZdXmF",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Fuiste expulsado del clero por tus ideas y enseñanzas heréticas.</strong> Beneficio: +5 a Intelecto y Fe. Defecto: La inquisición te busca.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SsbFPwvO4ftUrk4x.tu8Gz4I73BJZdXmF"
+    },
+    {
+      "_id": "nT19mwi4lEEcAh6t",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Te hiciste bandido para poder sobrevivir.</strong> Beneficio: +5 a Fuerza y Agilidad. Defecto: Algunos saben que fuiste un bandido.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SsbFPwvO4ftUrk4x.nT19mwi4lEEcAh6t"
+    },
+    {
+      "_id": "EX2QnOgJ6vhNmgD5",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Eres un noble caído en desgracia por las maniobras políticas de una familia rival.</strong> Beneficio: +10 a Presencia. Defecto: Esa familia sigue confabulando.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SsbFPwvO4ftUrk4x.EX2QnOgJ6vhNmgD5"
+    },
+    {
+      "_id": "7GTpVOu41afcBUQb",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Uno de tus padres fue un caballero de la iglesia.</strong> Beneficio: +10 a Combate. Defecto: Un demonio te conoce.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SsbFPwvO4ftUrk4x.7GTpVOu41afcBUQb"
+    },
+    {
+      "_id": "ygnfnL4Ljq3naEI2",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Dejaste tu familia de joven para ser aprendiz.</strong> Beneficio: Una habilidad de artesanía se incrementa a oficial.. Defecto: -5 a Miedo.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SsbFPwvO4ftUrk4x.ygnfnL4Ljq3naEI2"
+    },
+    {
+      "_id": "EeJYnmFuK4NPs6ib",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Te encerraron por un crimen que quizá cometiste o no.</strong> Beneficio: +5 a Combate y Miedo. Defecto: Algunos saben que fuiste un convicto.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SsbFPwvO4ftUrk4x.EeJYnmFuK4NPs6ib"
+    },
+    {
+      "_id": "jHCg6ho06uWkBJOa",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tus padres eran profesiones.</strong> Beneficio: +10 a Intelecto. Defecto: -5 a Cuerpo.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SsbFPwvO4ftUrk4x.jHCg6ho06uWkBJOa"
+    },
+    {
+      "_id": "sReMHEidRXeTARm1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Fuiste poseído o exorcizado previamente.</strong> Beneficio: +5 a Fuerza y Miedo. Defecto: -5 a Cuerpo.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SsbFPwvO4ftUrk4x.sReMHEidRXeTARm1"
+    },
+    {
+      "_id": "yZzWu0ZBxeRmc1ig",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Te criaron actores ambulantes.</strong> Beneficio: +5 a Presencia y Agilidad. Defecto: -5 a Cordura.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SsbFPwvO4ftUrk4x.yZzWu0ZBxeRmc1ig"
+    },
+    {
+      "_id": "MgM6gLCvGaYOVnuZ",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Eres un sectario o sacerdote oscuro reformado.</strong> Beneficio: Sabes información de sectas esotéricas. Defecto: Algunos saben que fuiste un sectario.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        13,
+        13
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SsbFPwvO4ftUrk4x.MgM6gLCvGaYOVnuZ"
+    },
+    {
+      "_id": "EekSmD8cdVKAwxoL",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Uno de tus padres era sirviente de una familia noble.</strong> Beneficio: Empiezas con 100 monedas más. Defecto: Se rumorea que robabais.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        14,
+        14
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SsbFPwvO4ftUrk4x.EekSmD8cdVKAwxoL"
+    },
+    {
+      "_id": "JHVPpM6Z4JqsN9GC",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Unos bandido mataron a tu cónyuge o familia.</strong> Beneficio: +5 a Miedo y Resolución. Defecto: +1 al Pesar mínimo.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        15,
+        15
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SsbFPwvO4ftUrk4x.JHVPpM6Z4JqsN9GC"
+    },
+    {
+      "_id": "PbUMzhqgWoJiRNz3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Fuiste el escudero de un caballero famoso.</strong> Beneficio: +5 a Combate y Cuerpo. Defecto: -5 a Presencia.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        16,
+        16
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SsbFPwvO4ftUrk4x.PbUMzhqgWoJiRNz3"
+    },
+    {
+      "_id": "Z2k1cxMBdYMHUxn9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Sobreviviste a una plaga.</strong> Beneficio: Inmune a las plagas.. Defecto: -5 a Cuerpo.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        17,
+        17
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SsbFPwvO4ftUrk4x.Z2k1cxMBdYMHUxn9"
+    },
+    {
+      "_id": "rcozh4LLWeChqjvX",
+      "type": "text",
+      "name": "",
+      "description": "<strong>De niño sobreviviste a una hambruna.</strong> Beneficio: +5 a Resolución y Fe. Defecto: -5 de Fuerza.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        18,
+        18
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SsbFPwvO4ftUrk4x.rcozh4LLWeChqjvX"
+    },
+    {
+      "_id": "gRU3RqUdwraQKIXK",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Eres veterano de la guerra de la Resurgencia (debes ser mayor de 35).</strong> Beneficio: +5 a Combate y Miedo. Defecto: +1 al Pesar mínimo.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        19,
+        19
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SsbFPwvO4ftUrk4x.gRU3RqUdwraQKIXK"
+    },
+    {
+      "_id": "zvgE1sBWe3XIU8QE",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Fuiste testigo de la posesión demoníaca de un familiar.</strong> Beneficio: +5 a Intelecto y Fe. Defecto: -5 a Cordura.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        20,
+        20
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SsbFPwvO4ftUrk4x.zvgE1sBWe3XIU8QE"
+    }
+  ],
+  "folder": "yt83RetOKxsdqezw",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!SsbFPwvO4ftUrk4x"
+}

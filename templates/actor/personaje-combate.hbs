@@ -1,0 +1,54 @@
+<section class="tab pdr-tab {{tab.cssClass}}" data-group="primary" data-tab="combate">
+  <div class="pdr-combate-resumen">
+    <a class="pdr-boton" data-action="tirar" data-clave="combate"><i class="fa-solid fa-dice-d20"></i> Combate {{system.atributos.combate.value}}</a>
+    <span class="pdr-pista">Iniciativa: tirada de Agilidad desde el registro de combate. Aguantar ataque, Apuntar y Sorpresa: clic derecho sobre el combatiente en el registro.</span>
+  </div>
+
+  <h2 class="pdr-titulo">Armas {{#if editable}}<a class="pdr-mas" data-action="crearItem" data-tipo="arma"><i class="fa-solid fa-plus"></i></a>{{/if}}</h2>
+  <ol class="pdr-lista">
+    <li class="pdr-lista-cab"><span class="grande">Arma</span><span>Alcance</span><span class="medio">Ataques</span><span class="ctrl"></span></li>
+    {{#each items.armas}}
+    <li class="pdr-lista-fila draggable {{#unless item.system.equipada}}apagada{{/unless}}" data-item-id="{{item.id}}">
+      <span class="grande"><img src="{{item.img}}"> <strong>{{item.name}}</strong>{{#if item.system.dosManos}} <em>(dos manos)</em>{{/if}}
+        {{#if item.system.especial}}<br><small>{{item.system.especial}}</small>{{/if}}</span>
+      <span>{{item.system.alcance}}</span>
+      <span class="medio pdr-modos">
+        {{#each modos}}<a class="pdr-boton peque" data-action="usarItem" data-modo="{{idx}}" data-tooltip="Atacar ({{heridaTxt}})"><i class="fa-solid fa-khanda"></i> {{nombre}}: {{dano}}</a>{{/each}}
+      </span>
+      <span class="ctrl">
+        <a data-action="equipar" data-tooltip="Equipar / guardar"><i class="fa-solid {{#if item.system.equipada}}fa-hand-fist{{else}}fa-box{{/if}}"></i></a>
+        <a data-action="editarItem"><i class="fa-solid fa-pen"></i></a>
+        {{#if ../editable}}<a data-action="borrarItem"><i class="fa-solid fa-trash"></i></a>{{/if}}
+      </span>
+    </li>
+    {{else}}<li class="pdr-vacio">Sin armas.</li>{{/each}}
+  </ol>
+
+  <h2 class="pdr-titulo">Armadura (PA total equipada: {{system.pa}}) {{#if editable}}<a class="pdr-mas" data-action="crearItem" data-tipo="armadura"><i class="fa-solid fa-plus"></i></a>{{/if}}</h2>
+  <ol class="pdr-lista">
+    <li class="pdr-lista-cab"><span class="grande">Armadura</span><span class="medio">PA actual / máx.</span><span class="ctrl"></span></li>
+    {{#each items.armaduras}}
+    <li class="pdr-lista-fila draggable {{#unless system.equipada}}apagada{{/unless}}" data-item-id="{{id}}">
+      <span class="grande"><img src="{{img}}"> <strong>{{name}}</strong>{{#if system.escudo}} <em>(escudo)</em>{{/if}}{{#if system.especial}}<br><small>{{system.especial}}</small>{{/if}}</span>
+      <span class="medio"><input class="pdr-item-input" type="number" data-campo="system.pa.value" value="{{system.pa.value}}"> / {{system.pa.max}}</span>
+      <span class="ctrl">
+        <a data-action="equipar" data-tooltip="Equipar / guardar"><i class="fa-solid {{#if system.equipada}}fa-shirt{{else}}fa-box{{/if}}"></i></a>
+        <a data-action="editarItem"><i class="fa-solid fa-pen"></i></a>
+        {{#if ../editable}}<a data-action="borrarItem"><i class="fa-solid fa-trash"></i></a>{{/if}}
+      </span>
+    </li>
+    {{else}}<li class="pdr-vacio">Sin armadura.</li>{{/each}}
+  </ol>
+  <p class="pdr-pista">Cada golpe exitoso reduce la PA de la armadura en 1 a menos que el arma especifique otra cosa. La armadura con 0 PA no otorga protección hasta que se repare. El escudo no pierde PA salvo que absorba todo el daño de un ataque.</p>
+
+  <h2 class="pdr-titulo">Plegarias {{#if editable}}<a class="pdr-mas" data-action="crearItem" data-tipo="plegaria"><i class="fa-solid fa-plus"></i></a>{{/if}}</h2>
+  <ol class="pdr-lista">
+    {{#each items.plegarias}}
+    <li class="pdr-lista-fila draggable" data-item-id="{{id}}">
+      <a class="grande pdr-tirable" data-action="usarItem" data-tooltip="{{#if (eq system.tipo 'escrita')}}Mostrar (el desgaste se tira solo al actuar){{else}}Recitar (salvación de Fe){{/if}}"><img src="{{img}}"> {{name}}</a>
+      <span class="medio"><small>{{system.efecto}}</small></span>
+      <span class="ctrl"><a data-action="editarItem"><i class="fa-solid fa-pen"></i></a>{{#if ../editable}}<a data-action="borrarItem"><i class="fa-solid fa-trash"></i></a>{{/if}}</span>
+    </li>
+    {{else}}<li class="pdr-vacio">Sin plegarias.</li>{{/each}}
+  </ol>
+</section>

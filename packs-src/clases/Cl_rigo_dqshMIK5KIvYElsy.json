@@ -1,0 +1,60 @@
+{
+  "_id": "dqshMIK5KIvYElsy",
+  "name": "Clérigo",
+  "type": "clase",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "bonos": {
+      "intelecto": 5,
+      "presencia": 10,
+      "miedo": 10,
+      "fe": 25
+    },
+    "libre": 0,
+    "heridas": 0,
+    "textoBonos": [
+      "+5 a Intelecto",
+      "+10 a Presencia",
+      "+10 a Miedo",
+      "+25 a Fe"
+    ],
+    "iniciales": "Leer y escribir y Religión",
+    "inicialesOpciones": [
+      [
+        "Leer y escribir"
+      ],
+      [
+        "Religión"
+      ]
+    ],
+    "extra": "2 habilidades más a su elección a nivel aprendiz",
+    "monedas": "1d10*10",
+    "monedasTexto": "1d10 x 10",
+    "tituloPorQue": "¿Por qué cambiaste de oficio?",
+    "porQue": [
+      "Te encontraste con un ángel que te inspiró.",
+      "Asumiste la vida religiosa después de que todos los representantes de la Iglesia en tu pueblo murieran.",
+      "Temías por el destino de tu alma. ¿Por qué?",
+      "Tu amo y señor te forzó a ingresar en el servicio religioso.",
+      "Cuando una terrible tragedia te azotó a ti y toda tu familia, solo la Iglesia se apiadó de vosotros."
+    ],
+    "kit": "Clérigo",
+    "nota": "",
+    "origen": "basico",
+    "pagina": "9",
+    "descripcion": "<p>A la mayoría de miembros del clero se les inicia en la fe a una edad temprana y aprenden poderosas oraciones que alteran la realidad e incluso invocan a los benditos santos y ángeles.</p><p>Suman los siguientes bonificadores a sus atributos y salvaciones:</p><ul><li>+5 a Intelecto</li><li>+10 a Presencia</li><li>+10 a Miedo</li><li>+25 a Fe</li></ul><p><strong>Habilidades iniciales:</strong> Leer y escribir y Religión</p><p><strong>Habilidades extra:</strong> 2 habilidades más a su elección a nivel aprendiz</p><p><strong>Monedas iniciales:</strong> 1d10 x 10</p><h3>¿Por qué cambiaste de oficio?</h3><table><thead><tr><th>1d5</th><th>¿Por qué cambiaste de oficio?</th></tr></thead><tbody><tr><td>1</td><td>Te encontraste con un ángel que te inspiró.</td></tr><tr><td>2</td><td>Asumiste la vida religiosa después de que todos los representantes de la Iglesia en tu pueblo murieran.</td></tr><tr><td>3</td><td>Temías por el destino de tu alma. ¿Por qué?</td></tr><tr><td>4</td><td>Tu amo y señor te forzó a ingresar en el servicio religioso.</td></tr><tr><td>5</td><td>Cuando una terrible tragedia te azotó a ti y toda tu familia, solo la Iglesia se apiadó de vosotros.</td></tr></tbody></table>"
+  },
+  "effects": [],
+  "folder": "wZ5Lygaj3pf0wdv2",
+  "sort": 30,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!dqshMIK5KIvYElsy"
+}

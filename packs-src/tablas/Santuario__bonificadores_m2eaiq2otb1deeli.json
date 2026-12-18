@@ -1,0 +1,223 @@
+{
+  "_id": "m2eaiq2otb1deeli",
+  "name": "Santuario: bonificadores",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "Uh4Cixz1h9DxwqIT",
+      "type": "text",
+      "name": "",
+      "description": "La Resolución mínima sube a 5.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!m2eaiq2otb1deeli.Uh4Cixz1h9DxwqIT"
+    },
+    {
+      "_id": "PWwkcTYSpIZjEcdF",
+      "type": "text",
+      "name": "",
+      "description": "La Fe mínima sube a 5.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!m2eaiq2otb1deeli.PWwkcTYSpIZjEcdF"
+    },
+    {
+      "_id": "vwZrUC4P07GdzE9E",
+      "type": "text",
+      "name": "",
+      "description": "Bonificador de +5 a una habilidad relacionada con el dominio del santo.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!m2eaiq2otb1deeli.vwZrUC4P07GdzE9E"
+    },
+    {
+      "_id": "o5KH9kSlZrKaSrO3",
+      "type": "text",
+      "name": "",
+      "description": "Cada noche recupera 1d5 puntos extra de Salud.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!m2eaiq2otb1deeli.o5KH9kSlZrKaSrO3"
+    },
+    {
+      "_id": "mEgkseIRNBcgkhnN",
+      "type": "text",
+      "name": "",
+      "description": "El mínimo de un atributo al azar sube 5 puntos.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!m2eaiq2otb1deeli.mEgkseIRNBcgkhnN"
+    },
+    {
+      "_id": "lbaIhGWQ9qZASko2",
+      "type": "text",
+      "name": "",
+      "description": "El mínimo de una salvación al azar sube 5 puntos.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!m2eaiq2otb1deeli.lbaIhGWQ9qZASko2"
+    },
+    {
+      "_id": "LvyRTLFl9Yf2Wgzo",
+      "type": "text",
+      "name": "",
+      "description": "Te recuperas de una enfermedad no mortal en la mitad del tiempo.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!m2eaiq2otb1deeli.LvyRTLFl9Yf2Wgzo"
+    },
+    {
+      "_id": "Sagbn47FsHnwyx44",
+      "type": "text",
+      "name": "",
+      "description": "Restas 1 de las tiradas de desesperación.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!m2eaiq2otb1deeli.Sagbn47FsHnwyx44"
+    },
+    {
+      "_id": "KThggpohMLdeotp1",
+      "type": "text",
+      "name": "",
+      "description": "Viajas 3 km más rápido de lo normal.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!m2eaiq2otb1deeli.KThggpohMLdeotp1"
+    },
+    {
+      "_id": "zvCVK7xlw8B5R36N",
+      "type": "text",
+      "name": "",
+      "description": "Restas 1 de las tiradas en la tabla de Heridas.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!m2eaiq2otb1deeli.zvCVK7xlw8B5R36N"
+    }
+  ],
+  "folder": "qLciO91oxwQguSn4",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!m2eaiq2otb1deeli"
+}

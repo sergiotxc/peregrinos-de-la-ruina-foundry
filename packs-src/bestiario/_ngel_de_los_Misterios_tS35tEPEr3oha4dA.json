@@ -1,0 +1,167 @@
+{
+  "_id": "tS35tEPEr3oha4dA",
+  "name": "Ángel de los Misterios",
+  "type": "criatura",
+  "img": "icons/svg/angel.svg",
+  "folder": "hhEkoIEhbRdMml3i",
+  "sort": 66,
+  "system": {
+    "grupo": "Ángeles",
+    "combate": 65,
+    "instinto": 95,
+    "pa": {
+      "value": 5,
+      "max": 5
+    },
+    "heridas": {
+      "value": 0,
+      "max": 4
+    },
+    "salud": {
+      "value": 25,
+      "max": 25
+    },
+    "ee": {
+      "value": 0,
+      "max": 0
+    },
+    "nivelDemonio": 0,
+    "feEspectadores": 65,
+    "heridasExtra": "",
+    "pagina": "52-53",
+    "origen": "basico",
+    "descripcion": "<p class=\"pdr-stat\"><strong>C: 65 · PA: 5 · I: 95 · H: 4(25)</strong></p><p><strong>Fe de los espectadores:</strong> 65<br><strong>Deber y dominio:</strong> Conocimiento oculto y secretos<br><strong>Apariencia:</strong> Piel de pergamino ajado, arrugado y cubierto de letras. Seis brazos y cientos de delicados dedos cubiertos de manchas de tinta. Alas hechas de pergaminos y cintas cubiertas de runas que flotan a su alrededor.<br><strong>Duración de la aparición:</strong> Lo que se tarde en hacer una pregunta y responderla. 50 % de posibilidades de que tenga que volver en 3d5 días con la respuesta.</p><p><em>*Poderes adicionales por nivel del invocador:</em></p><ul><li>Se añade una Herida por cada nivel par.</li><li>La duración de la aparición aumenta un asalto cuando aplique.</li><li>Una acción extra por cada nivel múltiplo de tres.</li><li>Tira 1d10 extra de daño por cada nivel par.</li></ul><p><strong>Ataques:</strong> Golpe 1d10</p><p><strong>Especial:</strong> Cualquiera al que toque en combate debe hacer una salvación de Cordura o empieza a vivir una pesadilla durante 1d5 horas mientras su cuerpo se retuerce en el suelo. Puede hacer una salvación de Cordura cada hora para intentar despertar antes de tiempo.</p>",
+    "demonio": false
+  },
+  "items": [
+    {
+      "_id": "g8IsUF7VXFErkPF3",
+      "name": "Golpe",
+      "type": "ataque",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "tirada": "combate",
+        "modo": "",
+        "herida": "contundente",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "1d10",
+        "especial": "",
+        "descripcion": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!tS35tEPEr3oha4dA.g8IsUF7VXFErkPF3"
+    },
+    {
+      "_id": "QHMxL87Dc1Fctr45",
+      "name": "Especial",
+      "type": "poder",
+      "img": "icons/svg/fire.svg",
+      "system": {
+        "tirada": "",
+        "modo": "",
+        "herida": "",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "1d5",
+        "tiradaLibreTexto": "horas de pesadilla",
+        "salvacion": {
+          "clave": "cordura",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": "vive una pesadilla durante 1d5 horas mientras su cuerpo se retuerce en el suelo (salvación de Cordura cada hora para despertar)"
+        },
+        "dano": "",
+        "descripcion": "<p>Cualquiera al que toque en combate debe hacer una salvación de Cordura o empieza a vivir una pesadilla durante 1d5 horas mientras su cuerpo se retuerce en el suelo. Puede hacer una salvación de Cordura cada hora para intentar despertar antes de tiempo.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!tS35tEPEr3oha4dA.QHMxL87Dc1Fctr45"
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "prototypeToken": {
+    "name": "Ángel de los Misterios",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": 1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "bar2": {
+      "attribute": "heridas"
+    },
+    "texture": {
+      "src": "icons/svg/angel.svg"
+    },
+    "width": 1,
+    "height": 1,
+    "sight": {
+      "enabled": false
+    }
+  },
+  "_key": "!actors!tS35tEPEr3oha4dA"
+}

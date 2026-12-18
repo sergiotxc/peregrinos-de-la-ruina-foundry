@@ -1,0 +1,119 @@
+{
+  "_id": "hObjNgbmC5Kj0kKR",
+  "name": "Gharra",
+  "type": "criatura",
+  "img": "icons/svg/acid.svg",
+  "folder": "wDe7jUK5assODeL1",
+  "sort": 44,
+  "system": {
+    "grupo": "Demonios suplantadores",
+    "combate": 20,
+    "instinto": 60,
+    "pa": {
+      "value": 1,
+      "max": 1
+    },
+    "heridas": {
+      "value": 0,
+      "max": 1
+    },
+    "salud": {
+      "value": 0,
+      "max": 0
+    },
+    "ee": {
+      "value": 0,
+      "max": 0
+    },
+    "nivelDemonio": 0,
+    "feEspectadores": 0,
+    "heridasExtra": "",
+    "pagina": "72-74",
+    "origen": "basico",
+    "descripcion": "<p class=\"pdr-stat\"><strong>C: 20 · PA: 1 · I: 60 · H: 1</strong></p><p>Antes de implantarse y tomar control de un huésped, estos demonios, si se les ve, parecen extraños gusanos o artrópodos, y poseen muy pocas capacidades ofensivas o defensivas. Cuando crecen en un huésped, son demonios mucho más formidables.</p>\n<p>Un demonio parasítico que infecta, controla y en última instancia altera las extremidades de su huésped. Una vez infectado, el huésped pierde el control de su cuerpo y el demonio le hace crecer garras blindadas, pinzas, mazas, pezuñas, tentáculos y otras modificaciones donde solían estar las manos, brazos, pies y piernas.</p>\n<p>Exorcizar a este demonio requiere tanto la cantidad habitual de éxitos de exorcismo como uno de cirugía. Si la posesión y la implantación están avanzadas, hace falta amputar para salvar al huésped.</p>\n<p>En ocasiones se puede alcanzar la mente y consciencia del huésped. Puede intentar controlar las extremidades infectadas y puede acceder a un exorcismo. (V) a las tiradas de exorcismo si esto ocurre.</p>\n<p><strong>Especial:</strong> Mejora al huésped alterando la carne y hueso de los brazos y piernas para otorgarle mayor armadura, fuerza y poderes.</p>\n<p><strong>Implantado:</strong> C: X PA: X I: 65 H: 1(15) + X Heridas(Salud) EE: X. Tira en la tabla siguiente para saber cómo de avanzada está la infección. Tira en la tabla del animal poseído para saber el tipo de transformaciones de brazos y piernas.</p>\n<table><thead><tr><th>1d10</th><th>Dónde y cuántas</th><th>% de que el huésped sea consciente</th><th>EE</th></tr></thead><tbody>\n<tr><td>1</td><td>1d10 + 1 brazos y 1d10+2 piernas</td><td>Posesión avanzada N/A</td><td>6</td></tr>\n<tr><td>2</td><td>1d5 + 1 brazos y 1d5 piernas</td><td>Posesión avanzada. N/A</td><td>6</td></tr>\n<tr><td>3</td><td>2 brazos y 2 piernas</td><td>1 %</td><td>5</td></tr>\n<tr><td>4</td><td>2 brazos y 1 pierna</td><td>5 %</td><td>5</td></tr>\n<tr><td>5</td><td>1 brazo y 1 pierna</td><td>10 %</td><td>4</td></tr>\n<tr><td>6</td><td>2 piernas</td><td>15 %</td><td>4</td></tr>\n<tr><td>7</td><td>2 brazos</td><td>30 %</td><td>3</td></tr>\n<tr><td>8</td><td>1 brazo</td><td>45 %</td><td>3</td></tr>\n<tr><td>9</td><td>1 mano*</td><td>65 %</td><td>2</td></tr>\n<tr><td>10</td><td>1 pie</td><td>75 %</td><td>2</td></tr>\n</tbody></table><p>*Una Herida menos en el resultado de la tabla de brazos poseídos.</p>\n<table><thead><tr><th>1d10</th><th>Forma del brazo</th><th>Combate</th><th>Heridas (Salud)</th><th>PA</th></tr></thead><tbody>\n<tr><td>1</td><td>Puño descomunal</td><td>75</td><td>2(25)</td><td>2</td></tr>\n<tr><td>2</td><td>Una tenaza quitinosa, esbelta y afilada</td><td>65</td><td>2(15)</td><td>4</td></tr>\n<tr><td>3</td><td>Una gran pinza de cangrejo</td><td>70</td><td>2(20)</td><td>5</td></tr>\n<tr><td>4</td><td>Con articulaciones extra y serrado, como el de una mantis</td><td>80</td><td>2(15)</td><td>3</td></tr>\n<tr><td>5</td><td>Muy musculoso con garras retráctiles</td><td>65</td><td>2(20)</td><td>2</td></tr>\n<tr><td>6</td><td>Grueso con tentáculos que se retuercen</td><td>75</td><td>2(25)</td><td>4</td></tr>\n<tr><td>7</td><td>Depurado y con espinas venenosas retráctiles</td><td>85</td><td>2(15)</td><td>1</td></tr>\n<tr><td>8</td><td>Con poros que contienen látigos cartilaginosos con puntas de hueso</td><td>85</td><td>3(15)</td><td>4</td></tr>\n<tr><td>9</td><td>Piel reptiliana y garras</td><td>70</td><td>2(15)</td><td>6</td></tr>\n<tr><td>10</td><td>Sacos cárnicos llenos de varios líquidos*</td><td>75</td><td>3(10)</td><td>2</td></tr>\n</tbody></table>\n<table><tbody>\n<tr><td>1. Adherente</td><td>Ataque de chorro (piedra-tiro): un pringue pegajoso que reduce el movimiento. Reduce a la mitad los valores de Combate, Fuerza y Agilidad. El movimiento se reduce en 1. Se disuelve tras una hora expuesto al aire.</td></tr>\n<tr><td>2. Ácido</td><td>Ataque de rociada (adyacente-piedra): ráfaga cáustica que causa daño adicional a la carne, la ropa y la armadura. 1d5 objetivos en el alcance, 1d10 esferas, 1d5 de daño cada una.</td></tr>\n<tr><td>3. Infeccioso</td><td>Ataque de rociada (adyacente-piedra): fluido viscoso lleno de patógenos. Haz una salvación de Cuerpo o tira en la tabla de enfermedades.</td></tr>\n<tr><td>4. Pútrido</td><td>Ataque de chorro (piedra-tiro): una grasa de fluido asqueroso. Tirada de Agilidad o (D) en tiradas de Combate.</td></tr>\n<tr><td>5. Inflamable</td><td>Ataque de cono (adyacente-piedra): líquido volátil que entra en ignición si se lo acerca a una llama, causando 1d10 de daño de fuego por asalto.</td></tr>\n</tbody></table>\n<p>*Golpear con éxito al demonio supone 50 % de posibilidades de que haya una explosión de líquidos que golpee a todos los combatientes adyacentes o a tiro de piedra.</p>\n<table><thead><tr><th>1d10</th><th>Pie(s)/Pierna(s)</th><th>Especial</th></tr></thead><tbody>\n<tr><td>1</td><td>Dedos pegajosos</td><td>Trepa por paredes y techos.</td></tr>\n<tr><td>2</td><td>Pezuñas</td><td>Rápido: Se asume que siempre gana iniciativa y se mueve un alcance extra por asalto.</td></tr>\n<tr><td>3</td><td>Tentáculos</td><td>Puede agarrar a un oponente y retenerlo. Tirada de Fuerza para escapar.</td></tr>\n<tr><td>4</td><td>Espinas quitinosas</td><td>Devuelve 1d5 de daño a cualquier atacante que golpee con éxito al demonio.</td></tr>\n<tr><td>5</td><td>Gigante</td><td>Herida extra y puede llevar a cabo un ataque de pisotón en lugar de uno normal. Ataque de pisotón: todos los que estén adyacentes y a tiro de piedra deben pasar una tirada de Agilidad o caen al suelo y les lleva un asalto levantarse.</td></tr>\n<tr><td>6</td><td>Musculosas</td><td>En lugar de un ataque normal puede patear a un objetivo. Patear: 2d10 de daño y lo mueve a tiro de arco.</td></tr>\n<tr><td>7</td><td>Armadura quitinosa</td><td>Suma 2 al total de PA.</td></tr>\n<tr><td>8</td><td>Extra sangrientas y descarnadas</td><td>Cuando golpea con éxito al demonio, el atacante debe pasar una salvación de Cuerpo o pasará el siguiente asalto vomitando en lugar de atacar.</td></tr>\n<tr><td>9</td><td>Pinzas de agarre</td><td>No se le puede mover o derribar a menos que el demonio lo permita.</td></tr>\n<tr><td>10</td><td>Poros de limo</td><td>Varios resultados a continuación.</td></tr>\n</tbody></table>\n<table><tbody>\n<tr><td>1. Limo pegamento</td><td>Los oponentes se adhieren al demonio a menos que pasen una tirada de fuerza. Fallar da (D) al Combate y no permite moverse hasta tener éxito en una tirada de Fuerza.</td></tr>\n<tr><td>2. Limo psicotrópico</td><td>Salvación de Cuerpo o sucumbes a sus efectos. Debes pasar una salvación de Cordura para atacar al demonio.</td></tr>\n<tr><td>3. Limo resbaladizo</td><td>Cada golpe libera líquido resbaladizo. Los oponentes solo pueden atacarle si pasa una tirada de Agilidad.</td></tr>\n<tr><td>4. Limo humeante</td><td>Vapores nauseabundos. Salvación de Cuerpo o (D) a las tiradas de Combate.</td></tr>\n<tr><td>5. Limo hechicero</td><td>Una vez el demonio les golpea una vez, los atacantes deben hacer una salvación de Resolución o no pueden atacar al demonio durante 1d5 asaltos.</td></tr>\n</tbody></table><p><strong>Ataques:</strong> Garra 1d5</p>",
+    "demonio": true
+  },
+  "items": [
+    {
+      "_id": "BP72Bns9GAuQ8Yek",
+      "name": "Garra",
+      "type": "ataque",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "tirada": "combate",
+        "modo": "",
+        "herida": "cortante",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "1d5",
+        "especial": "",
+        "descripcion": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!hObjNgbmC5Kj0kKR.BP72Bns9GAuQ8Yek"
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "prototypeToken": {
+    "name": "Gharra",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "bar2": {
+      "attribute": "heridas"
+    },
+    "texture": {
+      "src": "icons/svg/acid.svg"
+    },
+    "width": 1,
+    "height": 1,
+    "sight": {
+      "enabled": false
+    }
+  },
+  "_key": "!actors!hObjNgbmC5Kj0kKR"
+}

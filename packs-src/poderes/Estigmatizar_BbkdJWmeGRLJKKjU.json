@@ -1,0 +1,48 @@
+{
+  "_id": "BbkdJWmeGRLJKKjU",
+  "name": "Estigmatizar",
+  "type": "poder",
+  "img": "icons/svg/fire.svg",
+  "system": {
+    "tirada": "",
+    "modo": "",
+    "herida": "",
+    "ignoraPA": 0,
+    "paExtra": 0,
+    "porNivel": "",
+    "extraImpar": "objetivo",
+    "objetivos": "",
+    "sangrado": 0,
+    "heridaGolpe": "",
+    "heridaGolpeColumna": "",
+    "danoExtra": "",
+    "danoExtraTexto": "",
+    "tiradaLibre": "",
+    "tiradaLibreTexto": "",
+    "salvacion": {
+      "clave": "fe",
+      "dano": "siempre",
+      "perdidaClave": "presencia",
+      "perdida": "1d10",
+      "pesar": "",
+      "herida": "",
+      "heridaColumna": "",
+      "texto": ""
+    },
+    "dano": "",
+    "descripcion": "<p>Te llenas de dudas e inseguridades. Haz una salvación de Fe o pierdes 1d10 de Presencia (objetivo adicional por cada nivel impar).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 7,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!BbkdJWmeGRLJKKjU"
+}

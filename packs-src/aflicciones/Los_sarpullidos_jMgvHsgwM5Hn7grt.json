@@ -1,0 +1,47 @@
+{
+  "_id": "jMgvHsgwM5Hn7grt",
+  "name": "Los sarpullidos",
+  "type": "afliccion",
+  "img": "icons/svg/biohazard.svg",
+  "system": {
+    "tipo": "plaga",
+    "gravedad": "",
+    "efecto": "Una extrema fiebre en la sangre que a veces hace que el cuerpo explote por la presión, convirtiéndose en una niebla roja.",
+    "duracion": "",
+    "activa": true,
+    "desventajas": [],
+    "criticosAPifias": false,
+    "desesperacionConD": false,
+    "descripcion": "<p>Una extrema fiebre en la sangre que a veces hace que el cuerpo explote por la presión, convirtiéndose en una niebla roja.</p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "qDo1vnQKtqWqOyaC",
+  "sort": 11,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!jMgvHsgwM5Hn7grt"
+}

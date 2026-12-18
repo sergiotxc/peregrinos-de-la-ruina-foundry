@@ -1,0 +1,49 @@
+{
+  "_id": "EpCEmZoCAcFGsYzS",
+  "name": "Fatiga: nivel 1",
+  "type": "afliccion",
+  "img": "icons/svg/sleep.svg",
+  "system": {
+    "tipo": "estado",
+    "gravedad": "",
+    "efecto": "(D) a las tiradas de Agilidad.",
+    "duracion": "",
+    "activa": true,
+    "desventajas": [
+      "agilidad"
+    ],
+    "criticosAPifias": false,
+    "desesperacionConD": false,
+    "descripcion": "<p>(D) a las tiradas de Agilidad.</p><p><em>La fatiga es acumulativa. En la ficha del personaje se lleva con el selector de fatiga, que ya aplica la (D); estos objetos sirven para criaturas o empleados.</em></p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "VWwiRTMRWlaGWhJV",
+  "sort": 1,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!EpCEmZoCAcFGsYzS"
+}

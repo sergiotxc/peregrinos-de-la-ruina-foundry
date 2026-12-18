@@ -1,0 +1,79 @@
+<section class="tab pdr-tab {{tab.cssClass}}" data-group="primary" data-tab="principal">
+  <div class="pdr-dos-columnas">
+    <div>
+      <h2 class="pdr-titulo">Atributos</h2>
+      <ol class="pdr-rasgos">
+        {{#each atributos}}
+        <li class="pdr-rasgo">
+          <a class="pdr-rasgo-nombre" data-action="tirar" data-clave="{{clave}}" data-tooltip="Tirar {{label}} (puedes sumar una habilidad)"><i class="fa-solid fa-dice-d20"></i> {{label}}</a>
+          {{#if bono}}<span class="pdr-bono" data-tooltip="Bono de efectos (se suma al tirar)">+{{bono}}</span>{{/if}}
+          <input type="number" name="{{name}}" value="{{value}}">
+        </li>
+        {{/each}}
+      </ol>
+      <p class="pdr-pista">Carga cómoda: {{system.carga}} objetos grandes (Fuerza / 10).</p>
+    </div>
+    <div>
+      <h2 class="pdr-titulo">Salvaciones</h2>
+      <ol class="pdr-rasgos">
+        {{#each salvaciones}}
+        <li class="pdr-rasgo">
+          <a class="pdr-rasgo-nombre" data-action="tirar" data-clave="{{clave}}"><i class="fa-solid fa-shield"></i> {{label}}</a>
+          {{#if bono}}<span class="pdr-bono" data-tooltip="Bono de efectos (se suma al tirar)">+{{bono}}</span>{{/if}}
+          <input type="number" name="{{name}}" value="{{value}}">
+        </li>
+        {{/each}}
+      </ol>
+      <h2 class="pdr-titulo">Salvaciones alterables</h2>
+      <ol class="pdr-rasgos">
+        <li class="pdr-rasgo">
+          <a class="pdr-rasgo-nombre" data-action="tirar" data-clave="resolucion"><i class="fa-solid fa-fist-raised"></i> Resolución</a>
+          {{#if bonos.resolucion}}<span class="pdr-bono" data-tooltip="Bono de efectos (se suma al tirar)">+{{bonos.resolucion}}</span>{{/if}}
+          <input type="number" name="system.resolucion.value" value="{{system.resolucion.value}}">
+          <span class="pdr-min" data-tooltip="Mínimo (santuarios)">mín. <input type="number" name="system.resolucion.min" value="{{system.resolucion.min}}"></span>
+        </li>
+        <li class="pdr-rasgo">
+          <a class="pdr-rasgo-nombre" data-action="tirar" data-clave="fe"><i class="fa-solid fa-cross"></i> Fe</a>
+          {{#if bonos.fe}}<span class="pdr-bono" data-tooltip="Bono de efectos (se suma al tirar)">+{{bonos.fe}}</span>{{/if}}
+          <input type="number" name="system.fe.value" value="{{system.fe.value}}">
+          <span class="pdr-min" data-tooltip="Mínimo (santuarios)">mín. <input type="number" name="system.fe.min" value="{{system.fe.min}}"></span>
+        </li>
+      </ol>
+      <a class="pdr-boton" data-action="invocar"><i class="fa-solid fa-feather-pointed"></i> Invocar un ángel</a>
+    </div>
+  </div>
+
+  <h2 class="pdr-titulo">Habilidades
+    {{#if editable}}<a class="pdr-mas" data-action="crearItem" data-tipo="habilidad" data-tooltip="Añadir habilidad"><i class="fa-solid fa-plus"></i></a>{{/if}}
+  </h2>
+  <ol class="pdr-lista">
+    <li class="pdr-lista-cab"><span class="grande">Habilidad</span><span>Nivel</span><span>Bono</span><span class="ctrl"></span></li>
+    {{#each items.habilidades}}
+    <li class="pdr-lista-fila draggable {{#if enAprendizaje}}pdr-aprendiendo{{/if}}" data-item-id="{{item.id}}">
+      {{#if enAprendizaje}}<span class="grande"><img src="{{item.img}}"> {{item.name}} <small class="pdr-progreso-hab">{{progreso}}</small></span>
+      {{else}}<a class="grande pdr-tirable" data-action="usarItem" data-tooltip="Tirar atributo + {{item.name}}"><img src="{{item.img}}"> {{item.name}}{{#if item.system.docta}} <em>(D)</em>{{/if}}{{#if progreso}} <small class="pdr-progreso-hab">{{progreso}}</small>{{/if}}</a>{{/if}}
+      <span>{{nivelTxt}}</span>
+      <span>+{{bono}}</span>
+      <span class="ctrl">
+        <a data-action="mostrarItem" data-tooltip="Mostrar en el chat"><i class="fa-solid fa-comment"></i></a>
+        <a data-action="editarItem" data-tooltip="Editar"><i class="fa-solid fa-pen"></i></a>
+        {{#if ../editable}}<a data-action="borrarItem" data-tooltip="Borrar"><i class="fa-solid fa-trash"></i></a>{{/if}}
+      </span>
+    </li>
+    {{else}}
+    <li class="pdr-vacio">Arrastra habilidades desde el compendio «Habilidades».</li>
+    {{/each}}
+  </ol>
+
+  {{#if items.poderes.length}}
+  <h2 class="pdr-titulo">Poderes (demonios vinculados)</h2>
+  <ol class="pdr-lista">
+    {{#each items.poderes}}
+    <li class="pdr-lista-fila draggable" data-item-id="{{id}}">
+      <a class="grande pdr-tirable" data-action="usarItem"><img src="{{img}}"> {{name}}</a>
+      <span class="ctrl"><a data-action="editarItem"><i class="fa-solid fa-pen"></i></a>{{#if ../editable}}<a data-action="borrarItem"><i class="fa-solid fa-trash"></i></a>{{/if}}</span>
+    </li>
+    {{/each}}
+  </ol>
+  {{/if}}
+</section>

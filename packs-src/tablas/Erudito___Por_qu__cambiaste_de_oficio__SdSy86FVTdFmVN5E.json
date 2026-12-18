@@ -1,0 +1,123 @@
+{
+  "_id": "SdSy86FVTdFmVN5E",
+  "name": "Erudito: ¿Por qué cambiaste de oficio?",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d5",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "8fWhL50AicYHMqB0",
+      "type": "text",
+      "name": "",
+      "description": "Un benefactor secreto pagó tus estudios.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SdSy86FVTdFmVN5E.8fWhL50AicYHMqB0"
+    },
+    {
+      "_id": "4YIs0rHcnJPVjb6z",
+      "type": "text",
+      "name": "",
+      "description": "Fuiste autodidacta.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SdSy86FVTdFmVN5E.4YIs0rHcnJPVjb6z"
+    },
+    {
+      "_id": "D51PwfHar0nlmx9h",
+      "type": "text",
+      "name": "",
+      "description": "El Maestro mismo te iluminó mediante un acto de voluntad divina.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SdSy86FVTdFmVN5E.D51PwfHar0nlmx9h"
+    },
+    {
+      "_id": "OHnDoAU1eY7tQh6c",
+      "type": "text",
+      "name": "",
+      "description": "Fuiste aprendiz de un maestro erudito como forma de saldar una deuda.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SdSy86FVTdFmVN5E.OHnDoAU1eY7tQh6c"
+    },
+    {
+      "_id": "Ol6H3NXTE0zJ9dSV",
+      "type": "text",
+      "name": "",
+      "description": "En la lotería de un gremio de sabios salió tu ficha de entre una pila de aspirantes.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SdSy86FVTdFmVN5E.Ol6H3NXTE0zJ9dSV"
+    }
+  ],
+  "folder": "yt83RetOKxsdqezw",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!SdSy86FVTdFmVN5E"
+}

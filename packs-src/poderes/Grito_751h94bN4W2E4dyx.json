@@ -1,0 +1,48 @@
+{
+  "_id": "751h94bN4W2E4dyx",
+  "name": "Grito",
+  "type": "poder",
+  "img": "icons/svg/fire.svg",
+  "system": {
+    "tirada": "",
+    "modo": "",
+    "herida": "",
+    "ignoraPA": 0,
+    "paExtra": 0,
+    "porNivel": "",
+    "extraImpar": "",
+    "objetivos": "todos los que estén adyacentes y a tiro de piedra",
+    "sangrado": 0,
+    "heridaGolpe": "",
+    "heridaGolpeColumna": "",
+    "danoExtra": "",
+    "danoExtraTexto": "",
+    "tiradaLibre": "",
+    "tiradaLibreTexto": "",
+    "dano": "1d10",
+    "salvacion": {
+      "clave": "miedo",
+      "dano": "mitad",
+      "perdidaClave": "",
+      "perdida": "",
+      "pesar": "1d5",
+      "herida": "",
+      "heridaColumna": "",
+      "texto": ""
+    },
+    "descripcion": "<p>Un horrible grito fuerza una salvación de Miedo a todos los que estén adyacentes y a tiro de piedra. 1d10 de daño (la mitad si pasas la salvación) y +1d5 de Pesar.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!751h94bN4W2E4dyx"
+}

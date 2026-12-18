@@ -1,0 +1,47 @@
+{
+  "_id": "6lXaXdDvtpSZ1cNN",
+  "name": "Huesos rotos",
+  "type": "afliccion",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "tipo": "estado",
+    "gravedad": "",
+    "efecto": "Un ensalmador tiene que colocar el hueso y mantenerlo bien con vendajes apretados o una escayola.  Curarse lleva 1d5+4 semanas y las actividades que empleen la extremidad rota tienen (D) al menos hast",
+    "duracion": "",
+    "activa": true,
+    "desventajas": [],
+    "criticosAPifias": false,
+    "desesperacionConD": false,
+    "descripcion": "<ul><li>Un ensalmador tiene que colocar el hueso y mantenerlo bien con vendajes apretados o una escayola.</li><li>Curarse lleva 1d5+4 semanas y las actividades que empleen la extremidad rota tienen (D) al menos hasta la mitad de la recuperación.</li></ul>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "spTqj5WpGRhsd7MS",
+  "sort": 6,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!6lXaXdDvtpSZ1cNN"
+}

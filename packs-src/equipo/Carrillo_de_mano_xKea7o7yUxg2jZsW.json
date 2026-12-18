@@ -1,0 +1,45 @@
+{
+  "_id": "xKea7o7yUxg2jZsW",
+  "name": "Carrillo de mano",
+  "type": "equipo",
+  "img": "icons/svg/pawprint.svg",
+  "system": {
+    "categoria": "animal",
+    "cantidad": 1,
+    "coste": "35",
+    "efecto": "",
+    "caracteristica": "",
+    "origen": "basico",
+    "descripcion": "<p><strong>Coste:</strong> 35</p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!xKea7o7yUxg2jZsW"
+}

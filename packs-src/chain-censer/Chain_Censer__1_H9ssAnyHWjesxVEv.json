@@ -1,0 +1,187 @@
+{
+  "_id": "H9ssAnyHWjesxVEv",
+  "name": "Chain Censer #1",
+  "pages": [
+    {
+      "_id": "W0B2c1gkH8QtG4r8",
+      "name": "Iniciado de los Secretos",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><p>Los escuderos que muestran una resistencia natural a las fuerzas demoníacas son iniciados en una rama secreta de la Orden de Relyeard. Reciben lecciones esotéricas además del entrenamiento físico habitual. Esta educación sancionada por la Iglesia les enseña a vincular y aprovechar poderes mágicos que normalmente solo poseen los Servidores del Infierno. Los iniciados pueden usar estos poderes para combatir a los demonios, en lugar de para fines malvados o caóticos. Obviamente, estos estudiantes permanecen bajo la atenta mirada de la Iglesia y sus órdenes militantes por si algún iniciado se adentra demasiado en las Artes y pierde el control.</p><ul><li>+10 a Combate</li><li>+10 a Cuerpo</li><li>+20 a Cordura</li><li>+10 a Resolución</li></ul><p><strong>Habilidades iniciales:</strong> Entrenamiento con armas o Tiro con arco, Religión*</p><p><strong>Habilidades extra:</strong> 2 habilidades más de nivel aprendiz</p><p><strong>Monedas iniciales:</strong> 1d10 x 10</p><p><em>*A diferencia de la clase Clérigo, los iniciados no obtienen la habilidad Leer y escribir junto con Religión. Dependen de la memorización de la palabra sagrada. Si se desea Leer y escribir, debe seleccionarse.</em></p><table><thead><tr><th>1d5</th><th>¿Por qué son así?</th></tr></thead><tbody><tr><td>1</td><td>Interactuó con un demonio de niño.</td></tr><tr><td>2</td><td>Lo introdujo en los ritos un familiar.</td></tr><tr><td>3</td><td>Leyó un Libro de los Secretos.</td></tr><tr><td>4</td><td>Resolvió un misterioso acertijo y desbloqueó su mente.</td></tr><tr><td>5</td><td>Lo acosó el fantasma de un mago.</td></tr></tbody></table><h2>Cómo usan los iniciados a los demonios</h2>\n<p><strong>Posesión:</strong> Un iniciado invita a un demonio de su elección a poseerlo. Los demonios son cautelosos y a menudo sospechan de estas trampas. Si el demonio supera una tirada de Instinto, evitará al iniciado.</p>\n<p><strong>Resistencia:</strong> Hasta que el iniciado reciba un tatuaje de vinculación (Sigilo de vínculo), debe hacer salvaciones de Cuerpo al amanecer y al anochecer. Si falla, su Cordura se reduce en 1d5 y su Resolución en 1. Si la Cordura llega a 0, el poseído deberá someterse a un exorcismo e ingresar en una abadía para convalecer. Si la Resolución llega a 0, el iniciado pierde la voluntad de seguir de aventuras y se retira.</p>\n<p><strong>Tatuaje de vinculación:</strong> Una vez que el tatuaje de vinculación se coloca sobre el lugar de la posesión, ya no son necesarias las salvaciones de Cuerpo y el demonio queda vinculado.</p>\n<p><strong>Invocación:</strong> Con una salvación de Cordura exitosa, el iniciado puede desatar un poder escogido de un demonio vinculado. Lo invocará según el nivel del demonio, aplicando cualquier mejora descrita en el bestiario. Los iniciados no pueden acceder a poderes como Invulnerabilidad, Posesión o Vil cacofonía. Algunos de los poderes de dominación de un Krowne, como Borrar, Marioneta y Reescribir, se consideran sumamente malignos y no los usarían los mortales en la sociedad educada, y mucho menos bajo la mirada de la Iglesia.</p>\n<ul><li>Con un <strong>éxito crítico</strong>, el poder desatado se duplica.</li>\n<li>Con un <strong>fallo</strong> en la salvación de Cordura, el intento de invocación fracasa y se gana Pesar por la tirada fallida, como es habitual.</li>\n<li>Con un <strong>fallo crítico</strong> en la salvación de Cordura, consulta la tabla «Salvaciones de Cordura con fallo crítico».</li></ul>\n<table><thead><tr><th>1d10</th><th>Salvaciones de Cordura con fallo crítico</th></tr></thead><tbody>\n<tr><td>1</td><td>El demonio no responderá hasta que el iniciado consuma carne cruda.</td></tr>\n<tr><td>2</td><td>El demonio no responderá hasta que el iniciado se trague dos huevos crudos.</td></tr>\n<tr><td>3</td><td>El demonio no responderá hasta que el iniciado beba sangre animal.</td></tr>\n<tr><td>4</td><td>El demonio no responderá hasta que el iniciado duerma 8 horas.</td></tr>\n<tr><td>5</td><td>El demonio duerme hasta que el iniciado se corte con una daga (1d5 de daño).</td></tr>\n<tr><td>6</td><td>La invocación se vuelve en su contra y el efecto se aplica al iniciado; tira 1d5 en esta tabla.</td></tr>\n<tr><td>7</td><td>La invocación alcanza a un objetivo al azar a alcance adyacente; tira 1d5 en esta tabla.</td></tr>\n<tr><td>8</td><td>La invocación alcanza a un objetivo al azar a tiro de piedra; tira 1d5 en esta tabla.</td></tr>\n<tr><td>9</td><td>El demonio araña desde dentro (1d5+5 de daño). Hay que arreglar el tatuaje de vinculación o se aplica automáticamente el resultado 10 en el siguiente fallo con el mismo demonio.</td></tr>\n<tr><td>10</td><td>El demonio sale explotando del cuerpo del iniciado y le causa 1 Herida al escapar.</td></tr>\n</tbody></table></div>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!H9ssAnyHWjesxVEv.W0B2c1gkH8QtG4r8"
+    },
+    {
+      "_id": "xmZ4jUThechGP30C",
+      "name": "Juglares",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><p>Mucha gente puede ser entretenida, pero hay algunos que destacan muy por encima y se convierten de verdad en juglares. Hay muchas formas distintas de cautivar y asombrar al pueblo llano. Algunos cantan, otros tocan instrumentos, algunos realizan asombrosas proezas acrobáticas o ágiles juegos de manos, ¡y unos pocos trabajan con animales y los entrenan para actuar!</p><p>Se presentan a continuación ocho subclases de juglar distintas. Como a menudo viajan juntos en compañías mixtas, un jugador podría trabajar con su Maestresala para crear un juglar con formación cruzada usando la mitad de los atributos y salvaciones de dos clases distintas.</p><table><thead><tr><th>1d10</th><th>¿Por qué cambiaste de oficio?</th></tr></thead><tbody><tr><td>1</td><td>Siempre ansiaste tener público.</td></tr><tr><td>2</td><td>Llevas huyendo desde la infancia. Sigues huyendo. ¿Por qué?</td></tr><tr><td>3</td><td>Naciste en una familia de artistas.</td></tr><tr><td>4</td><td>Es literalmente lo único que se te da bien.</td></tr><tr><td>5</td><td>Estás casi seguro de que la compañía te secuestró.</td></tr><tr><td>6</td><td>Es la mejor forma de que un espía se mueva de un sitio a otro.</td></tr><tr><td>7</td><td>Simplemente se te da muy bien.</td></tr><tr><td>8</td><td>Te prometieron a la Iglesia, pero huiste.</td></tr><tr><td>9</td><td>Necesitas saldar una deuda.</td></tr><tr><td>10</td><td>Eras un luchador bastante bueno hasta que te lesionaste.</td></tr></tbody></table><h2>Actor</h2><p>Diestros en memorizar, declamar, ser cualquiera menos ellos mismos y hacer que el público crea que son quienes fingen ser. Nobles duques, demonios aterradores, villanos despreciables y simples inocentes apenas arañan la superficie del repertorio de un actor.</p><ul><li>+25 a Presencia</li><li>+15 a Cordura</li><li>+10 a Resolución</li></ul><p><strong>Habilidades iniciales:</strong> Arte (actuación), Artesanía (sastrería)</p><p><strong>Habilidades extra:</strong> 2 habilidades más de nivel aprendiz a su elección</p><p><strong>Monedas iniciales:</strong> 1d5 x 10</p><h2>Entrenador de animales</h2><p>Algunas personas conectan mejor con los animales. Los entrenadores de animales lo llevan al extremo: son capaces de enseñar a los animales proezas asombrosas, trucos ¡y mucho más!</p><ul><li>+5 a Fuerza</li><li>+15 a Combate</li><li>+10 a Cuerpo</li><li>+10 a Miedo</li><li>+1 Herida</li></ul><p><strong>Habilidades iniciales:</strong> Manejar animales, Artesanía (adiestramiento de animales)</p><p><strong>Habilidades extra:</strong> 2 habilidades más de nivel aprendiz a su elección</p><p><strong>Monedas iniciales:</strong> 1d5 x 10</p><h2>Bufón</h2><p>Muchos son astutos y tienen gran ingenio, pero ninguno como el bufón. A menudo forman parte de una corte real y muchos incluso tienen el oído y el favor de la nobleza local.</p><ul><li>+10 a Agilidad</li><li>+15 a Intelecto</li><li>+10 a Presencia</li><li>+10 a Cordura</li><li>+5 a Resolución</li></ul><p><strong>Habilidades iniciales:</strong> Cortesía, Arte (bufonería)</p><p><strong>Habilidades extra:</strong> 2 habilidades más de nivel aprendiz a su elección</p><p><strong>Monedas iniciales:</strong> 1d5 x 10</p><h2>Malabarista</h2><p>Ágiles y muy practicados en el arte de lanzar objetos y atraparlos. No importa si son pelotas, fruta o incluso cuchillos: los malabaristas pueden aplicar este talento a muchos aspectos distintos de la vida.</p><ul><li>+20 a Agilidad</li><li>+10 a Combate</li><li>+10 a Presencia</li><li>+10 a Miedo</li></ul><p><strong>Habilidades iniciales:</strong> Arte (malabares)*</p><p><strong>Habilidades extra:</strong> 3 habilidades más de nivel aprendiz a su elección</p><p><strong>Monedas iniciales:</strong> 1d5 x 10</p><p><em>*Puede sumar esta habilidad a la tirada de Combate si lanza objetos.</em></p><h2>Prestidigitador</h2><p>Maestros del engaño y los juegos de manos, los prestidigitadores usan la distracción para confundir y deleitar al público. Algunos también son diestros en la contorsión y en escapar de ataduras.</p><ul><li>+10 a Agilidad</li><li>+10 a Intelecto</li><li>+15 a Presencia</li><li>+5 a Cuerpo</li><li>+10 a Cordura</li></ul><p><strong>Habilidades iniciales:</strong> Artesanía (prestidigitación)</p><p><strong>Habilidades extra:</strong> 3 habilidades más de nivel aprendiz a su elección</p><p><strong>Monedas iniciales:</strong> 1d10 x 10</p><h2>Músico</h2><p>Los músicos saben tocar instrumentos o cantar y son grandes intérpretes. Son capaces de evocar una amplia gama de sentimientos en su público. A menudo los principiantes saben tocar bien un instrumento, pero aprenden más a medida que crecen en su profesión.</p><ul><li>+10 a Agilidad</li><li>+20 a Presencia</li><li>+10 a Miedo</li><li>+10 a Resolución</li></ul><p><strong>Habilidades iniciales:</strong> Arte (cantar) o Arte (instrumento)</p><p><strong>Habilidades extra:</strong> 3 habilidades más de nivel aprendiz a su elección. Otros instrumentos ocuparán otra casilla.</p><p><strong>Monedas iniciales:</strong> 1d10 x 10</p><h2>Titiritero</h2><p>Diestros en la fabricación y presentación de títeres, los titiriteros han memorizado muchas piezas absurdas, humorísticas y a veces incluso morales.</p><ul><li>+10 a Fuerza</li><li>+10 a Agilidad</li><li>+10 a Presencia</li><li>+10 a Miedo</li><li>+10 a Cordura</li></ul><p><strong>Habilidades iniciales:</strong> Arte (títeres), Manitas</p><p><strong>Habilidades extra:</strong> 2 habilidades más de nivel aprendiz a su elección</p><p><strong>Monedas iniciales:</strong> 1d5 x 10</p><h2>Acróbata</h2><p>Acrobacias, volteretas y a veces proezas que desafían a la muerte: los acróbatas han convertido sus cuerpos en herramientas de entretenimiento.</p><ul><li>+10 a Fuerza</li><li>+15 a Agilidad</li><li>+5 a Combate</li><li>+10 a Cuerpo</li><li>+10 a Miedo</li></ul><p><strong>Habilidades iniciales:</strong> Arte (acrobacias)</p><p><strong>Habilidades extra:</strong> 3 habilidades más de nivel aprendiz a su elección</p><p><strong>Monedas iniciales:</strong> 1d5 x 10</p></div>"
+      },
+      "sort": 2000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!H9ssAnyHWjesxVEv.xmZ4jUThechGP30C"
+    },
+    {
+      "_id": "Iso4sCWdwvfMjYBG",
+      "name": "Kits",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><h3>Kits: Iniciado de los Secretos</h3><table><thead><tr><th>1d5</th><th>Kit</th></tr></thead><tbody><tr><td>1</td><td>Espada (1d10), armadura acolchada (PA 2), bálsamo dulce (2), vale de tatuaje (300 monedas)</td></tr><tr><td>2</td><td>Daga (1d5), cuero (PA 3), raíz de coágulo (3), raciones (2), agua bendita (1)</td></tr><tr><td>3</td><td>Hacha de batalla (1d10), sobreveste (PA 1), armadura acolchada (PA 2), incienso de resina de savia áspera (2)</td></tr><tr><td>4</td><td>Espada (1d10), túnica negra (PA 1), armadura acolchada (PA 2), turíbulo, incienso purificador (2)</td></tr><tr><td>5</td><td>Espada (1d10), sobreveste (PA 1), armadura acolchada (PA 2), incienso de susurros de tumba (1), incensario</td></tr></tbody></table><h3>Kits: Entrenador de animales</h3><table><thead><tr><th>1d5</th><th>Kit</th></tr></thead><tbody><tr><td>1</td><td>Látigo (1d5), cuero (PA 3), golosinas (5), collar y correa, perro (pequeño), saco</td></tr><tr><td>2</td><td>Garrote (1d5), cuero (PA 3), trampa de lazo (2), herramientas de oficio, halcón, raciones (4)</td></tr><tr><td>3</td><td>Daga (1d5), cuero (PA 3), golosinas (3), flauta de pan, ratas (3), abrojos, mochila</td></tr><tr><td>4</td><td>Bastón (1d5), cuero (PA 3), carne curada (3), felino (pequeño), plumas</td></tr><tr><td>5</td><td>Cayado (1d5), cuero (PA 3), saco de grano (2), cuerda (15 m), poni, odre</td></tr></tbody></table><h3>Kits: Actor, Prestidigitador y Titiritero</h3><table><thead><tr><th>1d5</th><th>Kit</th></tr></thead><tbody><tr><td>1</td><td>Daga (1d5), atuendo llamativo (PA 1), cartas (adivinación), rollo de tela (2), incensario</td></tr><tr><td>2</td><td>Garrote (1d5), túnica (PA 1), ropa de gala (PA 1), herramientas de oficio, raciones (3)</td></tr><tr><td>3</td><td>Espada de atrezo, disfraz (3, PA 1), maquillaje, velas (3), agua bendita, dados</td></tr><tr><td>4</td><td>Honda (1d5), túnica (PA 1), herramientas de oficio, maquillaje, libro de obras de teatro</td></tr><tr><td>5</td><td>Dardos (8, 1d5), ropa (PA 1), libro de trucos, cartas (juego), canicas (25)</td></tr></tbody></table><h3>Kits: Músico</h3><table><thead><tr><th>1d5</th><th>Kit</th></tr></thead><tbody><tr><td>1</td><td>Ropa de calidad (PA 1), capa de viaje (PA 1), zanfona, cuenco de barro</td></tr><tr><td>2</td><td>Ropa tosca (PA 1), laúd, cartas (juego), libro de himnos, frasco de aceite</td></tr><tr><td>3</td><td>Atuendo llamativo (PA 1), flauta y tamboril, cascabeles de tobillo, saco grande, linterna</td></tr><tr><td>4</td><td>Ropa gastada (PA 1), capa manchada (PA 1), caramillo, flauta, tela negra</td></tr><tr><td>5</td><td>Daga (1d5), cuero (PA 1), capa colorida (PA 1), gaita, antorchas (4)</td></tr></tbody></table><h3>Kits: Malabarista, Acróbata y Bufón</h3><table><thead><tr><th>1d5</th><th>Kit</th></tr></thead><tbody><tr><td>1</td><td>Pelotas (6, cuero y corcho), atuendo llamativo (PA 1), cuerda (15 m), yesquero, cascabeles</td></tr><tr><td>2</td><td>Pelotas (5, piedra pulida, 1d5), ropa colorida (PA 1), cuerno, antorchas (2), saco</td></tr><tr><td>3</td><td>Dagas (4, de malabares, 1d5), cuero (PA 3), frasco de aceite (2), gancho de escalada</td></tr><tr><td>4</td><td>Mazas (3, 1d5), ropa manchada (PA 1), tambor (sencillo), pandereta, dados (3)</td></tr><tr><td>5</td><td>Túnica colorida (PA 1), anillas (pequeñas, 5), aros (grandes, 2), pértiga (3 m), flauta</td></tr></tbody></table></div>"
+      },
+      "sort": 3000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!H9ssAnyHWjesxVEv.Iso4sCWdwvfMjYBG"
+    },
+    {
+      "_id": "8s5ZVSYQRG5U6csl",
+      "name": "Música e instrumentos musicales",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><p>Ya sea estridente, relajante, festiva o religiosa, la música es una herramienta poderosa en el repertorio de un juglar. Pon un instrumento en las manos (o en la boca) de alguien diestro en su uso y podría convertirse incluso en un arma. Estas son algunas formas en las que los instrumentos musicales pueden usarse más allá del entretenimiento. Aunque no es mágica por naturaleza, la música a veces puede parecer que tiene efectos mágicos. El Maestresala debería decidir cualquier bonificador o si hace falta una salvación de Instinto para frenar posibles abusos.</p>\n<p>La <strong>característica</strong> es un descriptor básico del sonido que produce un instrumento y que ayudará o dificultará a los músicos en sus intentos de realizar las acciones siguientes. Es muy difícil tocar una canción relajante cuando el instrumento es estridente, e imposible oír señales en el campo de batalla con un instrumento melódico más suave.</p>\n<p><strong>Calmar:</strong> Con la canción adecuada y un instrumento relajante, algunas criaturas pueden apaciguarse lo suficiente como para dejar de ser un peligro. Tirada con éxito y por debajo de 41 para calmar.</p>\n<p><strong>Cautivar:</strong> A veces una melodía puede distraer a un oponente lo suficiente como para que se detenga y se centre en la música. Tirada con éxito y por debajo de 31 para cautivar.</p>\n<p><strong>Inspirar:</strong> Una canción o un poema heroico prepara a los guerreros para la batalla, fortalece el espinazo del mercader y el erudito más tímidos, recuerda a un miembro del clero su gran fe y reconforta al campesino cansado. Una tirada con éxito otorga (V) en 1d5 tiradas durante la hora siguiente.</p>\n<p><strong>Marcha:</strong> Salvo que te persigan, nada pone los pies en movimiento como un tamborileo rítmico o un pitido entrecortado. Una tirada con éxito otorga (V) en las salvaciones de Cuerpo durante el viaje.</p>\n<p><strong>Marcial:</strong> Señales predeterminadas tocadas con instrumentos estridentes pueden comunicar instrucciones básicas durante una escaramuza. Normalmente atacar, retirarse, avanzar, hacer una pinza, etc. Una tirada con éxito permite la comunicación.</p>\n<p><strong>Sobresaltar:</strong> Los instrumentos estridentes tienen la posibilidad de sorprender al enemigo y hacerse con la iniciativa. Con una tirada con éxito, el oponente pierde su primer turno.</p>\n<p><em>Nota de traducción: «Loud» se traduce como «fuerte» en la tabla de instrumentos (estridente), «Droning» como «zumbón», «Melodic» como «melódico», «Soothing» como «relajante» y «Rhythmic» como «rítmico».</em></p>\n<h3>Instrumentos</h3><table><thead><tr><th>Instrumento</th><th>Coste</th><th>Característica</th></tr></thead><tbody><tr><td>Gaita</td><td>50-150</td><td>Zumbón, fuerte</td></tr><tr><td>Tambor (grande)</td><td>20-80</td><td>Fuerte, rítmico</td></tr><tr><td>Fídula</td><td>150</td><td>Zumbón, melódico, relajante</td></tr><tr><td>Flauta</td><td>2-30</td><td>Melódico, relajante</td></tr><tr><td>Cuerno</td><td>10-110</td><td>Fuerte</td></tr><tr><td>Zanfona</td><td>75-250</td><td>Zumbón, melódico</td></tr><tr><td>Laúd</td><td>40-200</td><td>Melódico, relajante</td></tr><tr><td>Lira</td><td>100-500</td><td>Melódico, relajante</td></tr><tr><td>Flauta de pan</td><td>15-125</td><td>Melódico, relajante</td></tr><tr><td>Flauta y tamboril</td><td>20-100</td><td>Melódico, rítmico</td></tr><tr><td>Caramillo</td><td>25-200</td><td>Zumbón, melódico, fuerte</td></tr><tr><td>Pandereta/cascabeles/sonajero</td><td>5-30</td><td>Rítmico</td></tr></tbody></table></div>"
+      },
+      "sort": 4000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!H9ssAnyHWjesxVEv.8s5ZVSYQRG5U6csl"
+    },
+    {
+      "_id": "2GLNZ4NTdqjVVx5D",
+      "name": "Objetos, instrumentos, animales y equipo",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><h3>Objetos que usan los iniciados</h3><table><thead><tr><th>Objeto</th><th>Coste</th><th>Descripción</th></tr></thead><tbody><tr><td>Bálsamo dulce</td><td>50</td><td>La tirada de Instinto de un demonio se hace con (D) a tiro de arco cuando huele este incienso penetrante.</td></tr><tr><td>Vapores de placidez</td><td>80</td><td>(V) en las salvaciones de Cuerpo al domar a un demonio mientras se inhala el humo. Las tiradas de Intelecto se hacen con (D) durante 1 día acumulativo por cada quema.</td></tr><tr><td>Raíz de coágulo*</td><td>75</td><td>Salvaciones de Cordura con (V) al «invocar» durante las siguientes 1d10+5 horas. Tiñe de rojo oscuro dientes, lengua y labios. *Puede causar miedo o una reacción negativa entre la población supersticiosa.</td></tr><tr><td>Palabras de poder</td><td>250</td><td>Tatuaje que permite al iniciado invocar como si fuera un nivel superior.</td></tr></tbody></table><p><em>*Puede causar miedo o una reacción negativa entre la población supersticiosa.</em></p><h3>Objetos de juglar</h3><table><thead><tr><th>Objeto</th><th>Coste</th></tr></thead><tbody><tr><td>Pelotas de cuero y corcho (3)</td><td>5</td></tr><tr><td>Pelotas de piedra pulida (3), 1d5 de daño</td><td>15</td></tr><tr><td>Cartas (adivinación)</td><td>25</td></tr><tr><td>Cartas (juego)</td><td>5</td></tr><tr><td>Disfraz</td><td>5-250</td></tr><tr><td>Dados</td><td>2-30</td></tr><tr><td>Títere (fieltro con palo)</td><td>2-5</td></tr><tr><td>Títere (marioneta)</td><td>25-180</td></tr><tr><td>Herramientas de oficio (actor)</td><td>25</td></tr><tr><td>Herramientas de oficio (entrenador de animales)</td><td>45</td></tr><tr><td>Herramientas de oficio (bufón)</td><td>15</td></tr><tr><td>Herramientas de oficio (prestidigitador)</td><td>30</td></tr><tr><td>Herramientas de oficio (titiritero)</td><td>20-200</td></tr><tr><td>Daga (malabares)</td><td>12</td></tr></tbody></table><h3>Animales</h3><table><thead><tr><th>Animal</th><th>Coste</th></tr></thead><tbody><tr><td>Oso</td><td>850</td></tr><tr><td>Felino (grande)</td><td>750</td></tr><tr><td>Felino (pequeño)</td><td>55</td></tr><tr><td>Perro (pequeño)</td><td>70</td></tr><tr><td>Halcón</td><td>85</td></tr><tr><td>Hurón</td><td>35</td></tr><tr><td>Lagarto (mediano)</td><td>75</td></tr><tr><td>Mono</td><td>125</td></tr><tr><td>Loro</td><td>95</td></tr><tr><td>Poni</td><td>85</td></tr><tr><td>Ratas (1d5)</td><td>5</td></tr><tr><td>Cuervo</td><td>25</td></tr><tr><td>Serpiente (mediana)</td><td>20</td></tr><tr><td>Ardilla</td><td>10</td></tr></tbody></table></div>"
+      },
+      "sort": 5000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!H9ssAnyHWjesxVEv.2GLNZ4NTdqjVVx5D"
+    },
+    {
+      "_id": "4vRu5TdDYwSzYIJB",
+      "name": "Juramentados del Vicio y sus bandas",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><p><em>Caballeros vencidos por la tentación. Bandidos que se revuelcan en el libertinaje. Mercenarios que han vendido su alma además de su espada… Estos hombres y mujeres de armas han sucumbido a su vicio y han jurado sus vidas y almas al servicio de su pecado.</em></p>\n<p>Los diez juramentados del vicio (Tahalí Azul, Candallero, Flat Jack/Jane, Necio Dorado, Pushermun, Saffright, Aguafiestas, Bruja del Trueque, Templario de las Borlas y Voz del Vacío) están en el compendio «Bestiario», carpeta «Juramentados del Vicio», con sus descripciones completas.</p>\n<h2>Bandas de juramentados</h2>\n<p>A menudo, los encuentros con juramentados funcionan mejor con una pequeña banda de bandidos combativos o soldados infernales. Aunque muchos de ellos entrarán en combate, algunos juramentados tienden a funcionar más como acertijos o como dispensadores de efectos sobre los personajes.</p>\n<p>Usa las tablas siguientes para formar una banda de compañeros de viaje apropiada para cualquier juramentado que se encuentre. Tira 2d10 en la primera tabla para ver qué compañeros cabalgan con el juramentado. La segunda tabla cubre los elementos (máscaras, yelmos, estandartes) y las partes híbridas de los soldados infernales.</p>\n<p>A veces los juramentados estarán establecidos en un lugar o un negocio y sus bandas aparecerán como guardias u otras personas de aspecto normal. Por ejemplo, el Aguafiestas puede estar atendido por camareros en una taberna.</p>\n<p>Las estadísticas de los enemigos de la tabla siguiente están en el compendio «Bestiario».</p>\n<table><thead><tr><th>1d10 \\ 1d10</th><th>1-4</th><th>5-7</th><th>8-9</th><th>10</th></tr></thead><tbody>\n<tr><td>1-3</td><td>2 bandidos con cuero</td><td>4 bandidos con cuero</td><td>5 bandidos con malla</td><td>8 bandidos con malla</td></tr>\n<tr><td>4-5</td><td>4 campesinos con cuero</td><td>3 bárbaros con cuero</td><td>4 soldados con malla</td><td>2 asesinos con cuero, 3 caballeros con placas</td></tr>\n<tr><td>6-7</td><td>2 zombis</td><td>4 zombis</td><td>5 esqueletos</td><td>5 necrófagos</td></tr>\n<tr><td>8-9</td><td>2 mosquitos infernales</td><td>3 infantes infernales</td><td>5 bestias infernales</td><td>5 agresores infernales</td></tr>\n<tr><td>10</td><td>1 perro salvaje poseído con 2 mejoras</td><td>2 lobos poseídos con 3 mejoras</td><td>1 jabalí poseído con 2 mejoras</td><td>1 oso poseído con 2 mejoras</td></tr>\n</tbody></table>\n<table><thead><tr><th>Juramentado</th><th>Elementos</th><th>Armas</th></tr></thead><tbody>\n<tr><td>Tahalí Azul</td><td>Cabra/oveja</td><td>Látigos/garrotes</td></tr>\n<tr><td>Candallero</td><td>Serpiente/lagarto</td><td>Hachas de batalla/frascos de aceite</td></tr>\n<tr><td>Flat Jack/Jane</td><td>Insecto/gusano</td><td>Dagas oxidadas</td></tr>\n<tr><td>Necio Dorado</td><td>Cangrejo/pez</td><td>Espadas con tinte dorado</td></tr>\n<tr><td>Pushermun</td><td>Rata/sapo</td><td>Dardos/dagas</td></tr>\n<tr><td>Saffright</td><td>Murciélago/caracol</td><td>Ballestas/bastones</td></tr>\n<tr><td>Aguafiestas</td><td>Cerdo/oso</td><td>Mazas/guadañas de guerra</td></tr>\n<tr><td>Bruja del Trueque</td><td>Pulpo/pavo real</td><td>Armas de asta</td></tr>\n<tr><td>Templario de las Borlas</td><td>Águila/loro</td><td>Espadas/arcos</td></tr>\n<tr><td>Voz del Vacío</td><td>Burro/alce</td><td>Látigo/dagas</td></tr>\n</tbody></table>\n<h3>Nombres de la traducción</h3>\n<p>Blue Baldric = Tahalí Azul · Candallero = Candallero · Flat Jack/Jane = Flat Jack/Jane · Fool Golden = Necio Dorado · Pushermun = Pushermun · Saffright = Saffright · Spoilsport = Aguafiestas · Switch Witch = Bruja del Trueque · Tassel Templar = Templario de las Borlas · Voidspeaker = Voz del Vacío · Doomseer = Agorero · Forgotten Imperial = Soberano Olvidado · The Hungered = El Famélico · Skull Crab = Cangrejo Calavera · Infernal Choir = Coro Infernal · Milk Mother = Madre de Leche · The Lowed = los Mugientes · Initiate of Secrets = Iniciado de los Secretos · Entertainer = Juglar · Magician = Prestidigitador · Tumbler = Acróbata · Fool = Bufón · Puppeteer = Titiritero · Oathsworn of Vice = Juramentados del Vicio.</p>\n</div>"
+      },
+      "sort": 6000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!H9ssAnyHWjesxVEv.4vRu5TdDYwSzYIJB"
+    },
+    {
+      "_id": "gfiX5h5McVV5i8kv",
+      "name": "Extractos del bestiario de la Ruina",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><p>Chain Censer #1 reproduce extractos del bestiario del básico (osos, jabalíes, perros salvajes, lobos, gente, soldados infernales y muertos vivientes) para las bandas de los juramentados. Esas criaturas ya están en el compendio «Bestiario» con su texto del básico en castellano.</p><h3>Mejoras de animal poseído (versión de Chain Censer, 1d5)</h3><table><thead><tr><th>1d5</th><th>Mejora</th><th>Efecto</th></tr></thead><tbody><tr><td>1</td><td>Blindado</td><td>Excrecencias óseas adicionales: +1d5 PA.</td></tr><tr><td>2</td><td>Agrandado</td><td>Mayor de lo normal: +1d5 Heridas.</td></tr><tr><td>3</td><td>Musculoso</td><td>Hinchado por exceso de musculatura: +1d10×3 a Combate.</td></tr><tr><td>4</td><td>Espinas</td><td>Cubierto de espinas y pinchos: +2d5 de daño a los atacantes que golpeen con éxito al animal poseído.</td></tr><tr><td>5</td><td>Dientes</td><td>Cola huesuda como un látigo: ataque extra de 1d10. Quienes reciban el golpe deben hacer una tirada de Agilidad o caen derribados durante 1 asalto.</td></tr></tbody></table><p><em>Nota de traducción: en el original, la fila 5 se llama «Teeth» (dientes) pero describe la cola huesuda; se respeta tal cual.</em></p></div>"
+      },
+      "sort": 7000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!H9ssAnyHWjesxVEv.gfiX5h5McVV5i8kv"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "categories": [],
+  "_key": "!journal!H9ssAnyHWjesxVEv"
+}

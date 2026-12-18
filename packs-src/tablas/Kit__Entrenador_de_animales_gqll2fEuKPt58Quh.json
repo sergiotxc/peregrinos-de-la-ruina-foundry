@@ -1,0 +1,123 @@
+{
+  "_id": "gqll2fEuKPt58Quh",
+  "name": "Kit: Entrenador de animales",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d5",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "PTSel1Zvfavls9eO",
+      "type": "text",
+      "name": "",
+      "description": "Látigo (1d5), cuero (PA 3), golosinas (5), collar y correa, perro (pequeño), saco",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!gqll2fEuKPt58Quh.PTSel1Zvfavls9eO"
+    },
+    {
+      "_id": "VdIyQsJwF3qeZnWR",
+      "type": "text",
+      "name": "",
+      "description": "Garrote (1d5), cuero (PA 3), trampa de lazo (2), herramientas de oficio, halcón, raciones (4)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!gqll2fEuKPt58Quh.VdIyQsJwF3qeZnWR"
+    },
+    {
+      "_id": "XysDg1hiDTpFPY6p",
+      "type": "text",
+      "name": "",
+      "description": "Daga (1d5), cuero (PA 3), golosinas (3), flauta de pan, ratas (3), abrojos, mochila",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!gqll2fEuKPt58Quh.XysDg1hiDTpFPY6p"
+    },
+    {
+      "_id": "wGRPykUIq3JOhgJ3",
+      "type": "text",
+      "name": "",
+      "description": "Bastón (1d5), cuero (PA 3), carne curada (3), felino (pequeño), plumas",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!gqll2fEuKPt58Quh.wGRPykUIq3JOhgJ3"
+    },
+    {
+      "_id": "tq7armOTfxA5qehy",
+      "type": "text",
+      "name": "",
+      "description": "Cayado (1d5), cuero (PA 3), saco de grano (2), cuerda (15 m), poni, odre",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!gqll2fEuKPt58Quh.tq7armOTfxA5qehy"
+    }
+  ],
+  "folder": "pdoPGk60OMAUEq2H",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!gqll2fEuKPt58Quh"
+}

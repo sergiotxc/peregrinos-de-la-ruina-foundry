@@ -1,0 +1,223 @@
+{
+  "_id": "t5KVPVremW8w1mUP",
+  "name": "Soberano Olvidado: descriptor",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "hg5TnDwYnVe0ZVZf",
+      "type": "text",
+      "name": "",
+      "description": "el de Sangre de Lobo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!t5KVPVremW8w1mUP.hg5TnDwYnVe0ZVZf"
+    },
+    {
+      "_id": "vPfBuY7t2DwzJYMK",
+      "type": "text",
+      "name": "",
+      "description": "el Cobarde",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!t5KVPVremW8w1mUP.vPfBuY7t2DwzJYMK"
+    },
+    {
+      "_id": "AfhBDINMnS1DBuEb",
+      "type": "text",
+      "name": "",
+      "description": "el Loco",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!t5KVPVremW8w1mUP.AfhBDINMnS1DBuEb"
+    },
+    {
+      "_id": "edGTPeyrB3TduGNs",
+      "type": "text",
+      "name": "",
+      "description": "el Bondadoso",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!t5KVPVremW8w1mUP.edGTPeyrB3TduGNs"
+    },
+    {
+      "_id": "P9lGhaLgXFniDOxL",
+      "type": "text",
+      "name": "",
+      "description": "el Sabio",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!t5KVPVremW8w1mUP.P9lGhaLgXFniDOxL"
+    },
+    {
+      "_id": "NMB3UipYHSbEmiUI",
+      "type": "text",
+      "name": "",
+      "description": "el Justo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!t5KVPVremW8w1mUP.NMB3UipYHSbEmiUI"
+    },
+    {
+      "_id": "5KBmNJNVSi8hzlEw",
+      "type": "text",
+      "name": "",
+      "description": "el Menor",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!t5KVPVremW8w1mUP.5KBmNJNVSi8hzlEw"
+    },
+    {
+      "_id": "rcakMX7jzCzRdieG",
+      "type": "text",
+      "name": "",
+      "description": "el Loco",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!t5KVPVremW8w1mUP.rcakMX7jzCzRdieG"
+    },
+    {
+      "_id": "I9ldRkybF6w0M0pd",
+      "type": "text",
+      "name": "",
+      "description": "el Firme",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!t5KVPVremW8w1mUP.I9ldRkybF6w0M0pd"
+    },
+    {
+      "_id": "VCx8VwRMdP5bdZ7u",
+      "type": "text",
+      "name": "",
+      "description": "el Perdido",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!t5KVPVremW8w1mUP.VCx8VwRMdP5bdZ7u"
+    }
+  ],
+  "folder": "tC09hQ8dJHRS6qGi",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!t5KVPVremW8w1mUP"
+}

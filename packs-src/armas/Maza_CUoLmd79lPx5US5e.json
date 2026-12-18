@@ -1,0 +1,68 @@
+{
+  "_id": "CUoLmd79lPx5US5e",
+  "name": "Maza",
+  "type": "arma",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "modos": [
+      {
+        "nombre": "Golpe",
+        "dano": "1d10",
+        "herida": "contundente",
+        "ignoraPA": 0,
+        "paExtra": 1,
+        "distancia": false,
+        "sangrado": 0,
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        }
+      }
+    ],
+    "alcance": "Adyacente",
+    "coste": "30",
+    "especial": "-1 de PA extra al golpear.",
+    "dosManos": false,
+    "cantidad": 1,
+    "equipada": false,
+    "categoria": "arma",
+    "origen": "basico",
+    "descripcion": "<p>Maza: 1d10 de daño. Tipo de daño: contundente. Especial: -1 de PA a la armadura.</p><p><strong>Daño:</strong> 1d10 · <strong>Alcance:</strong> Adyacente · <strong>Coste:</strong> 30 · <strong>Herida:</strong> contundente</p><p><strong>Especial:</strong> -1 de PA extra al golpear.</p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": "Lm3C3A9Ldi0gg6Ik",
+  "sort": 17,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!CUoLmd79lPx5US5e"
+}

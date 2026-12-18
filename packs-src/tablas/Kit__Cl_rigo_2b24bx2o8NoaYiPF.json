@@ -1,0 +1,123 @@
+{
+  "_id": "2b24bx2o8NoaYiPF",
+  "name": "Kit: Clérigo",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d5",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "SwPt94F4ZIYf5Mhm",
+      "type": "text",
+      "name": "",
+      "description": "Túnica de viaje (PA 1), frasco de agua bendita (1), relicario (simple)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!2b24bx2o8NoaYiPF.SwPt94F4ZIYf5Mhm"
+    },
+    {
+      "_id": "y8j2eDjZGdsgY77Y",
+      "type": "text",
+      "name": "",
+      "description": "Vestimentas (PA 1), libro de destierro, incienso purificador (3)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!2b24bx2o8NoaYiPF.y8j2eDjZGdsgY77Y"
+    },
+    {
+      "_id": "3tIqHaDskaNraaWa",
+      "type": "text",
+      "name": "",
+      "description": "Hábito (PA 1), burro, bastón (1d5), filosueño (1), censura simple",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!2b24bx2o8NoaYiPF.3tIqHaDskaNraaWa"
+    },
+    {
+      "_id": "sNnb29RDZoD5swJf",
+      "type": "text",
+      "name": "",
+      "description": "Vestimentas (PA 1), incensario simple, bastón (1d5), mirrosh (1)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!2b24bx2o8NoaYiPF.sNnb29RDZoD5swJf"
+    },
+    {
+      "_id": "9YZC9hISiLD2EPCi",
+      "type": "text",
+      "name": "",
+      "description": "Túnicas de calidad (PA 1), libro de cánticos, incienso ceremonial (3)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!2b24bx2o8NoaYiPF.9YZC9hISiLD2EPCi"
+    }
+  ],
+  "folder": "pdoPGk60OMAUEq2H",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!2b24bx2o8NoaYiPF"
+}

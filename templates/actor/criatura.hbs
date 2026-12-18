@@ -1,0 +1,62 @@
+<div class="pdr-cuerpo-simple">
+  <header class="pdr-cabecera">
+    <img class="pdr-retrato" src="{{actor.img}}" data-edit="img" data-action="editImage" alt="{{actor.name}}">
+    <div class="pdr-cab-datos">
+      <input class="pdr-nombre" type="text" name="name" value="{{actor.name}}" placeholder="Nombre">
+      <div class="pdr-fila-info">
+        <label>Grupo <input type="text" name="system.grupo" value="{{system.grupo}}"></label>
+        <label class="corto">Nivel demonio <input type="number" name="system.nivelDemonio" value="{{system.nivelDemonio}}" data-tooltip="1 Vasallo … 7 Rey (0 = no aplica)"></label>
+        {{#if nivelPoder}}<span class="pdr-nivel-poder" data-tooltip="Distancia máxima a una boca del Infierno en forma corpórea (puede ignorarla poseyendo humanos)">{{nivelPoder.titulo}} · hasta {{nivelPoder.distancia}} de una boca</span>{{/if}}
+        <a class="pdr-boton peque" data-action="restaurar" data-tooltip="Restaurar Salud, Heridas, PA y EE"><i class="fa-solid fa-rotate"></i> Restaurar</a>
+      </div>
+      <div class="pdr-medidores">
+        <div class="pdr-medidor"><a class="pdr-etq" data-action="tirarCriatura" data-clave="combate"><i class="fa-solid fa-dice-d20"></i> C</a>
+          <div class="pdr-valores"><input type="number" name="system.combate" value="{{system.combate}}"></div></div>
+        <div class="pdr-medidor"><a class="pdr-etq" data-action="tirarCriatura" data-clave="instinto"><i class="fa-solid fa-eye"></i> I</a>
+          <div class="pdr-valores"><input type="number" name="system.instinto" value="{{system.instinto}}"></div></div>
+        <div class="pdr-medidor pdr-pa"><span class="pdr-etq"><i class="fa-solid fa-shield-halved"></i> PA</span>
+          <div class="pdr-valores"><input type="number" name="system.pa.value" value="{{system.pa.value}}"><span class="pdr-sep">/</span><input type="number" name="system.pa.max" value="{{system.pa.max}}"></div></div>
+        <div class="pdr-medidor pdr-heridas"><span class="pdr-etq" data-tooltip="Heridas recibidas / máximas"><i class="fa-solid fa-droplet"></i> Heridas</span>
+          <div class="pdr-valores"><input type="number" name="system.heridas.value" value="{{system.heridas.value}}"><span class="pdr-sep">/</span><input type="number" name="system.heridas.max" value="{{system.heridas.max}}"></div></div>
+        <div class="pdr-medidor pdr-salud"><span class="pdr-etq"><i class="fa-solid fa-heart"></i> Salud</span>
+          <div class="pdr-valores"><input type="number" name="system.salud.value" value="{{system.salud.value}}"><span class="pdr-sep">/</span><input type="number" name="system.salud.max" value="{{system.salud.max}}"></div></div>
+        <div class="pdr-medidor pdr-ee"><span class="pdr-etq" data-tooltip="Éxitos de exorcismo logrados / necesarios"><i class="fa-solid fa-cross"></i> EE</span>
+          <div class="pdr-valores"><a data-action="exorcismo" data-delta="-1"><i class="fa-solid fa-minus"></i></a><input type="number" name="system.ee.value" value="{{system.ee.value}}"><span class="pdr-sep">/</span><input type="number" name="system.ee.max" value="{{system.ee.max}}"><a data-action="exorcismo" data-delta="1"><i class="fa-solid fa-plus"></i></a>{{#if isGM}} <a data-action="ventanaExorcismo" data-tooltip="Dirigir el exorcismo: elementos, ataques de Fe y ataques del demonio"><i class="fa-solid fa-book-bible"></i></a>{{/if}}</div></div>
+      </div>
+      {{#if system.heridasExtra}}<p class="pdr-pista">Además: {{system.heridasExtra}}</p>{{/if}}
+    </div>
+  </header>
+  <div class="pdr-scroll">
+    <h2 class="pdr-titulo">Ataques {{#if editable}}<a class="pdr-mas" data-action="crearItem" data-tipo="ataque"><i class="fa-solid fa-plus"></i></a>{{/if}}</h2>
+    <ol class="pdr-lista">
+      {{#each items.ataques}}
+      <li class="pdr-lista-fila draggable" data-item-id="{{item.id}}">
+        <a class="grande pdr-tirable" data-action="usarItem" data-tooltip="Tirada: {{tiradaTxt}}"><img src="{{item.img}}"> <strong>{{item.name}}</strong> {{danoTxt}}</a>
+        <span class="medio"><small>{{resumen}}</small></span>
+        <span class="ctrl"><a data-action="editarItem"><i class="fa-solid fa-pen"></i></a>{{#if ../editable}}<a data-action="borrarItem"><i class="fa-solid fa-trash"></i></a>{{/if}}</span>
+      </li>
+      {{else}}<li class="pdr-vacio">Sin ataques.</li>{{/each}}
+      {{#each items.armas}}
+      <li class="pdr-lista-fila draggable" data-item-id="{{item.id}}">
+        <span class="grande"><img src="{{item.img}}"> {{item.name}}</span>
+        <span class="medio pdr-modos">{{#each modos}}<a class="pdr-boton peque" data-action="usarItem" data-modo="{{idx}}">{{nombre}}: {{dano}}</a>{{/each}}</span>
+        <span class="ctrl"><a data-action="editarItem"><i class="fa-solid fa-pen"></i></a>{{#if ../editable}}<a data-action="borrarItem"><i class="fa-solid fa-trash"></i></a>{{/if}}</span>
+      </li>
+      {{/each}}
+    </ol>
+    {{#if especiales.length}}<div class="pdr-botonera pdr-especiales">{{#each especiales}}<a class="pdr-boton peque" data-action="especial" data-especial="{{id}}" data-tooltip="{{tip}}"><i class="fa-solid fa-wand-sparkles"></i> {{etiqueta}}</a>{{/each}}</div>{{/if}}
+    <h2 class="pdr-titulo">Poderes y especiales {{#if editable}}<a class="pdr-mas" data-action="crearItem" data-tipo="poder"><i class="fa-solid fa-plus"></i></a>{{/if}}</h2>
+    <ol class="pdr-lista pdr-poderes">
+      {{#each items.poderes}}
+      <li class="pdr-lista-fila draggable" data-item-id="{{item.id}}">
+        {{#if tirable}}<a class="grande pdr-tirable" data-action="usarItem" data-tooltip="Usar{{#if tiradaTxt}} (tira {{tiradaTxt}}){{/if}}"><img src="{{item.img}}"> <strong>{{item.name}}</strong> <i class="fa-solid fa-dice-d20"></i></a>
+        <span class="medio"><small>{{resumen}}</small></span>
+        {{else}}<a class="grande pdr-tirable" data-action="mostrarItem" data-tooltip="Mostrar en el chat"><img src="{{item.img}}"> <strong>{{item.name}}</strong></a>{{/if}}
+        <span class="ctrl"><a data-action="mostrarItem" data-tooltip="Mostrar en el chat"><i class="fa-solid fa-comment"></i></a><a data-action="editarItem"><i class="fa-solid fa-pen"></i></a>{{#if ../editable}}<a data-action="borrarItem"><i class="fa-solid fa-trash"></i></a>{{/if}}</span>
+      </li>
+      {{else}}<li class="pdr-vacio">Sin poderes especiales.</li>{{/each}}
+    </ol>
+    <h2 class="pdr-titulo">Descripción</h2>
+    {{formInput fields.descripcion name="system.descripcion" value=system.descripcion enriched=descripcionHTML toggled=true}}
+  </div>
+</div>

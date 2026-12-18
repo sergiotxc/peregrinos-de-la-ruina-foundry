@@ -1,0 +1,26 @@
+{
+  "_id": "cgl1scwHltH80MB2",
+  "name": "Tasar",
+  "type": "habilidad",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "nivel": "oficial",
+    "docta": false,
+    "segmentos": 0,
+    "origen": "basico",
+    "descripcion": "<p>Conocimiento de lo que valen los artículos para aumentar las posibilidades de éxito en negocios de mayor envergadura.</p>"
+  },
+  "effects": [],
+  "folder": "i0eXne6GWejJdifv",
+  "sort": 1,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!cgl1scwHltH80MB2"
+}

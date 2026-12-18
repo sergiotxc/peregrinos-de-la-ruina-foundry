@@ -1,0 +1,119 @@
+{
+  "_id": "UahinnROkWEdcfUV",
+  "name": "Agresor infernal",
+  "type": "criatura",
+  "img": "icons/svg/combat.svg",
+  "folder": "v1Wd85xHZxDv9Taa",
+  "sort": 47,
+  "system": {
+    "grupo": "Soldados infernales",
+    "combate": 60,
+    "instinto": 45,
+    "pa": {
+      "value": 5,
+      "max": 5
+    },
+    "heridas": {
+      "value": 0,
+      "max": 2
+    },
+    "salud": {
+      "value": 15,
+      "max": 15
+    },
+    "ee": {
+      "value": 0,
+      "max": 0
+    },
+    "nivelDemonio": 0,
+    "feEspectadores": 0,
+    "heridasExtra": "",
+    "pagina": "76",
+    "origen": "basico",
+    "descripcion": "<p class=\"pdr-stat\"><strong>C: 60 · PA: 5 · I: 45 · H: 2(15)</strong></p><p>Algunas bocas del Infierno son capaces de escupir criaturas físicas del averno. Estos seres infernales podrían ser las almas de los condenados, reencarnadas en carne infernal y transformadas en armas, o demonios menores capaces de tomar forma gracias a la concentración de energía de una boca del Infierno cercana.</p><p>Estos soldados están cubiertos de armadura antigua fundida a su carne coriácea con antebrazos que acaban en hojas afiladas.</p><p><strong>Ataques:</strong> Hojas 1d10 (+ sangrado (1).)</p>",
+    "demonio": true
+  },
+  "items": [
+    {
+      "_id": "ChAKWMI0h5euSXNr",
+      "name": "Hojas",
+      "type": "ataque",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "tirada": "combate",
+        "modo": "",
+        "herida": "cortante",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 1,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "1d10",
+        "especial": "+ sangrado (1).",
+        "descripcion": "<p>+ sangrado (1).</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!UahinnROkWEdcfUV.ChAKWMI0h5euSXNr"
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "prototypeToken": {
+    "name": "Agresor infernal",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "bar2": {
+      "attribute": "heridas"
+    },
+    "texture": {
+      "src": "icons/svg/combat.svg"
+    },
+    "width": 1,
+    "height": 1,
+    "sight": {
+      "enabled": false
+    }
+  },
+  "_key": "!actors!UahinnROkWEdcfUV"
+}

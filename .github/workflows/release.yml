@@ -1,0 +1,36 @@
+name: Publicar release
+
+# Se ejecuta al publicar una release en GitHub (Releases → Draft a new release, con una etiqueta vX.Y.Z nueva).
+# Compila los compendios y adjunta a la release el ZIP y el system.json que Foundry necesita.
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    env:
+      TAG: ${{ github.event.release.tag_name }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Preparar manifiesto y notas
+        run: node tools/prepare-release.mjs "${TAG#v}" "$GITHUB_REPOSITORY"
+      - run: node tools/validate.mjs
+      - name: Compilar compendios
+        run: npm run build:packs
+      - name: Empaquetar
+        run: zip -r peregrinos-ruina.zip system.json module lang styles templates assets packs MANUAL.html LICENSE.txt THIRD-PARTY-LICENSE.txt README.md CHANGELOG.md
+      - name: Adjuntar a la release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload "$TAG" peregrinos-ruina.zip system.json --clobber
+          gh release edit "$TAG" --title "$TAG" --notes-file release-notes.md

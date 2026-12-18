@@ -1,0 +1,48 @@
+{
+  "_id": "aBrxXdVxdLXru7r0",
+  "name": "Marchitar",
+  "type": "poder",
+  "img": "icons/svg/fire.svg",
+  "system": {
+    "tirada": "",
+    "modo": "",
+    "herida": "",
+    "ignoraPA": 0,
+    "paExtra": 0,
+    "porNivel": "",
+    "extraImpar": "objetivo",
+    "objetivos": "",
+    "sangrado": 0,
+    "heridaGolpe": "",
+    "heridaGolpeColumna": "",
+    "danoExtra": "",
+    "danoExtraTexto": "",
+    "tiradaLibre": "",
+    "tiradaLibreTexto": "",
+    "dano": "1d5",
+    "salvacion": {
+      "clave": "resolucion",
+      "dano": "fallo",
+      "perdidaClave": "fuerza",
+      "perdida": "1d10",
+      "pesar": "",
+      "herida": "",
+      "heridaColumna": "",
+      "texto": ""
+    },
+    "descripcion": "<p>Te roba fuerza. Salvación de Resolución o recibes 1d5 de daño y pierdes 1d10 de Fuerza (objetivo adicional por cada nivel impar).</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 12,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!aBrxXdVxdLXru7r0"
+}

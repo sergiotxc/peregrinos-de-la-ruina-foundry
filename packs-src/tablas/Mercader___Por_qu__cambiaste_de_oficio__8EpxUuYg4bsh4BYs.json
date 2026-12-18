@@ -1,0 +1,123 @@
+{
+  "_id": "8EpxUuYg4bsh4BYs",
+  "name": "Mercader: ¿Por qué cambiaste de oficio?",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d5",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "uoBYd5GNMjpEzVBR",
+      "type": "text",
+      "name": "",
+      "description": "Huiste con unos actores, pero no tenías otros talentos.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!8EpxUuYg4bsh4BYs.uoBYd5GNMjpEzVBR"
+    },
+    {
+      "_id": "w1PDRK6d8bSIhKCQ",
+      "type": "text",
+      "name": "",
+      "description": "Aprendiste tu oficio de un pariente. ¿Quién era?",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!8EpxUuYg4bsh4BYs.w1PDRK6d8bSIhKCQ"
+    },
+    {
+      "_id": "iqD4x7U66h3Ac7df",
+      "type": "text",
+      "name": "",
+      "description": "Encontraste un carro con mercancías y empezaste una nueva vida.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!8EpxUuYg4bsh4BYs.iqD4x7U66h3Ac7df"
+    },
+    {
+      "_id": "1Yg1QXcpcBZFbaW8",
+      "type": "text",
+      "name": "",
+      "description": "Era el oficio de tus padres, pero murieron en una plaga.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!8EpxUuYg4bsh4BYs.1Yg1QXcpcBZFbaW8"
+    },
+    {
+      "_id": "qhE6s1EVaDDHmtTJ",
+      "type": "text",
+      "name": "",
+      "description": "Simplemente te gusta tratar con otra gente y hacer conexiones.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!8EpxUuYg4bsh4BYs.qhE6s1EVaDDHmtTJ"
+    }
+  ],
+  "folder": "yt83RetOKxsdqezw",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!8EpxUuYg4bsh4BYs"
+}

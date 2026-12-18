@@ -1,0 +1,47 @@
+{
+  "_id": "PVx6qqNC49OJCsT9",
+  "name": "El sueño",
+  "type": "afliccion",
+  "img": "icons/svg/biohazard.svg",
+  "system": {
+    "tipo": "plaga",
+    "gravedad": "",
+    "efecto": "Los afligidos no pueden despertar y en última instancia se consumen si no se les cuida.",
+    "duracion": "",
+    "activa": true,
+    "desventajas": [],
+    "criticosAPifias": false,
+    "desesperacionConD": false,
+    "descripcion": "<p>Los afligidos no pueden despertar y en última instancia se consumen si no se les cuida.</p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "qDo1vnQKtqWqOyaC",
+  "sort": 14,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!PVx6qqNC49OJCsT9"
+}

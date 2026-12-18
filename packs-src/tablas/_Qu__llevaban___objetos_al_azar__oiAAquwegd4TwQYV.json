@@ -1,0 +1,2023 @@
+{
+  "_id": "oiAAquwegd4TwQYV",
+  "name": "¿Qué llevaban? (objetos al azar)",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "Esta tabla de objetos se puede usar para saquear cuerpos (tira 1-3 veces), al crear un personaje (tira 1 vez) o siempre que necesites generar un objeto al azar. ¡Algunos podrían ser más interesantes si no son exactamente lo que parecen!",
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "j2yKNcnZusQLtrhx",
+      "type": "text",
+      "name": "",
+      "description": "Aguja larga y afilada",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.j2yKNcnZusQLtrhx"
+    },
+    {
+      "_id": "heddgHkh185AffKK",
+      "type": "text",
+      "name": "",
+      "description": "Pipa y bolsita de hierba para fumar",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.heddgHkh185AffKK"
+    },
+    {
+      "_id": "N2PNY5ZVrxSR1tUF",
+      "type": "text",
+      "name": "",
+      "description": "Dientes de leche en un vial",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.N2PNY5ZVrxSR1tUF"
+    },
+    {
+      "_id": "hpNRFomjXlQ31ZxJ",
+      "type": "text",
+      "name": "",
+      "description": "Bolsa de setas comestibles",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.hpNRFomjXlQ31ZxJ"
+    },
+    {
+      "_id": "rrOpvfhPw3275GmF",
+      "type": "text",
+      "name": "",
+      "description": "Tarro lleno de huevas de rana (183)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.rrOpvfhPw3275GmF"
+    },
+    {
+      "_id": "6HppAGa6I8yjtqCz",
+      "type": "text",
+      "name": "",
+      "description": "Bolsa de caramelos de cristal",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.6HppAGa6I8yjtqCz"
+    },
+    {
+      "_id": "2xvRJ93MumPDaNzv",
+      "type": "text",
+      "name": "",
+      "description": "Brazalete de hierro hecho de huesos",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.2xvRJ93MumPDaNzv"
+    },
+    {
+      "_id": "D1dI0wmljTOkMaoq",
+      "type": "text",
+      "name": "",
+      "description": "Brazalete de cobre de enredaderas",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.D1dI0wmljTOkMaoq"
+    },
+    {
+      "_id": "cqIzXwC8qdYI8nPS",
+      "type": "text",
+      "name": "",
+      "description": "Anillo de plata con piedra azul",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.cqIzXwC8qdYI8nPS"
+    },
+    {
+      "_id": "Afqvi2vMljRtQ5RC",
+      "type": "text",
+      "name": "",
+      "description": "Monedas de cobre antiguas (7)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.Afqvi2vMljRtQ5RC"
+    },
+    {
+      "_id": "56PjxnucYalcGerX",
+      "type": "text",
+      "name": "",
+      "description": "Vidrio de colores que representa a un ángel",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.56PjxnucYalcGerX"
+    },
+    {
+      "_id": "Z8K4XtEWdJFhDuZs",
+      "type": "text",
+      "name": "",
+      "description": "Vial vacío con tapón de corcho",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.Z8K4XtEWdJFhDuZs"
+    },
+    {
+      "_id": "cLpP9hy1penp5f6m",
+      "type": "text",
+      "name": "",
+      "description": "Lengua seca, quizá humana",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        13,
+        13
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.cLpP9hy1penp5f6m"
+    },
+    {
+      "_id": "ffjdv6GDjzCBguAR",
+      "type": "text",
+      "name": "",
+      "description": "Flauta tallada a mano",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        14,
+        14
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.ffjdv6GDjzCBguAR"
+    },
+    {
+      "_id": "d2T146b5VkvJETV4",
+      "type": "text",
+      "name": "",
+      "description": "Pergamino con una canción de taberna perdida",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        15,
+        15
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.d2T146b5VkvJETV4"
+    },
+    {
+      "_id": "C6kuNTxtpJkdjGHt",
+      "type": "text",
+      "name": "",
+      "description": "Vial de tinta de tatuar",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        16,
+        16
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.C6kuNTxtpJkdjGHt"
+    },
+    {
+      "_id": "9nd7NQ1sFTi4bwtz",
+      "type": "text",
+      "name": "",
+      "description": "Juego de campanillas de metal",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        17,
+        17
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.9nd7NQ1sFTi4bwtz"
+    },
+    {
+      "_id": "9akIoXMFNraTJt2H",
+      "type": "text",
+      "name": "",
+      "description": "Saco de canicas de cristal diminutas (44)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        18,
+        18
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.9akIoXMFNraTJt2H"
+    },
+    {
+      "_id": "3Evlfgt3PyFSetAx",
+      "type": "text",
+      "name": "",
+      "description": "Silbato de hojalata",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        19,
+        19
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.3Evlfgt3PyFSetAx"
+    },
+    {
+      "_id": "wsRC0e0i1OB3ryfG",
+      "type": "text",
+      "name": "",
+      "description": "Salchichas secas (6)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        20,
+        20
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.wsRC0e0i1OB3ryfG"
+    },
+    {
+      "_id": "gcwrH6veBOfd4YGG",
+      "type": "text",
+      "name": "",
+      "description": "Caballero de metal de cuerda de 15 cm",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        21,
+        21
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.gcwrH6veBOfd4YGG"
+    },
+    {
+      "_id": "LSyhv7v2bRlZaFDL",
+      "type": "text",
+      "name": "",
+      "description": "Dados de taba (5)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        22,
+        22
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.LSyhv7v2bRlZaFDL"
+    },
+    {
+      "_id": "n0uQo5r4lrZfOSbj",
+      "type": "text",
+      "name": "",
+      "description": "Piel de serpiente curada de casi 3 m",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        23,
+        23
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.n0uQo5r4lrZfOSbj"
+    },
+    {
+      "_id": "mPizBJhvws1IcEHl",
+      "type": "text",
+      "name": "",
+      "description": "Monedas modernas (42)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        24,
+        24
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.mPizBJhvws1IcEHl"
+    },
+    {
+      "_id": "krD1gCmvfFibSsxq",
+      "type": "text",
+      "name": "",
+      "description": "Rubí pequeño (1)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        25,
+        25
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.krD1gCmvfFibSsxq"
+    },
+    {
+      "_id": "5HtQAE65Fzg9nCuV",
+      "type": "text",
+      "name": "",
+      "description": "Vela negra medio quemada",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        26,
+        26
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.5HtQAE65Fzg9nCuV"
+    },
+    {
+      "_id": "xi3EdaFWf5CTjhxP",
+      "type": "text",
+      "name": "",
+      "description": "Brújula bien construida",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        27,
+        27
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.xi3EdaFWf5CTjhxP"
+    },
+    {
+      "_id": "mdbS977thqepcqlc",
+      "type": "text",
+      "name": "",
+      "description": "Conos de incienso almizclado (3)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        28,
+        28
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.mdbS977thqepcqlc"
+    },
+    {
+      "_id": "ViOkMUlOVbThDA0G",
+      "type": "text",
+      "name": "",
+      "description": "Bolsa de monedas sin acuñar (29)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        29,
+        29
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.ViOkMUlOVbThDA0G"
+    },
+    {
+      "_id": "uwpCejmKJ5q5MUyv",
+      "type": "text",
+      "name": "",
+      "description": "Medallón de santo estropeado",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        30,
+        30
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.uwpCejmKJ5q5MUyv"
+    },
+    {
+      "_id": "HKJCT4YlEgTiT9ra",
+      "type": "text",
+      "name": "",
+      "description": "Perlas negras (5)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        31,
+        31
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.HKJCT4YlEgTiT9ra"
+    },
+    {
+      "_id": "Wg4F5laiTZAIUecw",
+      "type": "text",
+      "name": "",
+      "description": "Saco de bolitas de metal (37)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        32,
+        32
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.Wg4F5laiTZAIUecw"
+    },
+    {
+      "_id": "KgiG6ztJ2MKyhAVo",
+      "type": "text",
+      "name": "",
+      "description": "Ojo demoníaco de cristal",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        33,
+        33
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.KgiG6ztJ2MKyhAVo"
+    },
+    {
+      "_id": "sx83lOZvakLwqZAb",
+      "type": "text",
+      "name": "",
+      "description": "Estatuilla de la fertilidad de madera",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        34,
+        34
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.sx83lOZvakLwqZAb"
+    },
+    {
+      "_id": "ashGDP1meE6ZyjEm",
+      "type": "text",
+      "name": "",
+      "description": "Un dedo seco de aspecto humano",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        35,
+        35
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.ashGDP1meE6ZyjEm"
+    },
+    {
+      "_id": "kuxmkBbgmFwi7kzW",
+      "type": "text",
+      "name": "",
+      "description": "Relicario diminuto enjoyado",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        36,
+        36
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.kuxmkBbgmFwi7kzW"
+    },
+    {
+      "_id": "Eemthmh7fIc2Ugav",
+      "type": "text",
+      "name": "",
+      "description": "Calavera de pájaro de metal",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        37,
+        37
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.Eemthmh7fIc2Ugav"
+    },
+    {
+      "_id": "o8FoUeNxuTWj8r5p",
+      "type": "text",
+      "name": "",
+      "description": "Garra curva de marfil (1d5 de daño)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        38,
+        38
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.o8FoUeNxuTWj8r5p"
+    },
+    {
+      "_id": "2ddQ2WssVMZ1k533",
+      "type": "text",
+      "name": "",
+      "description": "Rabos de cerdo secos (9)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        39,
+        39
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.2ddQ2WssVMZ1k533"
+    },
+    {
+      "_id": "1rzkb1JVf89n9m7E",
+      "type": "text",
+      "name": "",
+      "description": "Oreja de piedra de una estatua",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        40,
+        40
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.1rzkb1JVf89n9m7E"
+    },
+    {
+      "_id": "vGZ6cjbtoffCBpZx",
+      "type": "text",
+      "name": "",
+      "description": "Sarta de cuentas de oración",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        41,
+        41
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.vGZ6cjbtoffCBpZx"
+    },
+    {
+      "_id": "Z00Is3k9thNdkt5Z",
+      "type": "text",
+      "name": "",
+      "description": "Símbolo sagrado de los Ciclos",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        42,
+        42
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.Z00Is3k9thNdkt5Z"
+    },
+    {
+      "_id": "8ZZZz6cwIPMD54Zn",
+      "type": "text",
+      "name": "",
+      "description": "Formón de madera (1d5 de daño)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        43,
+        43
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.8ZZZz6cwIPMD54Zn"
+    },
+    {
+      "_id": "wFFg3nKocyJZzeHY",
+      "type": "text",
+      "name": "",
+      "description": "Venda sin usar",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        44,
+        44
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.wFFg3nKocyJZzeHY"
+    },
+    {
+      "_id": "uMh6OnkCeUZErPul",
+      "type": "text",
+      "name": "",
+      "description": "Cuerda de arco nueva",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        45,
+        45
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.uMh6OnkCeUZErPul"
+    },
+    {
+      "_id": "5R2caTNsDXiq6kZc",
+      "type": "text",
+      "name": "",
+      "description": "Tambor de mano pequeño",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        46,
+        46
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.5R2caTNsDXiq6kZc"
+    },
+    {
+      "_id": "iim2tdeWAKILSmmX",
+      "type": "text",
+      "name": "",
+      "description": "Vial de agua bendita",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        47,
+        47
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.iim2tdeWAKILSmmX"
+    },
+    {
+      "_id": "yiKgy6Vh4BMcPd0i",
+      "type": "text",
+      "name": "",
+      "description": "Paquete de cuerdas de laúd",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        48,
+        48
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.yiKgy6Vh4BMcPd0i"
+    },
+    {
+      "_id": "sB1HxEllHCYkl4tC",
+      "type": "text",
+      "name": "",
+      "description": "Cilindro de jade",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        49,
+        49
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.sB1HxEllHCYkl4tC"
+    },
+    {
+      "_id": "KOAvDIdbrs6CSntz",
+      "type": "text",
+      "name": "",
+      "description": "Un collar de huesos de dedos del pie",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        50,
+        50
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.KOAvDIdbrs6CSntz"
+    },
+    {
+      "_id": "lbRHErIA6GhLec0h",
+      "type": "text",
+      "name": "",
+      "description": "Pendientes de plata (2)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        51,
+        51
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.lbRHErIA6GhLec0h"
+    },
+    {
+      "_id": "E9jqrL7l64Nk1dU9",
+      "type": "text",
+      "name": "",
+      "description": "Tarro de miel pegajosa",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        52,
+        52
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.E9jqrL7l64Nk1dU9"
+    },
+    {
+      "_id": "uwfvI36WYWZANo3k",
+      "type": "text",
+      "name": "",
+      "description": "Crótalos (4)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        53,
+        53
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.uwfvI36WYWZANo3k"
+    },
+    {
+      "_id": "NJe1zGdew4gbffym",
+      "type": "text",
+      "name": "",
+      "description": "Vial de limo púrpura viscoso",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        54,
+        54
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.NJe1zGdew4gbffym"
+    },
+    {
+      "_id": "JKShXos3YzyRG2tJ",
+      "type": "text",
+      "name": "",
+      "description": "Un himno perdido a Arevadah",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        55,
+        55
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.JKShXos3YzyRG2tJ"
+    },
+    {
+      "_id": "ap1QBB0xqNF4LEfa",
+      "type": "text",
+      "name": "",
+      "description": "Mano monstruosa marchita",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        56,
+        56
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.ap1QBB0xqNF4LEfa"
+    },
+    {
+      "_id": "xqaWg7GC86FyaUvd",
+      "type": "text",
+      "name": "",
+      "description": "Muñeca hecha de pelo humano atado",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        57,
+        57
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.xqaWg7GC86FyaUvd"
+    },
+    {
+      "_id": "ks7z2EdRjzP96Vsj",
+      "type": "text",
+      "name": "",
+      "description": "Relicario con un vial de sangre",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        58,
+        58
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.ks7z2EdRjzP96Vsj"
+    },
+    {
+      "_id": "OAw6Kjlfn7GoiW6B",
+      "type": "text",
+      "name": "",
+      "description": "Agujas de tatuar de hueso (5) y mazo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        59,
+        59
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.OAw6Kjlfn7GoiW6B"
+    },
+    {
+      "_id": "9TK5WUjwhuA9kJ8T",
+      "type": "text",
+      "name": "",
+      "description": "Setas psicodélicas secas",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        60,
+        60
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.9TK5WUjwhuA9kJ8T"
+    },
+    {
+      "_id": "gQntIpqTxFl2JPEe",
+      "type": "text",
+      "name": "",
+      "description": "Petaca de zumo rojo, espeso y dulce",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        61,
+        61
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.gQntIpqTxFl2JPEe"
+    },
+    {
+      "_id": "Qg9k9zVvdJwXyTD5",
+      "type": "text",
+      "name": "",
+      "description": "Estatua demoníaca tallada en ónice",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        62,
+        62
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.Qg9k9zVvdJwXyTD5"
+    },
+    {
+      "_id": "9s5YHH2B9SGyrFIa",
+      "type": "text",
+      "name": "",
+      "description": "Cristales de amatista (3) en una bolsita",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        63,
+        63
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.9s5YHH2B9SGyrFIa"
+    },
+    {
+      "_id": "bBlvoXwdKYGH7PNC",
+      "type": "text",
+      "name": "",
+      "description": "Marioneta muy articulada de 20 cm",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        64,
+        64
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.bBlvoXwdKYGH7PNC"
+    },
+    {
+      "_id": "tbZfd1dhPR9Vvc8K",
+      "type": "text",
+      "name": "",
+      "description": "Yesquero con incrustación de jade de dos amantes",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        65,
+        65
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.tbZfd1dhPR9Vvc8K"
+    },
+    {
+      "_id": "2zoIpe87DPd5H1vF",
+      "type": "text",
+      "name": "",
+      "description": "Moneda de oro con un símbolo demoníaco",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        66,
+        66
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.2zoIpe87DPd5H1vF"
+    },
+    {
+      "_id": "RBt9tWYv4BuWfCZ7",
+      "type": "text",
+      "name": "",
+      "description": "Pergamino aceitado que contiene púas de plata de 20 cm (3)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        67,
+        67
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.RBt9tWYv4BuWfCZ7"
+    },
+    {
+      "_id": "oCbHJypvpL42yQRn",
+      "type": "text",
+      "name": "",
+      "description": "La mitad de una plegaria en un pergamino quemado",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        68,
+        68
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.oCbHJypvpL42yQRn"
+    },
+    {
+      "_id": "hVrXQk2WjALfwtQM",
+      "type": "text",
+      "name": "",
+      "description": "Bramante enrollado alrededor de un fragmento de cristal rojo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        69,
+        69
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.hVrXQk2WjALfwtQM"
+    },
+    {
+      "_id": "azKqhcMM3SzNfeSP",
+      "type": "text",
+      "name": "",
+      "description": "Pluma brillante, blanca y casi indestructible",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        70,
+        70
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.azKqhcMM3SzNfeSP"
+    },
+    {
+      "_id": "SQIYcx8vvXy08ViZ",
+      "type": "text",
+      "name": "",
+      "description": "Yesquero que contiene una mota caliente y brillante que nunca se apaga",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        71,
+        71
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.SQIYcx8vvXy08ViZ"
+    },
+    {
+      "_id": "h7rjljHTnQt5XkzM",
+      "type": "text",
+      "name": "",
+      "description": "Bolsa aceitada con granos de centeno infectados de cornezuelo (48)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        72,
+        72
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.h7rjljHTnQt5XkzM"
+    },
+    {
+      "_id": "S1G5nh51Brdvqm4y",
+      "type": "text",
+      "name": "",
+      "description": "Repollo seco que parece una cabeza humana",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        73,
+        73
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.S1G5nh51Brdvqm4y"
+    },
+    {
+      "_id": "6qzDgqoHZxFHVdvL",
+      "type": "text",
+      "name": "",
+      "description": "Manivela, clavijas y teclas de zanfona",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        74,
+        74
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.6qzDgqoHZxFHVdvL"
+    },
+    {
+      "_id": "eSB7hTa2FUSNmwpD",
+      "type": "text",
+      "name": "",
+      "description": "Juguete infantil de madera: un caballero articulado luchando contra un demonio",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        75,
+        75
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.eSB7hTa2FUSNmwpD"
+    },
+    {
+      "_id": "nQKfvvrGoNqDF0hj",
+      "type": "text",
+      "name": "",
+      "description": "Bolsa de cuero con polvo inflamable",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        76,
+        76
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.nQKfvvrGoNqDF0hj"
+    },
+    {
+      "_id": "q2yzDNEzGasbzNCD",
+      "type": "text",
+      "name": "",
+      "description": "Daga de obsidiana (1d5 de daño, 50 % de posibilidades de romperse)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        77,
+        77
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.q2yzDNEzGasbzNCD"
+    },
+    {
+      "_id": "yWTRZfG1fDysiZKN",
+      "type": "text",
+      "name": "",
+      "description": "Tela costrosa de sangre negra seca",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        78,
+        78
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.yWTRZfG1fDysiZKN"
+    },
+    {
+      "_id": "qW7fjSqEOkUshjyC",
+      "type": "text",
+      "name": "",
+      "description": "Trozo de ámbar con una gota de sangre atrapada",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        79,
+        79
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.qW7fjSqEOkUshjyC"
+    },
+    {
+      "_id": "SE1u0zEcwg9nSesR",
+      "type": "text",
+      "name": "",
+      "description": "Pergamino de un tatuaje de poder desconocido",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        80,
+        80
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.SE1u0zEcwg9nSesR"
+    },
+    {
+      "_id": "EvAvATi0EGcRioE4",
+      "type": "text",
+      "name": "",
+      "description": "Porra (1d5 de daño, +1d10 si el ataque golpea la cabeza o la cara)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        81,
+        81
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.EvAvATi0EGcRioE4"
+    },
+    {
+      "_id": "JbCOKZYzafVUXk1s",
+      "type": "text",
+      "name": "",
+      "description": "Navaja (1d5 de daño solo si el oponente tiene menos de PA 3)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        82,
+        82
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.JbCOKZYzafVUXk1s"
+    },
+    {
+      "_id": "s7u5egMOi9QUswNV",
+      "type": "text",
+      "name": "",
+      "description": "Ilustración de un cometa funesto en el cielo nocturno",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        83,
+        83
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.s7u5egMOi9QUswNV"
+    },
+    {
+      "_id": "cFaMDLPqTedv7eB0",
+      "type": "text",
+      "name": "",
+      "description": "Pergamino con instrucciones para cerrar una boca del Infierno en el Espanto",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        84,
+        84
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.cFaMDLPqTedv7eB0"
+    },
+    {
+      "_id": "q6AysZQWSydNKmUF",
+      "type": "text",
+      "name": "",
+      "description": "Bolsa con un zafiro tallado y pulido",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        85,
+        85
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.q6AysZQWSydNKmUF"
+    },
+    {
+      "_id": "wDOhoXb6PX6nyWBa",
+      "type": "text",
+      "name": "",
+      "description": "Palo de 20 cm con un chiste blasfemo tallado",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        86,
+        86
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.wDOhoXb6PX6nyWBa"
+    },
+    {
+      "_id": "djR3Pykdf4AfDfxC",
+      "type": "text",
+      "name": "",
+      "description": "Pergamino doblado con una pequeña cantidad de una especia fragante",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        87,
+        87
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.djR3Pykdf4AfDfxC"
+    },
+    {
+      "_id": "pcHdoK4vcjc2MhBA",
+      "type": "text",
+      "name": "",
+      "description": "Bolsa de tela con monedas modernas (63) y una pesada moneda negra",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        88,
+        88
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.pcHdoK4vcjc2MhBA"
+    },
+    {
+      "_id": "xTjzGdPItcp1VCJQ",
+      "type": "text",
+      "name": "",
+      "description": "Puntas de flecha de metal (7) y de obsidiana (3)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        89,
+        89
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.xTjzGdPItcp1VCJQ"
+    },
+    {
+      "_id": "ecRXh9tiBV5w9V8v",
+      "type": "text",
+      "name": "",
+      "description": "Dardos de aspecto horrible (3) con emplumado de pelo negro y áspero (1d5 +2 de daño)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        90,
+        90
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.ecRXh9tiBV5w9V8v"
+    },
+    {
+      "_id": "M9uUXKUNtVI9xqZJ",
+      "type": "text",
+      "name": "",
+      "description": "Piel tatuada y seca convertida en pergamino",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        91,
+        91
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.M9uUXKUNtVI9xqZJ"
+    },
+    {
+      "_id": "1zLViq4dD6q5CrPv",
+      "type": "text",
+      "name": "",
+      "description": "Monedas modernas (28) envueltas en un trapo ensangrentado",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        92,
+        92
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.1zLViq4dD6q5CrPv"
+    },
+    {
+      "_id": "KYB9ToSdE709CBne",
+      "type": "text",
+      "name": "",
+      "description": "Colmillo amarillo de 30 cm (1d5 de daño)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        93,
+        93
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.KYB9ToSdE709CBne"
+    },
+    {
+      "_id": "32vmzMVFRHJvHPwY",
+      "type": "text",
+      "name": "",
+      "description": "Piedra negra pulida con la runa de la Custodia acerada",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        94,
+        94
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.32vmzMVFRHJvHPwY"
+    },
+    {
+      "_id": "J4XP6Oj5vPRL6VGo",
+      "type": "text",
+      "name": "",
+      "description": "Bolsita con ágatas de colores (8)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        95,
+        95
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.J4XP6Oj5vPRL6VGo"
+    },
+    {
+      "_id": "vQW2WAtTnge9JTUQ",
+      "type": "text",
+      "name": "",
+      "description": "Placas de metal de 7 cm (4) con extraños glifos",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        96,
+        96
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.vQW2WAtTnge9JTUQ"
+    },
+    {
+      "_id": "xiNq9kewy4fUMGd4",
+      "type": "text",
+      "name": "",
+      "description": "Daga pesada y curva con un pomo de calavera sonriente (1d5 +2 de daño)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        97,
+        97
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.xiNq9kewy4fUMGd4"
+    },
+    {
+      "_id": "EUGOLBF84c3O4EYu",
+      "type": "text",
+      "name": "",
+      "description": "Flor aplastada y seca que parece una calavera humana",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        98,
+        98
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.EUGOLBF84c3O4EYu"
+    },
+    {
+      "_id": "MBVhMmHcNWIPsNIa",
+      "type": "text",
+      "name": "",
+      "description": "Pergamino pintado de un santo olvidado",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        99,
+        99
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.MBVhMmHcNWIPsNIa"
+    },
+    {
+      "_id": "512ssZl5G9pAX2ME",
+      "type": "text",
+      "name": "",
+      "description": "Plegaria sagrada tallada en un fémur humano",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        100,
+        100
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!oiAAquwegd4TwQYV.512ssZl5G9pAX2ME"
+    }
+  ],
+  "folder": "tC09hQ8dJHRS6qGi",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!oiAAquwegd4TwQYV"
+}

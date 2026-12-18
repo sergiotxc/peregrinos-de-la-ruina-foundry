@@ -1,0 +1,68 @@
+{
+  "_id": "RxSEY5h9pv4V1PQE",
+  "name": "Espada (cortante)",
+  "type": "arma",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "modos": [
+      {
+        "nombre": "Tajo",
+        "dano": "1d10+1",
+        "herida": "cortante",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "distancia": false,
+        "sangrado": 0,
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        }
+      }
+    ],
+    "alcance": "Adyacente",
+    "coste": "35",
+    "especial": "+1 de daño.",
+    "dosManos": true,
+    "cantidad": 1,
+    "equipada": false,
+    "categoria": "arma",
+    "origen": "basico",
+    "descripcion": "<p>Espada (cortante): 1d10 de daño. Tipo de daño: cortante. Especial: +1 de daño cada golpe.</p><p><strong>Daño:</strong> 1d10+1 · <strong>Alcance:</strong> Adyacente · <strong>Coste:</strong> 35 · <strong>Herida:</strong> cortante</p><p><strong>Especial:</strong> +1 de daño.</p><p><em>Arma de dos manos.</em></p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": "Lm3C3A9Ldi0gg6Ik",
+  "sort": 6,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!RxSEY5h9pv4V1PQE"
+}

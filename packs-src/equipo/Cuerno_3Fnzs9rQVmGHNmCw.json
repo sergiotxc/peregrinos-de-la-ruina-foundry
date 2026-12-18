@@ -1,0 +1,45 @@
+{
+  "_id": "3Fnzs9rQVmGHNmCw",
+  "name": "Cuerno",
+  "type": "equipo",
+  "img": "icons/svg/sound.svg",
+  "system": {
+    "categoria": "instrumento",
+    "cantidad": 1,
+    "coste": "10-110",
+    "efecto": "",
+    "caracteristica": "Fuerte",
+    "origen": "chain",
+    "descripcion": "<p><strong>Coste:</strong> 10-110</p><p><strong>Característica:</strong> Fuerte</p><p><em>Fuente: Chain Censer #1 (traducción).</em></p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!3Fnzs9rQVmGHNmCw"
+}

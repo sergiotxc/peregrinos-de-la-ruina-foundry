@@ -1,0 +1,68 @@
+{
+  "_id": "sWB6j4nGtubaf7jx",
+  "name": "Dardo (5)",
+  "type": "arma",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "modos": [
+      {
+        "nombre": "Lanzamiento",
+        "dano": "1d5",
+        "herida": "perforante",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "distancia": true,
+        "sangrado": 0,
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        }
+      }
+    ],
+    "alcance": "Piedra",
+    "coste": "8",
+    "especial": "Se rompe si hace daño máximo.",
+    "dosManos": false,
+    "cantidad": 5,
+    "equipada": false,
+    "categoria": "arma",
+    "origen": "basico",
+    "descripcion": "<p><strong>Daño:</strong> 1d5 · <strong>Alcance:</strong> A tiro de piedra · <strong>Coste:</strong> 8 · <strong>Herida:</strong> perforante</p><p><strong>Especial:</strong> Se rompe si hace daño máximo.</p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": "Lm3C3A9Ldi0gg6Ik",
+  "sort": 5,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!sWB6j4nGtubaf7jx"
+}

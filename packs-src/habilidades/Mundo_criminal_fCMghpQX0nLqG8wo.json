@@ -1,0 +1,26 @@
+{
+  "_id": "fCMghpQX0nLqG8wo",
+  "name": "Mundo criminal",
+  "type": "habilidad",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "nivel": "maestro",
+    "docta": false,
+    "segmentos": 0,
+    "origen": "basico",
+    "descripcion": "<p>Conocimiento de la organización criminal de la región y contactos con la misma. Amén de habilidades de subterfugio, prestidigitación y otros aspectos del latrocinio y actividades de mala fama.</p>"
+  },
+  "effects": [],
+  "folder": "8l3KYetR20Tpj7Ke",
+  "sort": 12,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!fCMghpQX0nLqG8wo"
+}

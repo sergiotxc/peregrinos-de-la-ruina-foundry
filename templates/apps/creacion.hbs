@@ -1,0 +1,168 @@
+<div class="pdr-creacion-cuerpo">
+  <nav class="pdr-pasos">
+    {{#each pasos}}<a class="{{#if activo}}activo{{/if}} {{#if hecho}}hecho{{/if}}" data-action="paso" data-ir="{{i}}">{{nombre}}</a>{{/each}}
+  </nav>
+  <div class="pdr-scroll">
+
+  {{#if p0}}
+  <h2 class="pdr-titulo">1. Atributos y salvaciones</h2>
+  <p>Tira 3d10+10 por cada uno de tus atributos y 2d10+10 por cada salvación. También puedes escribir los valores a mano.</p>
+  <a class="pdr-boton" data-action="tirarTodo"><i class="fa-solid fa-dice"></i> Tirarlo todo</a>
+  <div class="pdr-dos-columnas">
+    <table class="pdr-tabla-creacion"><thead><tr><th>Atributo</th><th>Tirada</th><th>Mods.</th><th>Total</th></tr></thead><tbody>
+      {{#each atributos}}<tr><td><a data-action="tirarUno" data-clave="{{clave}}"><i class="fa-solid fa-dice-d20"></i> {{label}}</a></td>
+        <td><input type="number" data-campo="base.{{clave}}" value="{{base}}"></td><td>{{mod}}</td><td><strong>{{total}}</strong></td></tr>{{/each}}
+    </tbody></table>
+    <table class="pdr-tabla-creacion"><thead><tr><th>Salvación</th><th>Tirada</th><th>Mods.</th><th>Total</th></tr></thead><tbody>
+      {{#each salvaciones}}<tr><td><a data-action="tirarUno" data-clave="{{clave}}"><i class="fa-solid fa-dice-d20"></i> {{label}}</a></td>
+        <td><input type="number" data-campo="base.{{clave}}" value="{{base}}"></td><td>{{mod}}</td><td><strong>{{total}}</strong></td></tr>{{/each}}
+    </tbody></table>
+  </div>
+  <p class="pdr-pista">Los modificadores de clase, oficio previo y trasfondo se suman al final.</p>
+  {{/if}}
+
+  {{#if p1}}
+  <h2 class="pdr-titulo">2. Escoge tu clase</h2>
+  <select data-campo="claseId"><option value="">— Elige —</option>{{#each clases}}<option value="{{id}}" {{#if selected}}selected{{/if}}>{{name}} ({{origen}})</option>{{/each}}</select>
+  {{#if clase}}
+  <div class="pdr-clase-detalle">
+    <img src="{{clase.img}}">
+    <div>
+      <p><strong>Bonificadores:</strong> {{#each clase.bonos}}{{this}}{{#unless @last}} · {{/unless}}{{/each}}</p>
+      <p><strong>Habilidades iniciales:</strong> {{clase.iniciales}}</p>
+      <p><strong>Habilidades extra:</strong> {{clase.extra}}</p>
+      <p><strong>Monedas iniciales:</strong> {{clase.monedas}}</p>
+      {{#if clase.nota}}<p><em>{{clase.nota}}</em></p>{{/if}}
+    </div>
+  </div>
+  {{#if clase.libre}}
+  <label class="pdr-etq-campo">{{clase.libre}} a un atributo de su elección
+    <select data-campo="libre"><option value="">— Elige —</option>{{#each atrLibre}}<option value="{{k}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>
+  {{/if}}
+  {{#each clase.opciones}}{{#if multiple}}
+  <label class="pdr-etq-campo">Habilidad inicial a elegir
+    <select data-campo="iniciales" data-indice="{{i}}">{{#each ops}}<option value="{{o}}" {{#if selected}}selected{{/if}}>{{o}}</option>{{/each}}</select></label>
+  {{/if}}{{/each}}
+  <h3 class="pdr-subtitulo">{{clase.tituloPorQue}} <a data-action="tirarPorQue"><i class="fa-solid fa-dice-d20"></i></a></h3>
+  <textarea data-campo="porQue" rows="2">{{e.porQue}}</textarea>
+  <details><summary>Descripción completa de la clase</summary><div class="pdr-desc">{{{clase.descripcion}}}</div></details>
+  {{/if}}
+  {{/if}}
+
+  {{#if p2}}
+  <h2 class="pdr-titulo">3-4. Salud, Pesar, Resolución y Fe</h2>
+  <p>Tira 1d10+10 para la Salud. Pon un 2 bajo «Heridas máximas» (algunas clases reciben una Herida adicional). Recibes 2 de Pesar, 1d5+5 de Resolución y 1d5+5 de Fe.</p>
+  <a class="pdr-boton" data-action="tirarSalud" data-que="todo"><i class="fa-solid fa-dice"></i> Tirarlo todo</a>
+  <table class="pdr-tabla-creacion"><thead><tr><th></th><th>Tirada</th><th>Total con mods.</th></tr></thead><tbody>
+    <tr><td><a data-action="tirarSalud" data-que="salud"><i class="fa-solid fa-dice-d20"></i> Salud (1d10+10)</a></td><td><input type="number" data-campo="salud" value="{{e.salud}}"></td><td><strong>{{saludTotal}}</strong></td></tr>
+    <tr><td>Heridas máximas</td><td>2</td><td><strong>{{heridasMax}}</strong></td></tr>
+    <tr><td>Pesar (y mínimo)</td><td>2</td><td><strong>{{pesarMin}}</strong></td></tr>
+    <tr><td><a data-action="tirarSalud" data-que="resolucion"><i class="fa-solid fa-dice-d20"></i> Resolución (1d5+5)</a></td><td><input type="number" data-campo="resolucion" value="{{e.resolucion}}"></td><td><strong>{{resolucionTotal}}</strong></td></tr>
+    <tr><td><a data-action="tirarSalud" data-que="fe"><i class="fa-solid fa-dice-d20"></i> Fe (1d5+5)</a></td><td><input type="number" data-campo="fe" value="{{e.fe}}"></td><td><strong>{{feTotal}}</strong></td></tr>
+  </tbody></table>
+  {{/if}}
+
+  {{#if p3}}
+  <h2 class="pdr-titulo">5. Genera un vicio</h2>
+  <a class="pdr-boton" data-action="tirarTabla" data-tabla="vicio"><i class="fa-solid fa-dice-d20"></i> Tirar 1d10</a>
+  <select data-campo="vicio"><option value="">— o elige —</option>{{#each vicios}}<option value="{{i}}" {{#if selected}}selected{{/if}}>{{n}}. {{nombre}}</option>{{/each}}</select>
+  {{#if vicio}}<p class="pdr-resultado-paso"><strong>{{vicio.[1]}}:</strong> {{vicio.[2]}}</p>{{/if}}
+  <p class="pdr-pista">Nota: si un resultado incomoda a un jugador, debería tirar de nuevo o escoger uno que prefiera.</p>
+  {{/if}}
+
+  {{#if p4}}
+  <h2 class="pdr-titulo">7. Oficio previo</h2>
+  <a class="pdr-boton" data-action="tirarTabla" data-tabla="oficio"><i class="fa-solid fa-dice-d20"></i> Tirar 1d100</a>
+  <select data-campo="oficio"><option value="">— o elige —</option>{{#each oficios}}<option value="{{i}}" {{#if selected}}selected{{/if}}>{{n}}. {{nombre}}</option>{{/each}}</select>
+  {{#if oficio}}
+  <p class="pdr-resultado-paso"><strong>{{oficio.n}}. {{oficio.nombre}}</strong> · Habilidad: {{oficio.habilidad}} · +5 a {{oficio.atr}} · +5 a {{oficio.salv}}</p>
+  {{#if oficio.opcionesHab}}<label class="pdr-etq-campo">Habilidad <select data-campo="oficioHab">{{#each oficio.opcionesHab}}<option value="{{x}}" {{#if selected}}selected{{/if}}>{{x}}</option>{{/each}}</select></label>{{/if}}
+  {{#if oficio.esArte}}<label class="pdr-etq-campo">Especialidad (p. ej. «armero» → armería) <input type="text" data-campo="oficioEsp" value="{{e.oficioEsp}}" placeholder="{{oficio.nombre}}"></label>{{/if}}
+  {{#if oficio.aElegir}}<label class="pdr-etq-campo">+5 al atributo <select data-campo="oficioAtr"><option value="">— Elige —</option>{{#each atrOpciones}}<option value="{{k}}" {{#if selected}}selected{{/if}}>{{label}}</option>{{/each}}</select></label>{{/if}}
+  {{/if}}
+  {{/if}}
+
+  {{#if p5}}
+  <h2 class="pdr-titulo">8. Trasfondo e historias</h2>
+  <a class="pdr-boton" data-action="tirarTabla" data-tabla="trasfondo"><i class="fa-solid fa-dice-d20"></i> Tirar 1d20</a>
+  <select data-campo="trasfondo"><option value="">— o elige —</option>{{#each trasfondos}}<option value="{{i}}" {{#if selected}}selected{{/if}}>{{n}}. {{texto}}</option>{{/each}}</select>
+  {{#if trasfondo}}
+  <p class="pdr-resultado-paso"><strong>{{trasfondo.texto}}</strong><br>Beneficio: {{trasfondo.beneficio}} · Defecto: {{trasfondo.defecto}}</p>
+  {{#if trasfondo.manual}}<p class="pdr-aviso">{{trasfondo.manual}}</p>{{/if}}
+  {{/if}}
+  {{/if}}
+
+  {{#if p6}}
+  <h2 class="pdr-titulo">6. Escoge habilidades</h2>
+  <p><strong>Ya obtenidas:</strong> {{#each habilidadesFijas}}{{texto}} <em>({{origen}})</em>{{#unless @last}} · {{/unless}}{{else}}ninguna{{/each}}</p>
+  {{#if clase}}<p><strong>Tu clase permite:</strong> {{clase.extra}}{{#unless clase.opciones.length}} · {{clase.iniciales}}{{/unless}}</p>{{/if}}
+  <p class="pdr-pista">Marcadas: {{numExtras}}. Para Arte (x) y Artesanía (x) escribe la especialidad.</p>
+  {{#if avisosPrerreq.length}}<div class="pdr-aviso"><strong>Prerrequisitos del árbol:</strong><ul>{{#each avisosPrerreq}}<li>{{this}}</li>{{/each}}</ul></div>{{/if}}
+  <div class="pdr-catalogo">
+    {{#each catalogo}}
+    <div><h3 class="pdr-subtitulo">{{nivel}} (+{{bono}})</h3>
+      {{#each lista}}<label class="check"><input type="checkbox" data-campo="extras" data-indice="{{name}}" {{#if checked}}checked{{/if}}> {{name}}{{#if docta}} (D){{/if}}
+        {{#if esX}}{{#if checked}}<input type="text" class="pdr-esp" data-campo="especialidades" data-indice="{{name}}" value="{{esp}}" placeholder="especialidad">{{/if}}{{/if}}</label>{{/each}}
+    </div>
+    {{/each}}
+  </div>
+  {{/if}}
+
+  {{#if p7}}
+  <h2 class="pdr-titulo">9. Caudal inicial</h2>
+  <a class="pdr-boton" data-action="tirarMonedas"><i class="fa-solid fa-coins"></i> Tirar monedas{{#if clase}} ({{clase.monedas}}){{/if}}</a>
+  <input type="number" data-campo="monedas" value="{{e.monedas}}">
+  {{#if trasfondo.monedas}}<span class="pdr-pista">+{{trasfondo.monedas}} por el trasfondo.</span>{{/if}}
+  <h2 class="pdr-titulo">10. Consigue tu kit</h2>
+  <label class="pdr-etq-campo">Tabla de kit
+    <select data-campo="kitTabla">{{#each kitTablas}}<option value="{{k}}" {{#if selected}}selected{{/if}}>{{k}}</option>{{/each}}</select></label>
+  <a class="pdr-boton" data-action="tirarKit"><i class="fa-solid fa-dice-d20"></i> Tirar 1d5</a>
+  <p class="pdr-pista">Kit de bandido: tira en esa tabla si tiene sentido en base a la historia, otras tiradas o las preferencias del jugador.</p>
+  {{#if kit}}
+  <p class="pdr-resultado-paso"><strong>Kit {{kit.n}} ({{kit.tabla}})</strong></p>
+  <ul class="pdr-kit">
+    {{#each kit.entradas}}<li>{{texto}}
+      {{#if opcionesSel}} → <select data-campo="kitElecciones" data-indice="{{j}}">{{#each opcionesSel}}<option value="{{o}}" {{#if selected}}selected{{/if}}>{{o}}</option>{{/each}}</select>{{/if}}
+      {{#if nombre}}<em>→ {{nombre}}</em>{{/if}}</li>{{/each}}
+  </ul>
+  {{/if}}
+  {{/if}}
+
+  {{#if p8}}
+  <h2 class="pdr-titulo">11. Santo patrón</h2>
+  <a class="pdr-boton" data-action="tirarTabla" data-tabla="santo"><i class="fa-solid fa-dice-d20"></i> Tirar 1d20</a>
+  <select data-campo="santo"><option value="">— o elige —</option>{{#each santos}}<option value="{{i}}" {{#if selected}}selected{{/if}}>{{n}}. {{nombre}} ({{patronazgo}})</option>{{/each}}</select>
+  {{#if santo}}<p class="pdr-resultado-paso"><strong>{{santo.[0]}}</strong> · Patronazgo: {{santo.[1]}} · Reliquia: {{santo.[2]}} ({{santo.[3]}})</p>{{/if}}
+  {{/if}}
+
+  {{#if p9}}
+  <h2 class="pdr-titulo">12. ¡Empieza a jugar!</h2>
+  <div class="pdr-dos-columnas">
+    <table class="pdr-tabla-creacion"><tbody>
+      {{#each atributos}}<tr><td>{{label}}</td><td><strong>{{total}}</strong></td></tr>{{/each}}
+      {{#each salvaciones}}<tr><td>{{label}}</td><td><strong>{{total}}</strong></td></tr>{{/each}}
+      <tr><td>Salud</td><td><strong>{{saludTotal}}</strong></td></tr>
+      <tr><td>Heridas máximas</td><td><strong>{{heridasMax}}</strong></td></tr>
+      <tr><td>Pesar (mín.)</td><td><strong>{{pesarMin}}</strong></td></tr>
+      <tr><td>Resolución</td><td><strong>{{resolucionTotal}}</strong></td></tr>
+      <tr><td>Fe</td><td><strong>{{feTotal}}</strong></td></tr>
+    </tbody></table>
+    <div>
+      <p><strong>Clase:</strong> {{#if clase}}{{clase.name}}{{else}}—{{/if}}</p>
+      <p><strong>Vicio:</strong> {{#if vicio}}{{vicio.[1]}}{{else}}—{{/if}}</p>
+      <p><strong>Oficio:</strong> {{#if oficio}}{{oficio.nombre}}{{else}}—{{/if}}</p>
+      <p><strong>Trasfondo:</strong> {{#if trasfondo}}{{trasfondo.texto}}{{else}}—{{/if}}</p>
+      <p><strong>Habilidades:</strong> {{#each resumenHab}}{{texto}}{{#unless @last}}, {{/unless}}{{/each}}</p>
+      {{#if avisosPrerreq.length}}<p class="pdr-aviso">{{#each avisosPrerreq}}{{this}} {{/each}}</p>{{/if}}
+      <p><strong>Monedas:</strong> {{e.monedas}}{{#if trasfondo.monedas}} + {{trasfondo.monedas}}{{/if}}</p>
+      <p><strong>Santo:</strong> {{#if santo}}{{santo.[0]}}{{else}}—{{/if}}</p>
+    </div>
+  </div>
+  <a class="pdr-boton grande" data-action="finalizar"><i class="fa-solid fa-check"></i> Crear el personaje</a>
+  {{/if}}
+  </div>
+  <footer class="pdr-pie-pasos">
+    {{#unless esPrimero}}<a class="pdr-boton" data-action="paso" data-delta="-1"><i class="fa-solid fa-arrow-left"></i> Anterior</a>{{/unless}}
+    {{#unless esUltimo}}<a class="pdr-boton" data-action="paso" data-delta="1">Siguiente <i class="fa-solid fa-arrow-right"></i></a>{{/unless}}
+  </footer>
+</div>

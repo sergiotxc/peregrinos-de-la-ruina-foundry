@@ -1,0 +1,55 @@
+{
+  "_id": "SqyFKZ3Qqm3NYEG9",
+  "name": "Bendito",
+  "type": "plegaria",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "tipo": "escrita",
+    "longitud": "",
+    "efecto": "Suma 5 a Fe.",
+    "duracion": "Activa hasta que sea destruida",
+    "coste": "350",
+    "descripcion": "<p><strong>Efecto:</strong> Suma 5 a Fe.</p><p><strong>Coste:</strong> 350</p><p>Algunas plegarias sirven para la devoción y el sosiego, mientras que otras son armas poderosas contra las huestes demoníacas. Las plegarias escritas se pueden usar con armas y armaduras para infligir daño adicional y añadir protección. Estas plegarias se inscriben en scriptoriums sagrados sobre pergaminos benditos y cintas con tintas sagradas y tintes preparados en secreto. Los demonios enviados al Infierno por estas plegarias recuerdan las palabras, las retuercen y se burlan de ellas, haciendo en que pierdan su poder con el tiempo. Cada vez que se usa el poder de una plegaria escrita, tira 1d100: si el resultado es 99, la plegaria se consume en fuego y queda destruida. La mayoría de las plegarias escritas están activas hasta que son destruidas.</p>",
+    "mods": [
+      {
+        "clave": "fe",
+        "valor": 5,
+        "modo": "bono",
+        "habilidad": "",
+        "condicion": "",
+        "soloCuerpo": false,
+        "danoDemonios": "",
+        "hiereDemonios": false
+      }
+    ],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "4pcG4XMz7Y5h7LeV",
+  "sort": 2,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!SqyFKZ3Qqm3NYEG9"
+}

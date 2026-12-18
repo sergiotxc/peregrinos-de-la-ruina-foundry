@@ -1,0 +1,88 @@
+{
+  "_id": "jzjYLYyu1sB3rHzS",
+  "name": "Nadar/Ahogarse",
+  "type": "afliccion",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "tipo": "estado",
+    "gravedad": "",
+    "efecto": "Se debe hacer una salvación de Cuerpo cada 10 minutos para seguir nadando. Esta salvación tiene (D) si llevas armadura o ropas pesadas. Una salvación fallida recibe 1d5 de Pesar.  Una persona que dese",
+    "duracion": "",
+    "activa": true,
+    "desventajas": [],
+    "criticosAPifias": false,
+    "desesperacionConD": false,
+    "descripcion": "<ul><li>Se debe hacer una salvación de Cuerpo cada 10 minutos para seguir nadando. Esta salvación tiene (D) si llevas armadura o ropas pesadas. Una salvación fallida recibe 1d5 de Pesar.</li><li>Una persona que desespere en el agua empieza a ahogarse. Alguien que esté ahogándose pierde una Herida cada minuto.</li></ul>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "salvacionPropia",
+        "etiqueta": "Salvación de Cuerpo (cada 10 minutos)",
+        "formula": "",
+        "clave": "cuerpo",
+        "nombre": "",
+        "texto": "",
+        "objetivo": "propio",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "1d5",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": "Una persona que desespere en el agua empieza a ahogarse."
+      },
+      {
+        "tipo": "herida",
+        "etiqueta": "Ahogándose: pierde una Herida (cada minuto)",
+        "formula": "",
+        "clave": "",
+        "nombre": "",
+        "texto": "",
+        "objetivo": "propio",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "spTqj5WpGRhsd7MS",
+  "sort": 4,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!jzjYLYyu1sB3rHzS"
+}

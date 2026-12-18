@@ -1,0 +1,119 @@
+{
+  "_id": "ZMumI6KQyGPbJfYU",
+  "name": "Campesino",
+  "type": "criatura",
+  "img": "icons/svg/mystery-man.svg",
+  "folder": "LkG1xrKNu4xuS8Zo",
+  "sort": 27,
+  "system": {
+    "grupo": "Gente",
+    "combate": 25,
+    "instinto": 30,
+    "pa": {
+      "value": 1,
+      "max": 1
+    },
+    "heridas": {
+      "value": 0,
+      "max": 1
+    },
+    "salud": {
+      "value": 10,
+      "max": 10
+    },
+    "ee": {
+      "value": 0,
+      "max": 0
+    },
+    "nivelDemonio": 0,
+    "feEspectadores": 0,
+    "heridasExtra": "",
+    "pagina": "63",
+    "origen": "basico",
+    "descripcion": "<p class=\"pdr-stat\"><strong>C: 25 · PA: 1 · I: 30 · H: 1(10)</strong></p><p><strong>Ataques:</strong> Arma como su arma (Daño como su arma (según las tablas de equipo).)</p>",
+    "demonio": false
+  },
+  "items": [
+    {
+      "_id": "jFB0buGKXMkGTUXx",
+      "name": "Arma",
+      "type": "ataque",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "tirada": "combate",
+        "modo": "",
+        "herida": "",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "@arma",
+        "especial": "Daño como su arma (según las tablas de equipo).",
+        "descripcion": "<p>Daño como su arma (según las tablas de equipo).</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!ZMumI6KQyGPbJfYU.jFB0buGKXMkGTUXx"
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "prototypeToken": {
+    "name": "Campesino",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "bar2": {
+      "attribute": "heridas"
+    },
+    "texture": {
+      "src": "icons/svg/mystery-man.svg"
+    },
+    "width": 1,
+    "height": 1,
+    "sight": {
+      "enabled": false
+    }
+  },
+  "_key": "!actors!ZMumI6KQyGPbJfYU"
+}

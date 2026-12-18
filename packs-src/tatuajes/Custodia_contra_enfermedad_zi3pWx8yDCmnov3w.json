@@ -1,0 +1,65 @@
+{
+  "_id": "zi3pWx8yDCmnov3w",
+  "name": "Custodia contra enfermedad",
+  "type": "tatuaje",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "efecto": "Vuelve a tirar un resultado de enfermedad una vez por día.",
+    "coste": "200",
+    "sesiones": 1,
+    "apariencia": "Runas de constitución.",
+    "origen": "basico",
+    "descripcion": "<p><strong>Efecto:</strong> Vuelve a tirar un resultado de enfermedad una vez por día.</p><p><strong>Coste:</strong> 200 por sesión · <strong>Sesiones:</strong> 1</p><p><strong>Apariencia:</strong> Runas de constitución.</p><p><em>Hay tatuadores en las grandes ciudades que hacen un buen negocio poniendo arte en la piel. Sin embargo, hay pocos artistas que conozcan el secreto de los tatuajes de poder. Los poderes de los tatuajes del mismo tipo no se acumulan. «Llamada a las huestes» otorgará el bonificador a la invocación a un ángel diferente por cada tatuaje. Si un tatuaje lleva varias sesiones, el precio se aplica a cada sesión (por ejemplo, «Aproximación diferida» costará en total 1000 monedas).</em></p>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "enfermedad",
+        "etiqueta": "Usar: volver a tirar la enfermedad",
+        "formula": "",
+        "clave": "",
+        "nombre": "",
+        "texto": "",
+        "objetivo": "propio",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": true,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 8,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!zi3pWx8yDCmnov3w"
+}

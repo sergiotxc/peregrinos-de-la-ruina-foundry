@@ -1,0 +1,48 @@
+{
+  "_id": "ba909m1snAMrK991",
+  "name": "Vil cacofonía",
+  "type": "poder",
+  "img": "icons/svg/terror.svg",
+  "system": {
+    "tirada": "",
+    "modo": "",
+    "herida": "",
+    "ignoraPA": 0,
+    "paExtra": 0,
+    "porNivel": "",
+    "extraImpar": "",
+    "objetivos": "",
+    "sangrado": 0,
+    "heridaGolpe": "",
+    "heridaGolpeColumna": "",
+    "danoExtra": "",
+    "danoExtraTexto": "",
+    "tiradaLibre": "",
+    "tiradaLibreTexto": "",
+    "salvacion": {
+      "clave": "",
+      "dano": "siempre",
+      "perdidaClave": "",
+      "perdida": "",
+      "pesar": "",
+      "herida": "",
+      "heridaColumna": "",
+      "texto": ""
+    },
+    "dano": "",
+    "descripcion": "<p>Un ataque mental, físico y espiritual combinado en un único envite psíquico. Las viles cacofonías pueden hacer daño a la Salud, el Intelecto, la Resolución o incluso la Fe dependiendo de lo que se indique en la entrada del bestiario.</p>"
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 19,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!ba909m1snAMrK991"
+}

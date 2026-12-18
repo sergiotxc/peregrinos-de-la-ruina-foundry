@@ -1,0 +1,54 @@
+{
+  "_id": "DS93koOS6AuByw49",
+  "name": "Húmero (en un cetro metálico) de Fedalin de Merone",
+  "type": "reliquia",
+  "img": "icons/svg/holy-shield.svg",
+  "system": {
+    "santo": "Fedalin de Merone",
+    "patronazgo": "Lengua escrita",
+    "poder": "+1d5 de daño a los demonios",
+    "resonancia": 2,
+    "descripcion": "<p><strong>Santo:</strong> Fedalin de Merone · <strong>Patronazgo:</strong> Lengua escrita</p><p><strong>Reliquia:</strong> Húmero (en un cetro metálico) · <strong>Poder:</strong> +1d5 de daño a los demonios · <strong>Resonancia:</strong> 2</p><p><em>La resonancia es el poder emitido por las reliquias. Muchos espíritus creen que pueden usar ese poder para trascender el plano mortal que los mantiene atrapados o regresar a una forma física. La resonancia de todas las reliquias que lleve un grupo se suma y se aplica al porcentaje de encontrarse con fantasmas y espíritus en ruinas.</em></p>",
+    "mods": [
+      {
+        "clave": "",
+        "valor": 0,
+        "modo": "bono",
+        "habilidad": "",
+        "condicion": "",
+        "soloCuerpo": false,
+        "danoDemonios": "1d5",
+        "hiereDemonios": false
+      }
+    ],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 4,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!DS93koOS6AuByw49"
+}

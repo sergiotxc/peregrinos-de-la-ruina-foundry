@@ -1,0 +1,66 @@
+{
+  "_id": "AvClspuQ3cf2MIeC",
+  "name": "Caballo",
+  "type": "equipo",
+  "img": "icons/svg/pawprint.svg",
+  "system": {
+    "categoria": "animal",
+    "cantidad": 1,
+    "coste": "120",
+    "efecto": "Estadísticas: C: 40 cascos 1d5 daño PA: 0 I: 50 H: 2(15)",
+    "caracteristica": "",
+    "origen": "basico",
+    "descripcion": "<p><strong>Efecto:</strong> Estadísticas: C: 40 cascos 1d5 daño PA: 0 I: 50 H: 2(15)</p><p><strong>Coste:</strong> 120</p>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "criatura",
+        "etiqueta": "Crear la ficha de Caballo",
+        "formula": "",
+        "clave": "",
+        "nombre": "Caballo",
+        "texto": "",
+        "objetivo": "propio",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!AvClspuQ3cf2MIeC"
+}

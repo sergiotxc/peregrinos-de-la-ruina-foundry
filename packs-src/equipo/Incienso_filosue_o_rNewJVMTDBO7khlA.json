@@ -1,0 +1,106 @@
+{
+  "_id": "rNewJVMTDBO7khlA",
+  "name": "Incienso filosueño",
+  "type": "equipo",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "categoria": "incienso",
+    "cantidad": 1,
+    "coste": "80",
+    "efecto": "El usuario entra en un profundo sueño reparador durante 3d5 horas, reduce su Pesar en 2 y recupera 2d10 de Salud.",
+    "caracteristica": "",
+    "origen": "basico",
+    "descripcion": "<p><strong>Efecto:</strong> El usuario entra en un profundo sueño reparador durante 3d5 horas, reduce su Pesar en 2 y recupera 2d10 de Salud.</p><p><strong>Coste:</strong> 80</p>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "curar",
+        "etiqueta": "Despertar: +2d10 de Salud",
+        "formula": "2d10",
+        "clave": "",
+        "nombre": "",
+        "texto": "",
+        "objetivo": "propio",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      },
+      {
+        "tipo": "pesar",
+        "etiqueta": "Despertar: −2 de Pesar",
+        "formula": "2",
+        "clave": "",
+        "nombre": "",
+        "texto": "",
+        "objetivo": "propio",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "-",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      },
+      {
+        "tipo": "tirada",
+        "etiqueta": "",
+        "formula": "3d5",
+        "clave": "",
+        "nombre": "",
+        "texto": "horas de sueño",
+        "objetivo": "propio",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 1,
+      "max": 1
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!rNewJVMTDBO7khlA"
+}

@@ -1,0 +1,87 @@
+{
+  "_id": "NHOCjITXDSRjyTdb",
+  "name": "Daga",
+  "type": "arma",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "modos": [
+      {
+        "nombre": "Tajo (cortante)",
+        "dano": "1d5x5",
+        "herida": "cortante",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "distancia": false,
+        "sangrado": 0,
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        }
+      },
+      {
+        "nombre": "Puñalada o lanzada (perforante)",
+        "dano": "1d5x5",
+        "herida": "perforante",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "distancia": false,
+        "sangrado": 0,
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        }
+      }
+    ],
+    "alcance": "Adyacente-Piedra",
+    "coste": "10",
+    "especial": "Cuerpo a cuerpo y a distancia. Explota: si sale un 5, vuelve a tirar el daño.",
+    "dosManos": false,
+    "cantidad": 1,
+    "equipada": false,
+    "categoria": "arma",
+    "origen": "basico",
+    "descripcion": "<p>Daga: 1d5 de daño. Tipo de daño: cortante o perforante. Especial: cuerpo a cuerpo y a distancia. Explota.</p><p><strong>Daño:</strong> 1d5 · <strong>Alcance:</strong> Adyacente - a tiro de piedra · <strong>Coste:</strong> 10 · <strong>Herida:</strong> cortante</p><p><strong>Especial:</strong> Cuerpo a cuerpo y a distancia. Explota: si sale un 5, vuelve a tirar el daño.</p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": "Lm3C3A9Ldi0gg6Ik",
+  "sort": 4,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!NHOCjITXDSRjyTdb"
+}

@@ -1,0 +1,223 @@
+{
+  "_id": "R7Np3UP2xwUVVPtc",
+  "name": "Pushermun: efecto",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "diZS167qBFO0tCuP",
+      "type": "text",
+      "name": "",
+      "description": "Alucinaciones: (D) en las salvaciones de Cordura durante 1 día.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!R7Np3UP2xwUVVPtc.diZS167qBFO0tCuP"
+    },
+    {
+      "_id": "h39ayGBxhtc9RoXZ",
+      "type": "text",
+      "name": "",
+      "description": "Paranoia: (D) en las salvaciones de Miedo durante 1 día.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!R7Np3UP2xwUVVPtc.h39ayGBxhtc9RoXZ"
+    },
+    {
+      "_id": "R7oJ5gYdOhAQxMOT",
+      "type": "text",
+      "name": "",
+      "description": "Somnolencia: (D) en las salvaciones de Agilidad durante 1 día.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!R7Np3UP2xwUVVPtc.R7oJ5gYdOhAQxMOT"
+    },
+    {
+      "_id": "7GH09eZYaogpngjp",
+      "type": "text",
+      "name": "",
+      "description": "Desapego: (D) en las salvaciones de Resolución durante 1 día.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!R7Np3UP2xwUVVPtc.7GH09eZYaogpngjp"
+    },
+    {
+      "_id": "YoZdPzYbWtWmykdG",
+      "type": "text",
+      "name": "",
+      "description": "Confianza: tiradas de Presencia con (V), pero tiradas de Intelecto con (D) durante 1d5 horas.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!R7Np3UP2xwUVVPtc.YoZdPzYbWtWmykdG"
+    },
+    {
+      "_id": "LS4LzFMfYKAomNIR",
+      "type": "text",
+      "name": "",
+      "description": "Manía: salvaciones de Miedo con (V), pero salvaciones de Cordura con (D) durante 1d5 horas.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!R7Np3UP2xwUVVPtc.LS4LzFMfYKAomNIR"
+    },
+    {
+      "_id": "gxgaY9lJENDNHRdc",
+      "type": "text",
+      "name": "",
+      "description": "Adrenalina: tiradas de Fuerza, Combate o Agilidad con (V), pero salvaciones de Cuerpo con (D) durante 1d5 horas.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!R7Np3UP2xwUVVPtc.gxgaY9lJENDNHRdc"
+    },
+    {
+      "_id": "N4KNmaFM8FyuyHDA",
+      "type": "text",
+      "name": "",
+      "description": "Concentración: (V) en las siguientes 1d5 tiradas. Después, (D) en todas las tiradas hasta que el efecto de la droga pase al cabo de 1d5 horas.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!R7Np3UP2xwUVVPtc.N4KNmaFM8FyuyHDA"
+    },
+    {
+      "_id": "fGc16M9LGMOr2OHg",
+      "type": "text",
+      "name": "",
+      "description": "Alivio del dolor: recuperas 1d5 de Salud. Cuando el efecto de la droga pase al cabo de 1d5 horas, pierdes 1 de Salud.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!R7Np3UP2xwUVVPtc.fGc16M9LGMOr2OHg"
+    },
+    {
+      "_id": "3TDKicxFIgs4CLbx",
+      "type": "text",
+      "name": "",
+      "description": "Euforia: reduce el Pesar en 1d5. Cuando el efecto de la droga pase al cabo de 1d5 horas, aumenta el Pesar en 1d5 y haz una tirada de desesperación.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!R7Np3UP2xwUVVPtc.3TDKicxFIgs4CLbx"
+    }
+  ],
+  "folder": "tC09hQ8dJHRS6qGi",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!R7Np3UP2xwUVVPtc"
+}

@@ -1,0 +1,143 @@
+{
+  "_id": "BvYYV3rlbgoZHsPv",
+  "name": "Localización de golpe",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "Regla opcional.",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "dCzTahWe0xdel4OG",
+      "type": "text",
+      "name": "",
+      "description": "Cabeza",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!BvYYV3rlbgoZHsPv.dCzTahWe0xdel4OG"
+    },
+    {
+      "_id": "aRLLeFJdhRMUR8TI",
+      "type": "text",
+      "name": "",
+      "description": "Torso",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!BvYYV3rlbgoZHsPv.aRLLeFJdhRMUR8TI"
+    },
+    {
+      "_id": "1UW0dfgIHjmFggjd",
+      "type": "text",
+      "name": "",
+      "description": "Brazo izquierdo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!BvYYV3rlbgoZHsPv.1UW0dfgIHjmFggjd"
+    },
+    {
+      "_id": "aZ0td0yJSgzaPb0K",
+      "type": "text",
+      "name": "",
+      "description": "Brazo derecho",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!BvYYV3rlbgoZHsPv.aZ0td0yJSgzaPb0K"
+    },
+    {
+      "_id": "06qqVaMsn3YKgCLk",
+      "type": "text",
+      "name": "",
+      "description": "Pierna izquierda",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!BvYYV3rlbgoZHsPv.06qqVaMsn3YKgCLk"
+    },
+    {
+      "_id": "1fgvfzY2NlgdesTx",
+      "type": "text",
+      "name": "",
+      "description": "Pierna derecha",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!BvYYV3rlbgoZHsPv.1fgvfzY2NlgdesTx"
+    }
+  ],
+  "folder": "MBrUflXxNcCH01r4",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!BvYYV3rlbgoZHsPv"
+}

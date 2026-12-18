@@ -1,0 +1,64 @@
+{
+  "_id": "EwLOtxk9sPZyCeX5",
+  "name": "Sangre victoriosa de Binjeer el Benevolente",
+  "type": "reliquia",
+  "img": "icons/svg/holy-shield.svg",
+  "system": {
+    "santo": "Binjeer el Benevolente",
+    "patronazgo": "Curación",
+    "poder": "+3d5 de curación por vial",
+    "resonancia": 4,
+    "descripcion": "<p><strong>Santo:</strong> Binjeer el Benevolente · <strong>Patronazgo:</strong> Curación</p><p><strong>Reliquia:</strong> Sangre victoriosa · <strong>Poder:</strong> +3d5 de curación por vial · <strong>Resonancia:</strong> 4</p><p><em>La resonancia es el poder emitido por las reliquias. Muchos espíritus creen que pueden usar ese poder para trascender el plano mortal que los mantiene atrapados o regresar a una forma física. La resonancia de todas las reliquias que lleve un grupo se suma y se aplica al porcentaje de encontrarse con fantasmas y espíritus en ruinas.</em></p>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "curar",
+        "etiqueta": "Usar un vial: curar 3d5",
+        "formula": "3d5",
+        "clave": "",
+        "nombre": "",
+        "texto": "",
+        "objetivo": "objetivos",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 1,
+      "max": 1
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!EwLOtxk9sPZyCeX5"
+}

@@ -1,0 +1,47 @@
+{
+  "_id": "5tD1FcncU4NHarq2",
+  "name": "El lamento",
+  "type": "afliccion",
+  "img": "icons/svg/biohazard.svg",
+  "system": {
+    "tipo": "plaga",
+    "gravedad": "",
+    "efecto": "La sangre no se coagula y sale por ojos, orejas, nariz y boca hasta que al enfermo no le queda ni una gota.",
+    "duracion": "",
+    "activa": true,
+    "desventajas": [],
+    "criticosAPifias": false,
+    "desesperacionConD": false,
+    "descripcion": "<p>La sangre no se coagula y sale por ojos, orejas, nariz y boca hasta que al enfermo no le queda ni una gota.</p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "qDo1vnQKtqWqOyaC",
+  "sort": 15,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!5tD1FcncU4NHarq2"
+}

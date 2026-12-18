@@ -1,0 +1,123 @@
+{
+  "_id": "PDyp8vloBaDcnltR",
+  "name": "Kit: Mercader",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d5",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "UwKPU9eAJQBdB3yn",
+      "type": "text",
+      "name": "",
+      "description": "Chaleco de calidad (PA 1), carrillo de mano, gorra de cuero (4), guantes de cuero (5)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!PDyp8vloBaDcnltR.UwKPU9eAJQBdB3yn"
+    },
+    {
+      "_id": "J3mHwyOqz7bjxvUn",
+      "type": "text",
+      "name": "",
+      "description": "Ropa de lino (PA 1), burro, mochila, gancho metálico decorativo (14)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!PDyp8vloBaDcnltR.J3mHwyOqz7bjxvUn"
+    },
+    {
+      "_id": "8ztNsac8mcobYwsS",
+      "type": "text",
+      "name": "",
+      "description": "Armadura de cuero (PA 3), carro, burro, urnas de barro grandes (4), cofre pequeño",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!PDyp8vloBaDcnltR.8ztNsac8mcobYwsS"
+    },
+    {
+      "_id": "Hg7HsPUt0q4fxvEp",
+      "type": "text",
+      "name": "",
+      "description": "Ropa de viaje (PA 1), estatuillas de santos de hueso (11), mochila, saco",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!PDyp8vloBaDcnltR.Hg7HsPUt0q4fxvEp"
+    },
+    {
+      "_id": "CG5hKx2PpaeHBXzz",
+      "type": "text",
+      "name": "",
+      "description": "Túnicas (PA 1), flauta de madera, bastón (1d5), vasijas de cobre (8), mochila",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!PDyp8vloBaDcnltR.CG5hKx2PpaeHBXzz"
+    }
+  ],
+  "folder": "pdoPGk60OMAUEq2H",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!PDyp8vloBaDcnltR"
+}

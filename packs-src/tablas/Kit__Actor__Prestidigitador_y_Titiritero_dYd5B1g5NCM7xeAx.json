@@ -1,0 +1,123 @@
+{
+  "_id": "dYd5B1g5NCM7xeAx",
+  "name": "Kit: Actor, Prestidigitador y Titiritero",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d5",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "Obukdj5QOzRXrDFO",
+      "type": "text",
+      "name": "",
+      "description": "Daga (1d5), atuendo llamativo (PA 1), cartas (adivinación), rollo de tela (2), incensario",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!dYd5B1g5NCM7xeAx.Obukdj5QOzRXrDFO"
+    },
+    {
+      "_id": "d0SaoqcSnSCdPZwb",
+      "type": "text",
+      "name": "",
+      "description": "Garrote (1d5), túnica (PA 1), ropa de gala (PA 1), herramientas de oficio, raciones (3)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!dYd5B1g5NCM7xeAx.d0SaoqcSnSCdPZwb"
+    },
+    {
+      "_id": "eKUuIdompiDSJD01",
+      "type": "text",
+      "name": "",
+      "description": "Espada de atrezo, disfraz (3, PA 1), maquillaje, velas (3), agua bendita, dados",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!dYd5B1g5NCM7xeAx.eKUuIdompiDSJD01"
+    },
+    {
+      "_id": "wabRsBeeGkfiruem",
+      "type": "text",
+      "name": "",
+      "description": "Honda (1d5), túnica (PA 1), herramientas de oficio, maquillaje, libro de obras de teatro",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!dYd5B1g5NCM7xeAx.wabRsBeeGkfiruem"
+    },
+    {
+      "_id": "Ap0vJlFAE1CfMe2W",
+      "type": "text",
+      "name": "",
+      "description": "Dardos (8, 1d5), ropa (PA 1), libro de trucos, cartas (juego), canicas (25)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!dYd5B1g5NCM7xeAx.Ap0vJlFAE1CfMe2W"
+    }
+  ],
+  "folder": "pdoPGk60OMAUEq2H",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!dYd5B1g5NCM7xeAx"
+}

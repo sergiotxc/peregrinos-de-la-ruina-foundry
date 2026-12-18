@@ -1,0 +1,223 @@
+{
+  "_id": "gVIuKNZSNZPbD2WI",
+  "name": "Heridas: Masivo",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "Recibir una Herida: 1d10 en la columna del tipo de daño. Golpe crítico: 1d5. La gravedad y el resultado del d10 pueden usarse como una pauta aproximada de cuántas semanas de recuperación hacen falta. Consulta «Curación y convalecencia» en las reglas.",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "04X7JoXiMcgfizdW",
+      "type": "text",
+      "name": "",
+      "description": "<strong>N/A:</strong> Náuseas: (D) en la siguiente acción.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!gVIuKNZSNZPbD2WI.04X7JoXiMcgfizdW"
+    },
+    {
+      "_id": "3TaWIDWr5tcHBw5l",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Menor:</strong> Esguince: (D) al usar esa extremidad 1d5+2 días.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!gVIuKNZSNZPbD2WI.3TaWIDWr5tcHBw5l"
+    },
+    {
+      "_id": "05IdzwTuPhGiVn6j",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Menor:</strong> Dedo roto y sangrado (2).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!gVIuKNZSNZPbD2WI.05IdzwTuPhGiVn6j"
+    },
+    {
+      "_id": "GDcfTZU4oaF45D6v",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Menor:</strong> Extremidad rota y sangrado (3).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!gVIuKNZSNZPbD2WI.GDcfTZU4oaF45D6v"
+    },
+    {
+      "_id": "lkvcCzT6i12V2b5N",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mayor:</strong> Extremidad rota y sangrado (4).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!gVIuKNZSNZPbD2WI.lkvcCzT6i12V2b5N"
+    },
+    {
+      "_id": "8blVC0ZA5cS9emoK",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mayor:</strong> Daño interno: sangrado (5).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!gVIuKNZSNZPbD2WI.8blVC0ZA5cS9emoK"
+    },
+    {
+      "_id": "RAIdUogmeGfWoH5E",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mayor:</strong> Extremidad cercenada: sangrado (6).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!gVIuKNZSNZPbD2WI.RAIdUogmeGfWoH5E"
+    },
+    {
+      "_id": "DbZIf8ngudpYZcy9",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Letal (tirada de muerte en 1d10 minutos):</strong> Empalamiento: sangrado (7).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!gVIuKNZSNZPbD2WI.DbZIf8ngudpYZcy9"
+    },
+    {
+      "_id": "41B6H9QH6Oceaxln",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Letal (tirada de muerte en 1d10 minutos):</strong> Evisceración: sangrado (8).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!gVIuKNZSNZPbD2WI.41B6H9QH6Oceaxln"
+    },
+    {
+      "_id": "8sgiCIA2cf1qcEj1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mortal (tirada de muerte):</strong> Daño corporal masivo: ¡muerto!",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!gVIuKNZSNZPbD2WI.8sgiCIA2cf1qcEj1"
+    }
+  ],
+  "folder": "DgfxkZmPQ4UJYyCP",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!gVIuKNZSNZPbD2WI"
+}

@@ -1,0 +1,423 @@
+{
+  "_id": "sR7bebtkgokgTKOG",
+  "name": "Tabla de desesperación",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "Solo se consulta si la tirada de desesperación falla (1d20 menor que el Pesar actual): se aplica el resultado del número que saliera. *Se cura estando convaleciente y usando el tratamiento que tenga más sentido (consulta «Curación y convalecencia» en las reglas).",
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "VwF0OD5FRaKKVoo0",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Fuerzas recobradas:</strong> (V) a todas las tiradas los siguientes 2d10 minutos. Reduce tu Pesar en 1d5.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!sR7bebtkgokgTKOG.VwF0OD5FRaKKVoo0"
+    },
+    {
+      "_id": "oz2jmsWChB8nPeNn",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Intranquilo:</strong> Recibes 1 de Pesar.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!sR7bebtkgokgTKOG.oz2jmsWChB8nPeNn"
+    },
+    {
+      "_id": "1WsvhskaTDmTg0Sk",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Histérico:</strong> Recibes 2 de Pesar. Los aliados próximos reciben 1 de Pesar.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!sR7bebtkgokgTKOG.1WsvhskaTDmTg0Sk"
+    },
+    {
+      "_id": "EIkCCcocgyKA2NjO",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Neurótico:</strong> Todas las acciones tienen (D) los próximos 1d10 minutos. Tu mínimo de Pesar sube en 1 permanentemente.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!sR7bebtkgokgTKOG.EIkCCcocgyKA2NjO"
+    },
+    {
+      "_id": "1DA0wUEz7GkkejsK",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Profecía:</strong> Recibes 1d5 de Pesar y Fe.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!sR7bebtkgokgTKOG.1DA0wUEz7GkkejsK"
+    },
+    {
+      "_id": "XOJbNeO0qc9A9Gye",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Crisis de fe:</strong> No puedes beneficiarte de plegarias pronunciadas.*",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!sR7bebtkgokgTKOG.XOJbNeO0qc9A9Gye"
+    },
+    {
+      "_id": "uobwvHIVMMt648B5",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Enfermo:</strong> Recibes una enfermedad, tira en la tabla de enfermedades.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!sR7bebtkgokgTKOG.uobwvHIVMMt648B5"
+    },
+    {
+      "_id": "cRl5YdUt3Xb4uZNa",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Pérdida de confianza:</strong> Pierdes el bonificador de una habilidad de tu elección.*",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!sR7bebtkgokgTKOG.cRl5YdUt3Xb4uZNa"
+    },
+    {
+      "_id": "QyIMZgdcNfygd3Ms",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Marcado:</strong> Un diablillo incitador se te engancha durante los siguientes 1d5 días y empieza a torcer tu mente.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!sR7bebtkgokgTKOG.QyIMZgdcNfygd3Ms"
+    },
+    {
+      "_id": "vZrU2eOpAAdLfYfA",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Desesperado:</strong> Todos los críticos se convierten en pifias.*",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!sR7bebtkgokgTKOG.vZrU2eOpAAdLfYfA"
+    },
+    {
+      "_id": "utCSpQerm2KTTm9n",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Agotado:</strong> Recibes el estado exhausto.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!sR7bebtkgokgTKOG.utCSpQerm2KTTm9n"
+    },
+    {
+      "_id": "8qIPcgtjQftGProA",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Pérdida de resolución:</strong> Todas las salvaciones de Resolución tienen (D).*",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!sR7bebtkgokgTKOG.8qIPcgtjQftGProA"
+    },
+    {
+      "_id": "4RtHrDAxk4EAuONz",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Pérdida de fe:</strong> Todas las salvaciones de Fe tienen (D).*",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        13,
+        13
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!sR7bebtkgokgTKOG.4RtHrDAxk4EAuONz"
+    },
+    {
+      "_id": "B8funzQLF0j7HIbD",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Melancolía:</strong> No respondes y te derrumbas durante 2d10 minutos. Reduce tu Pesar en 1d10.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        14,
+        14
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!sR7bebtkgokgTKOG.B8funzQLF0j7HIbD"
+    },
+    {
+      "_id": "75HEDd4PlvCooQkm",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mala conciencia:</strong> Haz una salvación de Miedo cada asalto durante una aparición angélica.*",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        15,
+        15
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!sR7bebtkgokgTKOG.75HEDd4PlvCooQkm"
+    },
+    {
+      "_id": "eCktURlKKrsOeMJd",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Atribulado:</strong> Haces las tiradas de desesperación con (D).*",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        16,
+        16
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!sR7bebtkgokgTKOG.eCktURlKKrsOeMJd"
+    },
+    {
+      "_id": "BzKhyV31Vwahb9dU",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Vicio adicional:</strong> Tira en la tabla de vicios y recibes uno nuevo que no tuvieras ya.*",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        17,
+        17
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!sR7bebtkgokgTKOG.BzKhyV31Vwahb9dU"
+    },
+    {
+      "_id": "bHaGAfD6hYYsKr93",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Te conocen:</strong> Es más probable que atraigas demonios porque ahora saben tu nombre.*",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        18,
+        18
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!sR7bebtkgokgTKOG.bHaGAfD6hYYsKr93"
+    },
+    {
+      "_id": "d53ELsRT7EWfs72g",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ataque al corazón:</strong> Tus Heridas máximas se reducen en 1, quedas exhausto y tu Pesar mínimo aumenta permanentemente en 1.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        19,
+        19
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!sR7bebtkgokgTKOG.d53ELsRT7EWfs72g"
+    },
+    {
+      "_id": "9OhVrHudPLT3vtka",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Poseído:</strong> Una presencia maligna se retuerce en tu cuerpo, mente y alma. Es necesario un exorcismo en los siguientes 1d5 días.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        20,
+        20
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!sR7bebtkgokgTKOG.9OhVrHudPLT3vtka"
+    }
+  ],
+  "folder": "MBrUflXxNcCH01r4",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!sR7bebtkgokgTKOG"
+}

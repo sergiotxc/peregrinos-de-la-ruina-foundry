@@ -1,0 +1,223 @@
+{
+  "_id": "hMQmfBDx3Vn5d99L",
+  "name": "Enfermedad: nombre (1.ª parte)",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "KgRfKPRzlMBCncpt",
+      "type": "text",
+      "name": "",
+      "description": "Ampollas",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!hMQmfBDx3Vn5d99L.KgRfKPRzlMBCncpt"
+    },
+    {
+      "_id": "1R9BfwfIx4Apxd5R",
+      "type": "text",
+      "name": "",
+      "description": "Fiebre",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!hMQmfBDx3Vn5d99L.1R9BfwfIx4Apxd5R"
+    },
+    {
+      "_id": "WcmzX0pk9uMkhUEo",
+      "type": "text",
+      "name": "",
+      "description": "Flujo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!hMQmfBDx3Vn5d99L.WcmzX0pk9uMkhUEo"
+    },
+    {
+      "_id": "EmP64dpLRSZNrs0f",
+      "type": "text",
+      "name": "",
+      "description": "Forúnculos",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!hMQmfBDx3Vn5d99L.EmP64dpLRSZNrs0f"
+    },
+    {
+      "_id": "lwQ7XIVE7embJBYr",
+      "type": "text",
+      "name": "",
+      "description": "Mal",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!hMQmfBDx3Vn5d99L.lwQ7XIVE7embJBYr"
+    },
+    {
+      "_id": "OgZ1bX0BouCwuEjy",
+      "type": "text",
+      "name": "",
+      "description": "Muerte",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!hMQmfBDx3Vn5d99L.OgZ1bX0BouCwuEjy"
+    },
+    {
+      "_id": "kKuGEgMyWCw2Ry9L",
+      "type": "text",
+      "name": "",
+      "description": "Sudores",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!hMQmfBDx3Vn5d99L.kKuGEgMyWCw2Ry9L"
+    },
+    {
+      "_id": "FEdUCgAN3yFDt3Qt",
+      "type": "text",
+      "name": "",
+      "description": "Temblores",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!hMQmfBDx3Vn5d99L.FEdUCgAN3yFDt3Qt"
+    },
+    {
+      "_id": "Ii1FrGKa0ak58pOF",
+      "type": "text",
+      "name": "",
+      "description": "Tos",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!hMQmfBDx3Vn5d99L.Ii1FrGKa0ak58pOF"
+    },
+    {
+      "_id": "xK8vwTiFp8NTurQN",
+      "type": "text",
+      "name": "",
+      "description": "Viruela",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!hMQmfBDx3Vn5d99L.xK8vwTiFp8NTurQN"
+    }
+  ],
+  "folder": "dG7h9bkNj1fAQlE4",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!hMQmfBDx3Vn5d99L"
+}

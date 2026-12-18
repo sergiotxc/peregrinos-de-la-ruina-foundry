@@ -1,0 +1,43 @@
+{
+  "_id": "cUUxzSmVFQslxXfH",
+  "name": "Guía del sistema en Foundry",
+  "pages": [
+    {
+      "_id": "mMCp1qbcDfwcGGpU",
+      "name": "Cómo usar este sistema",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<div class=\"pdr-diario\"><h2>Primeros pasos</h2>\n<ol>\n<li>Crea un actor de tipo <strong>Personaje</strong> y pulsa <strong>Crear personaje</strong> en la cabecera de la ficha. El asistente sigue los pasos del libro: atributos, clase, Salud, Pesar, Resolución y Fe, vicio, oficio previo, trasfondo, habilidades, monedas, kit y santo patrón. Puedes tirar o escribir los valores a mano.</li>\n<li>Los PNJ y monstruos están en el compendio <strong>Bestiario</strong> (tipo <em>Criatura</em>). Los mercenarios y otros empleados usan el tipo <strong>Empleado</strong>.</li>\n<li>Arrastra clases, habilidades, armas, armaduras, equipo, plegarias, tatuajes, reliquias o aflicciones desde los compendios a las fichas.</li>\n</ol>\n<h2>Tiradas</h2>\n<ul>\n<li>Pulsa el nombre de un atributo o salvación para tirar 1d100 bajo su valor. En las tiradas de atributo puedes sumar una habilidad (+10, +15 o +20) y elegir ventaja (V) o desventaja (D).</li>\n<li>El dado se lee de 00 a 99 (el «100» del d100 cuenta como 00). Los dobles (00, 11, 22…) son <strong>crítico</strong> si la tirada tiene éxito y <strong>pifia</strong> si falla.</li>\n<li>Cada fallo suma 1 de Pesar. Cada pifia obliga a una <strong>tirada de desesperación</strong> (1d20 ≥ Pesar actual); si falla, se aplica el resultado de la tabla de desesperación. Los efectos claros se aplican solos y los demás quedan anotados como aflicciones.</li>\n<li>Con ventaja o desventaja se tiran dos d100: se queda el mejor o el peor resultado (crítico &gt; éxito &gt; fallo &gt; pifia; a igualdad, el número más bajo cuenta como mejor).</li>\n<li>La fatiga y las aflicciones activas proponen la desventaja automáticamente en el diálogo de tirada.</li>\n<li>Al pulsar una habilidad en la lista, eliges el atributo con el que combinarla.</li>\n</ul>\n<h2>Combate</h2>\n<ul>\n<li><strong>Iniciativa:</strong> desde el registro de combate. Los personajes tiran Agilidad (los empleados, Instinto): con éxito obtienen 30 y actúan antes que los enemigos (20); si fallan, 10. Fallar la iniciativa no suma Pesar ni provoca desesperación.</li>\n<li><strong>Ataque:</strong> pulsa el modo de ataque del arma (por ejemplo, la lanza tiene cuerpo a cuerpo y a distancia). Si aciertas, la tarjeta ofrece <em>Tirar daño</em>; con crítico, además <em>Golpe crítico</em> (1d5 en la tabla de Heridas, columna del tipo de daño, aplicado al adversario).</li>\n<li><strong>Aplicar daño:</strong> marca como objetivo (o selecciona) los tokens y pulsa <em>Aplicar a objetivos</em>. Se resta la PA (menos lo que ignore el arma), la armadura pierde 1 PA por golpe (más el extra del arma) y el escudo solo se rompe si decides que absorba todo el daño.</li>\n<li><strong>Salud y Heridas</strong> (personajes y criaturas): el daño baja la Salud; cuando llega a 0 se recibe la primera Herida y se tira 1d10 en la tabla de Heridas (en los personajes queda anotada en la pestaña <em>Estado</em> y su sangrado se suma). Desde entonces la Salud se queda en 0 y <strong>cualquier golpe</strong> es otra Herida directa, sin tirar en la tabla. Sin Heridas libres, el personaje hace la <strong>tirada de muerte</strong> (secreta para el Maestresala, que puede revelarla) y la criatura queda derrotada.</li>\n<li>En las criaturas, «H: 3(20)» significa 20 de Salud y 3 Heridas máximas.</li>\n<li>Exorcismo: la ficha de criatura tiene un contador de éxitos de exorcismo (EE).</li>\n<li>Sangrado: al empezar el turno de un personaje que sangra, el Maestresala recibe un botón para aplicarlo.</li>\n</ul>\n<h2>Descanso y experiencia</h2>\n<ul>\n<li>El botón <strong>Descanso</strong> abre las actividades de descanso: dormir (1d5 de Salud por cada 6 horas), reducir Pesar (el Pesar reducido se convierte en PX), mejorar Resolución o Fe, reparar armadura y quitar fatiga.</li>\n<li>Al llegar a los PX de cada nivel, el personaje sube automáticamente y recibe los PM correspondientes, que se gastan a mano.</li>\n</ul>\n<h2>Ajustes del sistema</h2>\n<p>En <em>Configuración del juego → Configurar ajustes → Peregrinos de la Ruina</em> puedes desactivar el Pesar automático, la tirada de desesperación automática y sus efectos, y decidir si todo el Pesar reducido da PX.</p>\n<h2>Macros</h2>\n<p>Arrastra un arma, habilidad o plegaria a la barra rápida para crear una macro. El compendio <strong>Macros</strong> incluye tiradas de atributos y salvaciones, desesperación, muerte, heridas, descanso y el asistente de creación (actúan sobre el token seleccionado o tu personaje asignado).</p>\n</div>"
+      },
+      "sort": 1000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!journal.pages!cUUxzSmVFQslxXfH.mMCp1qbcDfwcGGpU"
+    }
+  ],
+  "folder": null,
+  "sort": 1,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "categories": [],
+  "_key": "!journal!cUUxzSmVFQslxXfH"
+}

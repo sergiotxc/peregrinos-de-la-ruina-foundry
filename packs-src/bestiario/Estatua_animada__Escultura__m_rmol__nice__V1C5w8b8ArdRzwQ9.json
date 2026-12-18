@@ -1,0 +1,119 @@
+{
+  "_id": "V1C5w8b8ArdRzwQ9",
+  "name": "Estatua animada: Escultura (mármol/ónice)",
+  "type": "criatura",
+  "img": "icons/svg/terror.svg",
+  "folder": "NX8ZWKHmBfFSGIyX",
+  "sort": 41,
+  "system": {
+    "grupo": "Demonios menores",
+    "combate": 55,
+    "instinto": 35,
+    "pa": {
+      "value": 5,
+      "max": 5
+    },
+    "heridas": {
+      "value": 0,
+      "max": 2
+    },
+    "salud": {
+      "value": 20,
+      "max": 20
+    },
+    "ee": {
+      "value": 0,
+      "max": 3
+    },
+    "nivelDemonio": 0,
+    "feEspectadores": 0,
+    "heridasExtra": "",
+    "pagina": "71",
+    "origen": "basico",
+    "descripcion": "<p class=\"pdr-stat\"><strong>C: 55 · PA: 5 · I: 35 · H: 2(20) · EE: 3</strong></p><p>Los posesores pueden invadir estatuas y, en algunos casos extremos, hacer que la madera o la roca maciza se muevan. Dado que las estatuas por lo común son incapaces de moverse, los poderes demoníacos que usan suelen ser de un carácter más mental. Al ser exorcizados, los posesores que habitan las estatuas por lo general se desmaterializan y son enviados a los Infiernos.</p>\n<h3>Estatuas estáticas</h3>\n<p>Usa la misma PA, Heridas, Salud y EE que las estatuas animadas, pero con los siguientes poderes mentales en lugar de ataques físicos.</p>\n<p><strong>Telequinesis:</strong> Puede mover pequeños objetos y arrojarlos contra objetivos para causar daño. La primera vez que alguien vea esto debería hacer una salvación de Miedo o Cordura. Si alguien la falla, caerá de bruces por el terror y perderá uno o más asaltos.</p>\n<p><strong>Vil cacofonía:</strong> Horribles verdades y mentiras lanzadas silenciosamente contra objetivos adyacentes y a tiro de piedra. Debes pasar una salvación de Resolución o recibes 1d5 de daño y pierdes 1 de Resolución (además del punto de Pesar habitual que se recibe al fallar).</p><p><strong>Ataques:</strong> Puño o arma 2d10 (Puño 2d10 de daño o arma.)</p>",
+    "demonio": true
+  },
+  "items": [
+    {
+      "_id": "zXvmCiuQjnflgurb",
+      "name": "Puño o arma",
+      "type": "ataque",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "tirada": "combate",
+        "modo": "",
+        "herida": "contundente",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "2d10",
+        "especial": "Puño 2d10 de daño o arma.",
+        "descripcion": "<p>Puño 2d10 de daño o arma.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!V1C5w8b8ArdRzwQ9.zXvmCiuQjnflgurb"
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "prototypeToken": {
+    "name": "Estatua animada: Escultura (mármol/ónice)",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "bar2": {
+      "attribute": "heridas"
+    },
+    "texture": {
+      "src": "icons/svg/terror.svg"
+    },
+    "width": 1,
+    "height": 1,
+    "sight": {
+      "enabled": false
+    }
+  },
+  "_key": "!actors!V1C5w8b8ArdRzwQ9"
+}

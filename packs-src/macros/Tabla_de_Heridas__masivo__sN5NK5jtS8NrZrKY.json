@@ -1,0 +1,20 @@
+{
+  "_id": "sN5NK5jtS8NrZrKY",
+  "name": "Tabla de Heridas (masivo)",
+  "type": "script",
+  "command": "game.peregrinos.tablaHeridas(\"masivo\", \"1d10\");",
+  "img": "icons/svg/blood.svg",
+  "scope": "global",
+  "folder": null,
+  "sort": 14,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!macros!sN5NK5jtS8NrZrKY"
+}

@@ -1,0 +1,62 @@
+{
+  "_id": "JGJTxBK36WOiKm1p",
+  "name": "Mercader",
+  "type": "clase",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "bonos": {
+      "presencia": 20,
+      "cuerpo": 10,
+      "miedo": 10,
+      "cordura": 5,
+      "resolucion": 5
+    },
+    "libre": 0,
+    "heridas": 0,
+    "textoBonos": [
+      "+20 a Presencia",
+      "+10 a Cuerpo",
+      "+10 a Miedo",
+      "+5 a Cordura",
+      "+5 a Resolución"
+    ],
+    "iniciales": "Matemáticas y Regatear",
+    "inicialesOpciones": [
+      [
+        "Matemáticas"
+      ],
+      [
+        "Regatear"
+      ]
+    ],
+    "extra": "2 habilidades más a nivel aprendiz o una a nivel oficial, a su elección",
+    "monedas": "3d10*10",
+    "monedasTexto": "3d10 x 10",
+    "tituloPorQue": "¿Por qué cambiaste de oficio?",
+    "porQue": [
+      "Huiste con unos actores, pero no tenías otros talentos.",
+      "Aprendiste tu oficio de un pariente. ¿Quién era?",
+      "Encontraste un carro con mercancías y empezaste una nueva vida.",
+      "Era el oficio de tus padres, pero murieron en una plaga.",
+      "Simplemente te gusta tratar con otra gente y hacer conexiones."
+    ],
+    "kit": "Mercader",
+    "nota": "",
+    "origen": "basico",
+    "pagina": "7",
+    "descripcion": "<p>Un vendedor, ya sea un tendero de aldea, un buhonero errante o un comerciante que recorre la Ruta del Demonio.</p><p>Suman los siguientes bonificadores a sus atributos y salvaciones:</p><ul><li>+20 a Presencia</li><li>+10 a Cuerpo</li><li>+10 a Miedo</li><li>+5 a Cordura</li><li>+5 a Resolución</li></ul><p><strong>Habilidades iniciales:</strong> Matemáticas y Regatear</p><p><strong>Habilidades extra:</strong> 2 habilidades más a nivel aprendiz o una a nivel oficial, a su elección</p><p><strong>Monedas iniciales:</strong> 3d10 x 10</p><h3>¿Por qué cambiaste de oficio?</h3><table><thead><tr><th>1d5</th><th>¿Por qué cambiaste de oficio?</th></tr></thead><tbody><tr><td>1</td><td>Huiste con unos actores, pero no tenías otros talentos.</td></tr><tr><td>2</td><td>Aprendiste tu oficio de un pariente. ¿Quién era?</td></tr><tr><td>3</td><td>Encontraste un carro con mercancías y empezaste una nueva vida.</td></tr><tr><td>4</td><td>Era el oficio de tus padres, pero murieron en una plaga.</td></tr><tr><td>5</td><td>Simplemente te gusta tratar con otra gente y hacer conexiones.</td></tr></tbody></table>"
+  },
+  "effects": [],
+  "folder": "wZ5Lygaj3pf0wdv2",
+  "sort": 10,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!JGJTxBK36WOiKm1p"
+}

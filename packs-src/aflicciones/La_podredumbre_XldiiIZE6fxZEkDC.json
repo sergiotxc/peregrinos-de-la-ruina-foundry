@@ -1,0 +1,47 @@
+{
+  "_id": "XldiiIZE6fxZEkDC",
+  "name": "La podredumbre",
+  "type": "afliccion",
+  "img": "icons/svg/biohazard.svg",
+  "system": {
+    "tipo": "plaga",
+    "gravedad": "",
+    "efecto": "La podredumbre arraiga en los órganos internos llevando a la muerte. Los muertos se alzan y tratan de llenar sus cuerpos vacíos con la carne de los vivos.",
+    "duracion": "",
+    "activa": true,
+    "desventajas": [],
+    "criticosAPifias": false,
+    "desesperacionConD": false,
+    "descripcion": "<p>La podredumbre arraiga en los órganos internos llevando a la muerte. Los muertos se alzan y tratan de llenar sus cuerpos vacíos con la carne de los vivos.</p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "qDo1vnQKtqWqOyaC",
+  "sort": 13,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!XldiiIZE6fxZEkDC"
+}

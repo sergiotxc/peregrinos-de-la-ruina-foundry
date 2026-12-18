@@ -1,0 +1,56 @@
+{
+  "_id": "iKye5aHwvKBaZHrX",
+  "name": "Campesino",
+  "type": "clase",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "bonos": {
+      "combate": 5,
+      "fuerza": 10,
+      "agilidad": 10,
+      "cuerpo": 5,
+      "resolucion": 10
+    },
+    "libre": 0,
+    "heridas": 1,
+    "textoBonos": [
+      "+5 a Combate",
+      "+10 a Fuerza",
+      "+10 a Agilidad",
+      "+5 a Cuerpo",
+      "+10 a Resolución",
+      "+1 Herida"
+    ],
+    "iniciales": "3 habilidades a su elección a nivel aprendiz",
+    "inicialesOpciones": [],
+    "extra": "1 habilidades más a su elección a nivel oficial",
+    "monedas": "1d5*10",
+    "monedasTexto": "1d5 x 10",
+    "tituloPorQue": "¿Por qué cambiaste de oficio?",
+    "porQue": [
+      "Te despertaste sin recuerdos de tu vida anterior.",
+      "Te viste forzado a trabajar con tus manos a resultas de un proceso legal (secular o religioso).",
+      "La forma que tenías antes de ganarte la vida fue destruida por completo. ¿Cómo?",
+      "Odiabas tu trabajo anterior. ¿Por qué?",
+      "Es una penitencia autoimpuesta para escapar de tu pasado pecaminoso."
+    ],
+    "kit": "Campesino",
+    "nota": "",
+    "origen": "basico",
+    "pagina": "10",
+    "descripcion": "<p>Aquellos que trabajan la tierra, ofreciendo mano de obra, comida, suministros y equipo. Los labriegos y artesanos son la base de la sociedad, que se desplomaría en su ausencia.</p><p>Suman los siguientes bonificadores a sus atributos y salvaciones:</p><ul><li>+5 a Combate</li><li>+10 a Fuerza</li><li>+10 a Agilidad</li><li>+5 a Cuerpo</li><li>+10 a Resolución</li><li>+1 Herida</li></ul><p><strong>Habilidades iniciales:</strong> 3 habilidades a su elección a nivel aprendiz</p><p><strong>Habilidades extra:</strong> 1 habilidades más a su elección a nivel oficial</p><p><strong>Monedas iniciales:</strong> 1d5 x 10</p><h3>¿Por qué cambiaste de oficio?</h3><table><thead><tr><th>1d5</th><th>¿Por qué cambiaste de oficio?</th></tr></thead><tbody><tr><td>1</td><td>Te despertaste sin recuerdos de tu vida anterior.</td></tr><tr><td>2</td><td>Te viste forzado a trabajar con tus manos a resultas de un proceso legal (secular o religioso).</td></tr><tr><td>3</td><td>La forma que tenías antes de ganarte la vida fue destruida por completo. ¿Cómo?</td></tr><tr><td>4</td><td>Odiabas tu trabajo anterior. ¿Por qué?</td></tr><tr><td>5</td><td>Es una penitencia autoimpuesta para escapar de tu pasado pecaminoso.</td></tr></tbody></table>"
+  },
+  "effects": [],
+  "folder": "wZ5Lygaj3pf0wdv2",
+  "sort": 40,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!iKye5aHwvKBaZHrX"
+}

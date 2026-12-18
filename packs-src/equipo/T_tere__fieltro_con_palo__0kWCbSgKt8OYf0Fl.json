@@ -1,0 +1,45 @@
+{
+  "_id": "0kWCbSgKt8OYf0Fl",
+  "name": "Títere (fieltro con palo)",
+  "type": "equipo",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "categoria": "juglar",
+    "cantidad": 1,
+    "coste": "2-5",
+    "efecto": "",
+    "caracteristica": "",
+    "origen": "chain",
+    "descripcion": "<p><strong>Coste:</strong> 2-5</p><p><em>Fuente: Chain Censer #1 (traducción).</em></p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!0kWCbSgKt8OYf0Fl"
+}

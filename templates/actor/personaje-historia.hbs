@@ -1,0 +1,29 @@
+<section class="tab pdr-tab {{tab.cssClass}}" data-group="primary" data-tab="historia">
+  <div class="pdr-dos-columnas">
+    <div>
+      <h2 class="pdr-titulo">Vicio y reacción</h2>
+      <input type="text" name="system.vicio.nombre" value="{{system.vicio.nombre}}" placeholder="Vicio">
+      <textarea name="system.vicio.reaccion" rows="3" placeholder="Reacción">{{system.vicio.reaccion}}</textarea>
+      <label class="check pdr-etq-campo" data-tooltip="Algunas criaturas (el Mugiente) tienen (V) contra quien se presenta como mujer"><input type="checkbox" name="flags.peregrinos-ruina.mujer" {{#if esMujer}}checked{{/if}}> Se presenta como mujer</label>
+      <h2 class="pdr-titulo">Santo patrón</h2>
+      <textarea name="system.santo" rows="2">{{system.santo}}</textarea>
+    </div>
+    <div>
+      <h2 class="pdr-titulo">Trasfondo</h2>
+      <textarea name="system.trasfondo.texto" rows="2" placeholder="Trasfondo">{{system.trasfondo.texto}}</textarea>
+      <label class="pdr-etq-campo">Beneficio <input type="text" name="system.trasfondo.beneficio" value="{{system.trasfondo.beneficio}}"></label>
+      <label class="pdr-etq-campo">Defecto <input type="text" name="system.trasfondo.defecto" value="{{system.trasfondo.defecto}}"></label>
+      <h2 class="pdr-titulo">¿Por qué cambiaste de oficio?</h2>
+      <textarea name="system.porQue" rows="2">{{system.porQue}}</textarea>
+    </div>
+  </div>
+  {{#each items.clases}}
+  <div class="pdr-clase-ficha draggable" data-item-id="{{id}}">
+    <img src="{{img}}"><span><strong>{{name}}</strong> — <a data-action="editarItem">ver la clase</a></span>
+  </div>
+  {{/each}}
+  <h2 class="pdr-titulo">Biografía</h2>
+  {{formInput fields.biografia name="system.biografia" value=system.biografia enriched=biografiaHTML toggled=true}}
+  <h2 class="pdr-titulo">Notas</h2>
+  {{formInput fields.notas name="system.notas" value=system.notas enriched=notasHTML toggled=true}}
+</section>

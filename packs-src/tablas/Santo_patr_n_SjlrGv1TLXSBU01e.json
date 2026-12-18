@@ -1,0 +1,423 @@
+{
+  "_id": "SjlrGv1TLXSBU01e",
+  "name": "Santo patrón",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "La resonancia es el poder emitido por las reliquias. Muchos espíritus creen que pueden usar ese poder para trascender el plano mortal que los mantiene atrapados o regresar a una forma física. La resonancia de todas las reliquias que lleve un grupo se suma y se aplica al porcentaje de encontrarse con fantasmas y espíritus en ruinas.",
+  "formula": "1d20",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "zLS3SvJLGbjiZbOM",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Binjeer el Benevolente</strong> · Patronazgo: Curación · Reliquia: Sangre victoriosa · Poder: +3d5 de curación por vial · Resonancia: 4",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SjlrGv1TLXSBU01e.zLS3SvJLGbjiZbOM"
+    },
+    {
+      "_id": "ECY7FugIALElh5y8",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Peityr el Tallista</strong> · Patronazgo: Carpintería · Reliquia: Falange · Poder: +5 a carpintería · Resonancia: 2",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SjlrGv1TLXSBU01e.ECY7FugIALElh5y8"
+    },
+    {
+      "_id": "7nJyINXYlP8WaiaU",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Merthwyn el Cantor</strong> · Patronazgo: Canción · Reliquia: Lengua · Poder: +5 a canto · Resonancia: 2",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SjlrGv1TLXSBU01e.7nJyINXYlP8WaiaU"
+    },
+    {
+      "_id": "e4o2cG5kv1aLxarS",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Ulek el Ahogado</strong> · Patronazgo: Molineros · Reliquia: Varios huesos · Poder: +5 a Cuerpo · Resonancia: 3",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SjlrGv1TLXSBU01e.e4o2cG5kv1aLxarS"
+    },
+    {
+      "_id": "TWVluNU9QSGvVU98",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Fedalin de Merone</strong> · Patronazgo: Lengua escrita · Reliquia: Húmero (en un cetro metálico) · Poder: +1d5 de daño a los demonios · Resonancia: 2",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SjlrGv1TLXSBU01e.TWVluNU9QSGvVU98"
+    },
+    {
+      "_id": "yN3kNuhplcmDPyMu",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Dunast el Herrero</strong> · Patronazgo: Herrería · Reliquia: Mano · Poder: +5 a herrería · Resonancia: 2",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SjlrGv1TLXSBU01e.yN3kNuhplcmDPyMu"
+    },
+    {
+      "_id": "1MInG2LCrrJ2nmDS",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Jendaryn</strong> · Patronazgo: Navegación · Reliquia: Calavera · Poder: +5 a pilotar por mar · Resonancia: 2",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SjlrGv1TLXSBU01e.1MInG2LCrrJ2nmDS"
+    },
+    {
+      "_id": "akQ08Y14lmuSfKLI",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Dyszmare el Inocente</strong> · Patronazgo: Peregrinaciones y viajes · Reliquia: Falanges del pie · Poder: Vuelve a tirar un resultado de viaje · Resonancia: 3",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SjlrGv1TLXSBU01e.akQ08Y14lmuSfKLI"
+    },
+    {
+      "_id": "endGkt0cDotfZK2U",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Canterina la Bella</strong> · Patronazgo: Carreteros · Reliquia: Cincel · Poder: +5 a manitas · Resonancia: 2",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SjlrGv1TLXSBU01e.endGkt0cDotfZK2U"
+    },
+    {
+      "_id": "MxYD6ESs3hWYEKFj",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Rakhil de Bufarla</strong> · Patronazgo: Lenguaje y verdad · Reliquia: Huesos carpianos · Poder: +1 a lenguas · Resonancia: 4",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SjlrGv1TLXSBU01e.MxYD6ESs3hWYEKFj"
+    },
+    {
+      "_id": "U3eKccJegAT9Mqu5",
+      "type": "text",
+      "name": "",
+      "description": "<strong>El Bendito Tomarre</strong> · Patronazgo: Sacrificio y humildad · Reliquia: Cuenco de cobre · Poder: +5 a Fe · Resonancia: 4",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SjlrGv1TLXSBU01e.U3eKccJegAT9Mqu5"
+    },
+    {
+      "_id": "7qJXu3XFnkded4aY",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mo-el</strong> · Patronazgo: Caza · Reliquia: Puntas de flecha · Poder: +5 a tiro con arco · Resonancia: 3",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SjlrGv1TLXSBU01e.7qJXu3XFnkded4aY"
+    },
+    {
+      "_id": "vM9g2uuh2h6MBuj3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Dalmin</strong> · Patronazgo: Cosechas · Reliquia: Mano derecha · Poder: +5 a agricultura · Resonancia: 2",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        13,
+        13
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SjlrGv1TLXSBU01e.vM9g2uuh2h6MBuj3"
+    },
+    {
+      "_id": "hP1bCgPTDgJHFVoF",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mynn</strong> · Patronazgo: Maternidad y nacimiento · Reliquia: Placenta seca · Poder: +4 a Salud · Resonancia: 2",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        14,
+        14
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SjlrGv1TLXSBU01e.hP1bCgPTDgJHFVoF"
+    },
+    {
+      "_id": "zyEBtL38RWqlAcG3",
+      "type": "text",
+      "name": "",
+      "description": "<strong>C’lara</strong> · Patronazgo: Conocimiento · Reliquia: Cúbito · Poder: +5 a Intelecto · Resonancia: 3",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        15,
+        15
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SjlrGv1TLXSBU01e.zyEBtL38RWqlAcG3"
+    },
+    {
+      "_id": "NgKYWuzRLyxU1IC1",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Scibyn</strong> · Patronazgo: Secretos y fórmulas · Reliquia: Globo ocular en líquido · Poder: +5 a sabiduría antigua · Resonancia: 3",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        16,
+        16
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SjlrGv1TLXSBU01e.NgKYWuzRLyxU1IC1"
+    },
+    {
+      "_id": "Ju4R14IpdYOTCsvP",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Tuelan y Tuelash</strong> · Patronazgo: Batallas y luchas · Reliquia: Dientes y mandíbula · Poder: +5 a combate cuerpo a cuerpo · Resonancia: 3",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        17,
+        17
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SjlrGv1TLXSBU01e.Ju4R14IpdYOTCsvP"
+    },
+    {
+      "_id": "drLgYs2m1RZHL2rt",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Gyrsonnat</strong> · Patronazgo: Ira · Reliquia: Pluma negra · Poder: +5 a Fuerza · Resonancia: 4",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        18,
+        18
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SjlrGv1TLXSBU01e.drLgYs2m1RZHL2rt"
+    },
+    {
+      "_id": "ur9XLUVnWZa4d8iD",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Daeghar</strong> · Patronazgo: Minas y lugares profundos · Reliquia: Clavícula · Poder: +5 a una salvación contra Miedo · Resonancia: 3",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        19,
+        19
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SjlrGv1TLXSBU01e.ur9XLUVnWZa4d8iD"
+    },
+    {
+      "_id": "e7wOXhNd4dryF7ju",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Arevadah</strong> · Patronazgo: Combate · Reliquia: Falanges · Poder: +5 a Resolución · Resonancia: 4",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        20,
+        20
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!SjlrGv1TLXSBU01e.e7wOXhNd4dryF7ju"
+    }
+  ],
+  "folder": "yt83RetOKxsdqezw",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!SjlrGv1TLXSBU01e"
+}

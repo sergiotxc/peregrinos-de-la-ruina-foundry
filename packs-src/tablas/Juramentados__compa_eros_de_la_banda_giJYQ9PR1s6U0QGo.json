@@ -1,0 +1,2023 @@
+{
+  "_id": "giJYQ9PR1s6U0QGo",
+  "name": "Juramentados: compañeros de la banda",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "Tira 2d10 en esta tabla: el primer d10 es la fila (decenas) y el segundo la columna (unidades). En Foundry se tira 1d100: decenas (0-9) = primer d10 - 1, unidades (1-10) = segundo d10. Las estadísticas de los enemigos están en el bestiario.",
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "haBJDCNpSecz91Fl",
+      "type": "text",
+      "name": "",
+      "description": "2 bandidos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.haBJDCNpSecz91Fl"
+    },
+    {
+      "_id": "dtszzx9VK4YbbSde",
+      "type": "text",
+      "name": "",
+      "description": "2 bandidos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.dtszzx9VK4YbbSde"
+    },
+    {
+      "_id": "UfVxOk9W8nczaTi4",
+      "type": "text",
+      "name": "",
+      "description": "2 bandidos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.UfVxOk9W8nczaTi4"
+    },
+    {
+      "_id": "VviKCuEGBAUdO3eC",
+      "type": "text",
+      "name": "",
+      "description": "2 bandidos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.VviKCuEGBAUdO3eC"
+    },
+    {
+      "_id": "Np7sZGpqyGJDc21g",
+      "type": "text",
+      "name": "",
+      "description": "2 bandidos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        11
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.Np7sZGpqyGJDc21g"
+    },
+    {
+      "_id": "KfQw7jQef6VCiJc8",
+      "type": "text",
+      "name": "",
+      "description": "2 bandidos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        12,
+        12
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.KfQw7jQef6VCiJc8"
+    },
+    {
+      "_id": "m6l5yBfmfzUkXAJr",
+      "type": "text",
+      "name": "",
+      "description": "2 bandidos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        13,
+        13
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.m6l5yBfmfzUkXAJr"
+    },
+    {
+      "_id": "dde4Iid34jqStMic",
+      "type": "text",
+      "name": "",
+      "description": "2 bandidos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        14,
+        14
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.dde4Iid34jqStMic"
+    },
+    {
+      "_id": "ps5ezYtsWyz6JxI4",
+      "type": "text",
+      "name": "",
+      "description": "2 bandidos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        21,
+        21
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.ps5ezYtsWyz6JxI4"
+    },
+    {
+      "_id": "nJtXAEeB8WNUwrfo",
+      "type": "text",
+      "name": "",
+      "description": "2 bandidos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        22,
+        22
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.nJtXAEeB8WNUwrfo"
+    },
+    {
+      "_id": "8cFg2WqT3ZIlbQ9N",
+      "type": "text",
+      "name": "",
+      "description": "2 bandidos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        23,
+        23
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.8cFg2WqT3ZIlbQ9N"
+    },
+    {
+      "_id": "jNb5YfhhWHfg44Rt",
+      "type": "text",
+      "name": "",
+      "description": "2 bandidos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        24,
+        24
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.jNb5YfhhWHfg44Rt"
+    },
+    {
+      "_id": "qIWpKiaZ9PqpHr08",
+      "type": "text",
+      "name": "",
+      "description": "4 bandidos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.qIWpKiaZ9PqpHr08"
+    },
+    {
+      "_id": "ZFU0NTElet6x654s",
+      "type": "text",
+      "name": "",
+      "description": "4 bandidos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.ZFU0NTElet6x654s"
+    },
+    {
+      "_id": "CjB8KtqkUaMyK9zU",
+      "type": "text",
+      "name": "",
+      "description": "4 bandidos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.CjB8KtqkUaMyK9zU"
+    },
+    {
+      "_id": "Q0djdxVRk6LPZe3S",
+      "type": "text",
+      "name": "",
+      "description": "4 bandidos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        15,
+        15
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.Q0djdxVRk6LPZe3S"
+    },
+    {
+      "_id": "ngl17wdGsPsDBJpC",
+      "type": "text",
+      "name": "",
+      "description": "4 bandidos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        16,
+        16
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.ngl17wdGsPsDBJpC"
+    },
+    {
+      "_id": "au123LQc330zZ6jr",
+      "type": "text",
+      "name": "",
+      "description": "4 bandidos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        17,
+        17
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.au123LQc330zZ6jr"
+    },
+    {
+      "_id": "2k3ivdYU8CBDh29V",
+      "type": "text",
+      "name": "",
+      "description": "4 bandidos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        25,
+        25
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.2k3ivdYU8CBDh29V"
+    },
+    {
+      "_id": "jVdWx0cBqa7CvqxJ",
+      "type": "text",
+      "name": "",
+      "description": "4 bandidos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        26,
+        26
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.jVdWx0cBqa7CvqxJ"
+    },
+    {
+      "_id": "5ebsntGkxyjsnC1W",
+      "type": "text",
+      "name": "",
+      "description": "4 bandidos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        27,
+        27
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.5ebsntGkxyjsnC1W"
+    },
+    {
+      "_id": "H5Mxt2wPzLf7tM9S",
+      "type": "text",
+      "name": "",
+      "description": "5 bandidos con malla",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.H5Mxt2wPzLf7tM9S"
+    },
+    {
+      "_id": "EJOTFik33nyxCk2f",
+      "type": "text",
+      "name": "",
+      "description": "5 bandidos con malla",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.EJOTFik33nyxCk2f"
+    },
+    {
+      "_id": "eDJRg8QixYxD1HMs",
+      "type": "text",
+      "name": "",
+      "description": "5 bandidos con malla",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        18,
+        18
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.eDJRg8QixYxD1HMs"
+    },
+    {
+      "_id": "ALguh9rMgjFguxNL",
+      "type": "text",
+      "name": "",
+      "description": "5 bandidos con malla",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        19,
+        19
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.ALguh9rMgjFguxNL"
+    },
+    {
+      "_id": "ZyTvfAhwCYq1nRe9",
+      "type": "text",
+      "name": "",
+      "description": "5 bandidos con malla",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        28,
+        28
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.ZyTvfAhwCYq1nRe9"
+    },
+    {
+      "_id": "d02XFrAZ3ZT6oe1o",
+      "type": "text",
+      "name": "",
+      "description": "5 bandidos con malla",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        29,
+        29
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.d02XFrAZ3ZT6oe1o"
+    },
+    {
+      "_id": "e9F3K6hAdQgSEYMQ",
+      "type": "text",
+      "name": "",
+      "description": "8 bandidos con malla",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.e9F3K6hAdQgSEYMQ"
+    },
+    {
+      "_id": "E0VWCDPpsJyhVAAA",
+      "type": "text",
+      "name": "",
+      "description": "8 bandidos con malla",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        20,
+        20
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.E0VWCDPpsJyhVAAA"
+    },
+    {
+      "_id": "guigICDBdvxGZwMT",
+      "type": "text",
+      "name": "",
+      "description": "8 bandidos con malla",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        30,
+        30
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.guigICDBdvxGZwMT"
+    },
+    {
+      "_id": "Yhv7519nYkqvS2ky",
+      "type": "text",
+      "name": "",
+      "description": "4 campesinos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        31,
+        31
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.Yhv7519nYkqvS2ky"
+    },
+    {
+      "_id": "XwjnkMQPeQCSsp28",
+      "type": "text",
+      "name": "",
+      "description": "4 campesinos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        32,
+        32
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.XwjnkMQPeQCSsp28"
+    },
+    {
+      "_id": "g1uIXxrffkaOVp0V",
+      "type": "text",
+      "name": "",
+      "description": "4 campesinos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        33,
+        33
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.g1uIXxrffkaOVp0V"
+    },
+    {
+      "_id": "yhp75pJOodQuNReN",
+      "type": "text",
+      "name": "",
+      "description": "4 campesinos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        34,
+        34
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.yhp75pJOodQuNReN"
+    },
+    {
+      "_id": "appdalRr9z9FfiW8",
+      "type": "text",
+      "name": "",
+      "description": "4 campesinos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        41,
+        41
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.appdalRr9z9FfiW8"
+    },
+    {
+      "_id": "aqxH8VmDWs6u2hkx",
+      "type": "text",
+      "name": "",
+      "description": "4 campesinos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        42,
+        42
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.aqxH8VmDWs6u2hkx"
+    },
+    {
+      "_id": "HRege7eE7V7x34hz",
+      "type": "text",
+      "name": "",
+      "description": "4 campesinos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        43,
+        43
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.HRege7eE7V7x34hz"
+    },
+    {
+      "_id": "5UGaqY5PdwYHnDGP",
+      "type": "text",
+      "name": "",
+      "description": "4 campesinos con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        44,
+        44
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.5UGaqY5PdwYHnDGP"
+    },
+    {
+      "_id": "UiqiscxwlBZi8Kyt",
+      "type": "text",
+      "name": "",
+      "description": "3 bárbaros con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        35,
+        35
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.UiqiscxwlBZi8Kyt"
+    },
+    {
+      "_id": "8BJwlbCvB3fHpmn7",
+      "type": "text",
+      "name": "",
+      "description": "3 bárbaros con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        36,
+        36
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.8BJwlbCvB3fHpmn7"
+    },
+    {
+      "_id": "SDXZab9rVXFSep7X",
+      "type": "text",
+      "name": "",
+      "description": "3 bárbaros con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        37,
+        37
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.SDXZab9rVXFSep7X"
+    },
+    {
+      "_id": "bpSy2z7AXPcVaYzi",
+      "type": "text",
+      "name": "",
+      "description": "3 bárbaros con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        45,
+        45
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.bpSy2z7AXPcVaYzi"
+    },
+    {
+      "_id": "wZnOwUtGVcFU9o7T",
+      "type": "text",
+      "name": "",
+      "description": "3 bárbaros con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        46,
+        46
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.wZnOwUtGVcFU9o7T"
+    },
+    {
+      "_id": "7dzW8L7DOd7vz54b",
+      "type": "text",
+      "name": "",
+      "description": "3 bárbaros con cuero",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        47,
+        47
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.7dzW8L7DOd7vz54b"
+    },
+    {
+      "_id": "kHooaiRqBc3r9yiv",
+      "type": "text",
+      "name": "",
+      "description": "4 soldados con malla",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        38,
+        38
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.kHooaiRqBc3r9yiv"
+    },
+    {
+      "_id": "ug8xiJayLU0gOthk",
+      "type": "text",
+      "name": "",
+      "description": "4 soldados con malla",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        39,
+        39
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.ug8xiJayLU0gOthk"
+    },
+    {
+      "_id": "a71cVJgiVaWdIxN2",
+      "type": "text",
+      "name": "",
+      "description": "4 soldados con malla",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        48,
+        48
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.a71cVJgiVaWdIxN2"
+    },
+    {
+      "_id": "hTRMtsDSrHgbsyjy",
+      "type": "text",
+      "name": "",
+      "description": "4 soldados con malla",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        49,
+        49
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.hTRMtsDSrHgbsyjy"
+    },
+    {
+      "_id": "YKyxcmON60V0uYr2",
+      "type": "text",
+      "name": "",
+      "description": "2 asesinos con cuero, 3 caballeros con placas",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        40,
+        40
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.YKyxcmON60V0uYr2"
+    },
+    {
+      "_id": "o3nnXBAxHYt0zzTV",
+      "type": "text",
+      "name": "",
+      "description": "2 asesinos con cuero, 3 caballeros con placas",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        50,
+        50
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.o3nnXBAxHYt0zzTV"
+    },
+    {
+      "_id": "EH5YL4oPCPp7yGQO",
+      "type": "text",
+      "name": "",
+      "description": "2 zombis",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        51,
+        51
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.EH5YL4oPCPp7yGQO"
+    },
+    {
+      "_id": "wzFGigKMjgUJXn6o",
+      "type": "text",
+      "name": "",
+      "description": "2 zombis",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        52,
+        52
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.wzFGigKMjgUJXn6o"
+    },
+    {
+      "_id": "OgB0nCuwZjG3Oxbq",
+      "type": "text",
+      "name": "",
+      "description": "2 zombis",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        53,
+        53
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.OgB0nCuwZjG3Oxbq"
+    },
+    {
+      "_id": "HjdgPR06rs8cTgfg",
+      "type": "text",
+      "name": "",
+      "description": "2 zombis",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        54,
+        54
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.HjdgPR06rs8cTgfg"
+    },
+    {
+      "_id": "DVjXbuL5874eh1GW",
+      "type": "text",
+      "name": "",
+      "description": "2 zombis",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        61,
+        61
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.DVjXbuL5874eh1GW"
+    },
+    {
+      "_id": "Lu51xln9owh4NWZl",
+      "type": "text",
+      "name": "",
+      "description": "2 zombis",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        62,
+        62
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.Lu51xln9owh4NWZl"
+    },
+    {
+      "_id": "OVnRLzeTuwLpGZd0",
+      "type": "text",
+      "name": "",
+      "description": "2 zombis",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        63,
+        63
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.OVnRLzeTuwLpGZd0"
+    },
+    {
+      "_id": "gS3Uc24dpWwNeYHX",
+      "type": "text",
+      "name": "",
+      "description": "2 zombis",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        64,
+        64
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.gS3Uc24dpWwNeYHX"
+    },
+    {
+      "_id": "Sn8sziBEBX35zXIH",
+      "type": "text",
+      "name": "",
+      "description": "4 zombis",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        55,
+        55
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.Sn8sziBEBX35zXIH"
+    },
+    {
+      "_id": "DtHXmvCDFRcOi3VY",
+      "type": "text",
+      "name": "",
+      "description": "4 zombis",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        56,
+        56
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.DtHXmvCDFRcOi3VY"
+    },
+    {
+      "_id": "YO3vVsM1piWoKXGp",
+      "type": "text",
+      "name": "",
+      "description": "4 zombis",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        57,
+        57
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.YO3vVsM1piWoKXGp"
+    },
+    {
+      "_id": "xlYALmMTa61EBqtm",
+      "type": "text",
+      "name": "",
+      "description": "4 zombis",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        65,
+        65
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.xlYALmMTa61EBqtm"
+    },
+    {
+      "_id": "YAxyqgZzLFEUrIBj",
+      "type": "text",
+      "name": "",
+      "description": "4 zombis",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        66,
+        66
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.YAxyqgZzLFEUrIBj"
+    },
+    {
+      "_id": "7MPf60Pd22hadgB2",
+      "type": "text",
+      "name": "",
+      "description": "4 zombis",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        67,
+        67
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.7MPf60Pd22hadgB2"
+    },
+    {
+      "_id": "5Ccf6jHvpyY3vTOS",
+      "type": "text",
+      "name": "",
+      "description": "5 esqueletos",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        58,
+        58
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.5Ccf6jHvpyY3vTOS"
+    },
+    {
+      "_id": "iMMrbfVMHuzypOJg",
+      "type": "text",
+      "name": "",
+      "description": "5 esqueletos",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        59,
+        59
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.iMMrbfVMHuzypOJg"
+    },
+    {
+      "_id": "BMQw3EQdUJk8WiWG",
+      "type": "text",
+      "name": "",
+      "description": "5 esqueletos",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        68,
+        68
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.BMQw3EQdUJk8WiWG"
+    },
+    {
+      "_id": "CkGnks5g6Vh5gfrF",
+      "type": "text",
+      "name": "",
+      "description": "5 esqueletos",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        69,
+        69
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.CkGnks5g6Vh5gfrF"
+    },
+    {
+      "_id": "K6HlqzOAqYj2dDxJ",
+      "type": "text",
+      "name": "",
+      "description": "5 necrófagos",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        60,
+        60
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.K6HlqzOAqYj2dDxJ"
+    },
+    {
+      "_id": "fvTAHx4o4QFN4PiE",
+      "type": "text",
+      "name": "",
+      "description": "5 necrófagos",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        70,
+        70
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.fvTAHx4o4QFN4PiE"
+    },
+    {
+      "_id": "eVgZp46B6kxnXgLH",
+      "type": "text",
+      "name": "",
+      "description": "2 mosquitos infernales",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        71,
+        71
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.eVgZp46B6kxnXgLH"
+    },
+    {
+      "_id": "5ugXkKL59GzEIAfr",
+      "type": "text",
+      "name": "",
+      "description": "2 mosquitos infernales",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        72,
+        72
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.5ugXkKL59GzEIAfr"
+    },
+    {
+      "_id": "gnRdFZrlz88f4mxc",
+      "type": "text",
+      "name": "",
+      "description": "2 mosquitos infernales",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        73,
+        73
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.gnRdFZrlz88f4mxc"
+    },
+    {
+      "_id": "1OV8FYgVvansUESM",
+      "type": "text",
+      "name": "",
+      "description": "2 mosquitos infernales",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        74,
+        74
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.1OV8FYgVvansUESM"
+    },
+    {
+      "_id": "7nGzHgpaO3eRo39x",
+      "type": "text",
+      "name": "",
+      "description": "2 mosquitos infernales",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        81,
+        81
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.7nGzHgpaO3eRo39x"
+    },
+    {
+      "_id": "brjNkVDjlD0OQydM",
+      "type": "text",
+      "name": "",
+      "description": "2 mosquitos infernales",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        82,
+        82
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.brjNkVDjlD0OQydM"
+    },
+    {
+      "_id": "qVuUcs9am1edew2a",
+      "type": "text",
+      "name": "",
+      "description": "2 mosquitos infernales",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        83,
+        83
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.qVuUcs9am1edew2a"
+    },
+    {
+      "_id": "FNILg2J0kUCeQsfs",
+      "type": "text",
+      "name": "",
+      "description": "2 mosquitos infernales",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        84,
+        84
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.FNILg2J0kUCeQsfs"
+    },
+    {
+      "_id": "J5vkRbmsBBBaMLdl",
+      "type": "text",
+      "name": "",
+      "description": "3 infantes infernales",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        75,
+        75
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.J5vkRbmsBBBaMLdl"
+    },
+    {
+      "_id": "2T1ptbI6EtDmPItt",
+      "type": "text",
+      "name": "",
+      "description": "3 infantes infernales",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        76,
+        76
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.2T1ptbI6EtDmPItt"
+    },
+    {
+      "_id": "C98vv5GkDiMvHE0I",
+      "type": "text",
+      "name": "",
+      "description": "3 infantes infernales",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        77,
+        77
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.C98vv5GkDiMvHE0I"
+    },
+    {
+      "_id": "c8PRfcCRWFFBaPqb",
+      "type": "text",
+      "name": "",
+      "description": "3 infantes infernales",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        85,
+        85
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.c8PRfcCRWFFBaPqb"
+    },
+    {
+      "_id": "Kb2seU5XLaNNjT2b",
+      "type": "text",
+      "name": "",
+      "description": "3 infantes infernales",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        86,
+        86
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.Kb2seU5XLaNNjT2b"
+    },
+    {
+      "_id": "BzCYKNPGCk1LuAxC",
+      "type": "text",
+      "name": "",
+      "description": "3 infantes infernales",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        87,
+        87
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.BzCYKNPGCk1LuAxC"
+    },
+    {
+      "_id": "y0LlJULBn9Ytqw7n",
+      "type": "text",
+      "name": "",
+      "description": "5 bestias infernales",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        78,
+        78
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.y0LlJULBn9Ytqw7n"
+    },
+    {
+      "_id": "F3JPUuOUlfcxyi38",
+      "type": "text",
+      "name": "",
+      "description": "5 bestias infernales",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        79,
+        79
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.F3JPUuOUlfcxyi38"
+    },
+    {
+      "_id": "te1YSXm5hphjodwc",
+      "type": "text",
+      "name": "",
+      "description": "5 bestias infernales",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        88,
+        88
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.te1YSXm5hphjodwc"
+    },
+    {
+      "_id": "2GsJ89HLaE72bIzv",
+      "type": "text",
+      "name": "",
+      "description": "5 bestias infernales",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        89,
+        89
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.2GsJ89HLaE72bIzv"
+    },
+    {
+      "_id": "SCaVPwohwV93rVaE",
+      "type": "text",
+      "name": "",
+      "description": "5 agresores infernales",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        80,
+        80
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.SCaVPwohwV93rVaE"
+    },
+    {
+      "_id": "UT1DBsZbTiT8pr5b",
+      "type": "text",
+      "name": "",
+      "description": "5 agresores infernales",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        90,
+        90
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.UT1DBsZbTiT8pr5b"
+    },
+    {
+      "_id": "iphahDgj2K789BO8",
+      "type": "text",
+      "name": "",
+      "description": "1 perro salvaje poseído con 2 mejoras",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        91,
+        91
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.iphahDgj2K789BO8"
+    },
+    {
+      "_id": "B9G34IBVLbBhnkKd",
+      "type": "text",
+      "name": "",
+      "description": "1 perro salvaje poseído con 2 mejoras",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        92,
+        92
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.B9G34IBVLbBhnkKd"
+    },
+    {
+      "_id": "mscQMbdLaepbmcYH",
+      "type": "text",
+      "name": "",
+      "description": "1 perro salvaje poseído con 2 mejoras",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        93,
+        93
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.mscQMbdLaepbmcYH"
+    },
+    {
+      "_id": "d1Br4wsZeYumYtSY",
+      "type": "text",
+      "name": "",
+      "description": "1 perro salvaje poseído con 2 mejoras",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        94,
+        94
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.d1Br4wsZeYumYtSY"
+    },
+    {
+      "_id": "xPFdGP2pPbxGwJqL",
+      "type": "text",
+      "name": "",
+      "description": "2 lobos poseídos con 3 mejoras",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        95,
+        95
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.xPFdGP2pPbxGwJqL"
+    },
+    {
+      "_id": "sEPkdd6nEH5V9RKq",
+      "type": "text",
+      "name": "",
+      "description": "2 lobos poseídos con 3 mejoras",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        96,
+        96
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.sEPkdd6nEH5V9RKq"
+    },
+    {
+      "_id": "CZEtbgLNNtSWXT1R",
+      "type": "text",
+      "name": "",
+      "description": "2 lobos poseídos con 3 mejoras",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        97,
+        97
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.CZEtbgLNNtSWXT1R"
+    },
+    {
+      "_id": "bHviSGL6syKRYXoI",
+      "type": "text",
+      "name": "",
+      "description": "1 jabalí poseído con 2 mejoras",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        98,
+        98
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.bHviSGL6syKRYXoI"
+    },
+    {
+      "_id": "EWbolGZGJ3bbUjqT",
+      "type": "text",
+      "name": "",
+      "description": "1 jabalí poseído con 2 mejoras",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        99,
+        99
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.EWbolGZGJ3bbUjqT"
+    },
+    {
+      "_id": "ge14D9F0UmXYsfF8",
+      "type": "text",
+      "name": "",
+      "description": "1 oso poseído con 2 mejoras",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        100,
+        100
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!giJYQ9PR1s6U0QGo.ge14D9F0UmXYsfF8"
+    }
+  ],
+  "folder": "tC09hQ8dJHRS6qGi",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!giJYQ9PR1s6U0QGo"
+}

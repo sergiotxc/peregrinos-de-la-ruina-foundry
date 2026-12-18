@@ -1,0 +1,22 @@
+<div class="pdr-generadores-cuerpo">
+  <fieldset><legend>Viaje</legend>
+    <p class="pdr-pista">Viajeros: <strong>{{viajeros}}</strong> (los marcados en el visor o, si no, los personajes de jugador). Va al paso del más lento. Rápido: salvación de Cuerpo; si falla, 1d5 en complicaciones y 1 de fatiga. Intenso: 1d10 y 2 de fatiga.</p>
+    <label>Medio <select name="medio">{{#each medios}}<option value="{{@key}}">{{this}}</option>{{/each}}</select></label>
+    <label>Paso <select name="paso">{{#each pasos}}<option value="{{@key}}">{{this}}</option>{{/each}}</select></label>
+    <label>Días <input type="number" name="dias" value="1" min="1"></label>
+    <label class="check"><input type="checkbox" name="avanzar"> Avanzar el tiempo del mundo</label>
+    <a class="pdr-boton" data-action="viajar"><i class="fa-solid fa-route"></i> Viajar</a>
+  </fieldset>
+
+  <fieldset><legend>Encuentros</legend>
+    <label>Dónde <select name="donde">{{#each donde}}<option value="{{@key}}">{{nombre}} (día {{dia}} %, noche {{noche}} %)</option>{{/each}}</select></label>
+    <label>Momento <select name="momento"><option value="dia">De día</option><option value="noche" {{#if deNoche}}selected{{/if}}>De noche</option></select></label>
+    <label>Lugar <select name="lugar"><option value="">Según dónde</option>{{#each lugares}}<option value="{{@key}}">{{this}}</option>{{/each}}</select></label>
+    <label>Terreno <select name="terreno">{{#each terrenos}}<option value="{{@key}}">{{this.[0]}} → {{this.[1]}}</option>{{/each}}</select></label>
+    <label>Modificador del Maestresala <input type="number" name="mod" value="0" data-tooltip="Reliquias de santos (atraen espíritus), estar marcado (atrae demonios)… el libro no da cifras"></label>
+    <div class="pdr-botones">
+      <a class="pdr-boton" data-action="comprobar"><i class="fa-solid fa-dice-d20"></i> ¿Hay encuentro?</a>
+      <a class="pdr-boton" data-action="tipo"><i class="fa-solid fa-skull"></i> Tirar solo el adversario</a>
+    </div>
+  </fieldset>
+</div>

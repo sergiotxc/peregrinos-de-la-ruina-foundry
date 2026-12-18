@@ -1,0 +1,40 @@
+<div class="pdr-sonidos-cuerpo">
+  <h3 class="pdr-titulo">Ambientes <small>en bucle, para toda la mesa</small>
+    {{#if haySonando}}<a class="pdr-boton peque pdr-parar" data-action="parar"><i class="fa-solid fa-stop"></i> Parar todo</a>{{/if}}</h3>
+  <div class="pdr-sonidos-ambientes">
+    {{#each ambientes}}
+    <div class="pdr-ambiente {{#if sonando}}sonando{{/if}}">
+      <a class="pdr-ambiente-boton" data-action="ambiente" data-id="{{id}}" data-tooltip="{{#if sonando}}Parar{{else}}Reproducir{{/if}}">
+        <i class="fa-solid {{icono}}"></i><span>{{nombre}}</span><i class="fa-solid {{#if sonando}}fa-pause{{else}}fa-play{{/if}} pdr-estado"></i>
+      </a>
+      <input type="range" min="0" max="100" value="{{volumen}}" data-volumen-sonido="{{id}}" data-tooltip="Volumen">
+      {{#if propio}}<a class="pdr-quitar" data-action="quitar" data-clave="{{clave}}" data-tooltip="Quitar"><i class="fa-solid fa-xmark"></i></a>{{/if}}
+    </div>
+    {{/each}}
+  </div>
+
+  {{#if escena}}
+  <div class="pdr-sonidos-escena">
+    <span><i class="fa-solid fa-map"></i> <b>{{escena.nombre}}</b>:
+      {{#if escena.guardado}}al activarla suena {{escena.texto}}.{{else}}sin ambiente guardado (al activarla no se toca lo que suene).{{/if}}</span>
+    <a class="pdr-boton peque" data-action="guardarEscena" data-tooltip="Guarda los ambientes que suenan ahora y su volumen"><i class="fa-solid fa-floppy-disk"></i> Guardar para esta escena</a>
+    {{#if escena.guardado}}<a class="pdr-boton peque" data-action="quitarEscena"><i class="fa-solid fa-eraser"></i> Quitar de esta escena</a>{{/if}}
+  </div>
+  {{/if}}
+
+  <h3 class="pdr-titulo">Efectos <small>suenan una vez para todos</small>
+    <label class="pdr-volumen-efectos"><i class="fa-solid fa-volume-high"></i><input type="range" name="volumenEfectos" min="0" max="100" value="{{volumenEfectos}}"></label></h3>
+  <div class="pdr-sonidos-efectos">
+    {{#each efectos}}
+    <span class="pdr-efecto-sonido">
+      <a data-action="efecto" data-ruta="{{ruta}}"><i class="fa-solid {{icono}}"></i> {{nombre}}</a>
+      {{#if propio}}<a class="pdr-quitar" data-action="quitar" data-clave="{{clave}}" data-tooltip="Quitar"><i class="fa-solid fa-xmark"></i></a>{{/if}}
+    </span>
+    {{/each}}
+  </div>
+
+  <div class="pdr-sonidos-pie">
+    <a class="pdr-boton" data-action="anadir"><i class="fa-solid fa-plus"></i> Añadir un sonido propio</a>
+    <p class="pdr-pista">Los ambientes viven en la lista de reproducción «Peregrinos de la Ruina · Ambientes», así que se sincronizan con los jugadores y también se controlan desde la pestaña de música.</p>
+  </div>
+</div>

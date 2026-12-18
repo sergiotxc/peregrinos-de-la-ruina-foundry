@@ -1,0 +1,67 @@
+{
+  "_id": "MmLG2AzZkGOdDqZJ",
+  "name": "Bufón",
+  "type": "clase",
+  "img": "icons/svg/mystery-man.svg",
+  "system": {
+    "bonos": {
+      "agilidad": 10,
+      "intelecto": 15,
+      "presencia": 10,
+      "cordura": 10,
+      "resolucion": 5
+    },
+    "libre": 0,
+    "heridas": 0,
+    "textoBonos": [
+      "+10 a Agilidad",
+      "+15 a Intelecto",
+      "+10 a Presencia",
+      "+10 a Cordura",
+      "+5 a Resolución"
+    ],
+    "iniciales": "Cortesía, Arte (bufonería)",
+    "inicialesOpciones": [
+      [
+        "Cortesía"
+      ],
+      [
+        "Arte (bufonería)"
+      ]
+    ],
+    "extra": "2 habilidades más de nivel aprendiz a su elección",
+    "monedas": "1d5*10",
+    "monedasTexto": "1d5 x 10",
+    "tituloPorQue": "¿Por qué cambiaste de oficio?",
+    "porQue": [
+      "Siempre ansiaste tener público.",
+      "Llevas huyendo desde la infancia. Sigues huyendo. ¿Por qué?",
+      "Naciste en una familia de artistas.",
+      "Es literalmente lo único que se te da bien.",
+      "Estás casi seguro de que la compañía te secuestró.",
+      "Es la mejor forma de que un espía se mueva de un sitio a otro.",
+      "Simplemente se te da muy bien.",
+      "Te prometieron a la Iglesia, pero huiste.",
+      "Necesitas saldar una deuda.",
+      "Eras un luchador bastante bueno hasta que te lesionaste."
+    ],
+    "kit": "Malabarista, Acróbata y Bufón",
+    "nota": "",
+    "origen": "chain",
+    "pagina": "CC 8",
+    "descripcion": "<p>Mucha gente puede ser entretenida, pero hay algunos que destacan muy por encima y se convierten de verdad en juglares. Hay muchas formas distintas de cautivar y asombrar al pueblo llano. Algunos cantan, otros tocan instrumentos, algunos realizan asombrosas proezas acrobáticas o ágiles juegos de manos, ¡y unos pocos trabajan con animales y los entrenan para actuar!</p><p><em>Se presentan a continuación ocho subclases de juglar distintas. Como a menudo viajan juntos en compañías mixtas, un jugador podría trabajar con su Maestresala para crear un juglar con formación cruzada usando la mitad de los atributos y salvaciones de dos clases distintas.</em></p><h3>Bufón</h3><p>Muchos son astutos y tienen gran ingenio, pero ninguno como el bufón. A menudo forman parte de una corte real y muchos incluso tienen el oído y el favor de la nobleza local.</p><p>Suman los siguientes bonificadores a sus atributos y salvaciones:</p><ul><li>+10 a Agilidad</li><li>+15 a Intelecto</li><li>+10 a Presencia</li><li>+10 a Cordura</li><li>+5 a Resolución</li></ul><p><strong>Habilidades iniciales:</strong> Cortesía, Arte (bufonería)</p><p><strong>Habilidades extra:</strong> 2 habilidades más de nivel aprendiz a su elección</p><p><strong>Monedas iniciales:</strong> 1d5 x 10</p><h3>¿Por qué cambiaste de oficio?</h3><table><thead><tr><th>1d10</th><th>¿Por qué cambiaste de oficio?</th></tr></thead><tbody><tr><td>1</td><td>Siempre ansiaste tener público.</td></tr><tr><td>2</td><td>Llevas huyendo desde la infancia. Sigues huyendo. ¿Por qué?</td></tr><tr><td>3</td><td>Naciste en una familia de artistas.</td></tr><tr><td>4</td><td>Es literalmente lo único que se te da bien.</td></tr><tr><td>5</td><td>Estás casi seguro de que la compañía te secuestró.</td></tr><tr><td>6</td><td>Es la mejor forma de que un espía se mueva de un sitio a otro.</td></tr><tr><td>7</td><td>Simplemente se te da muy bien.</td></tr><tr><td>8</td><td>Te prometieron a la Iglesia, pero huiste.</td></tr><tr><td>9</td><td>Necesitas saldar una deuda.</td></tr><tr><td>10</td><td>Eras un luchador bastante bueno hasta que te lesionaste.</td></tr></tbody></table><p><em>Fuente: Chain Censer #1 (traducción).</em></p>"
+  },
+  "effects": [],
+  "folder": "TAxmEtifCpbfqMgD",
+  "sort": 80,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!MmLG2AzZkGOdDqZJ"
+}

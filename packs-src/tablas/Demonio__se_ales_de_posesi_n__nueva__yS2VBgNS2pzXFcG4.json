@@ -1,0 +1,223 @@
+{
+  "_id": "yS2VBgNS2pzXFcG4",
+  "name": "Demonio: señales de posesión (nueva)",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "BG0bD0chrg19fc55",
+      "type": "text",
+      "name": "",
+      "description": "Ojos: inyectados en sangre",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!yS2VBgNS2pzXFcG4.BG0bD0chrg19fc55"
+    },
+    {
+      "_id": "ZcEoJpV9zLRirfRW",
+      "type": "text",
+      "name": "",
+      "description": "Boca: abierta como la de una rana",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!yS2VBgNS2pzXFcG4.ZcEoJpV9zLRirfRW"
+    },
+    {
+      "_id": "U7w5R3f9a5EsiJ6s",
+      "type": "text",
+      "name": "",
+      "description": "Nariz: larga, brillante",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!yS2VBgNS2pzXFcG4.U7w5R3f9a5EsiJ6s"
+    },
+    {
+      "_id": "yZVGC86xKWbpytux",
+      "type": "text",
+      "name": "",
+      "description": "Orejas: apuntadas",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!yS2VBgNS2pzXFcG4.yZVGC86xKWbpytux"
+    },
+    {
+      "_id": "cs1zwmBBBEPqVnQw",
+      "type": "text",
+      "name": "",
+      "description": "Manos: uñas gordas y afiladas",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!yS2VBgNS2pzXFcG4.cs1zwmBBBEPqVnQw"
+    },
+    {
+      "_id": "rcqkecTewCljsO6K",
+      "type": "text",
+      "name": "",
+      "description": "Brazos: articulación adicional",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!yS2VBgNS2pzXFcG4.rcqkecTewCljsO6K"
+    },
+    {
+      "_id": "Q0W3Z8Y24XCP7XKf",
+      "type": "text",
+      "name": "",
+      "description": "Pies: dedos abiertos y uñas duras",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!yS2VBgNS2pzXFcG4.Q0W3Z8Y24XCP7XKf"
+    },
+    {
+      "_id": "kurzcj36c4k8Jz3l",
+      "type": "text",
+      "name": "",
+      "description": "Piernas: articulaciones que se doblan de forma antinatural",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!yS2VBgNS2pzXFcG4.kurzcj36c4k8Jz3l"
+    },
+    {
+      "_id": "iMTVC4g4jJjo54zQ",
+      "type": "text",
+      "name": "",
+      "description": "Pecho: repleto de llagas supurantes",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!yS2VBgNS2pzXFcG4.iMTVC4g4jJjo54zQ"
+    },
+    {
+      "_id": "Ge2kBePjgihitkb0",
+      "type": "text",
+      "name": "",
+      "description": "Espalda: pelo grueso crece a parches",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!yS2VBgNS2pzXFcG4.Ge2kBePjgihitkb0"
+    }
+  ],
+  "folder": "3HEBgHiZdjfdHlDE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!yS2VBgNS2pzXFcG4"
+}

@@ -1,0 +1,47 @@
+{
+  "_id": "aAftV744p0OqxT9c",
+  "name": "La gran mortandad",
+  "type": "afliccion",
+  "img": "icons/svg/biohazard.svg",
+  "system": {
+    "tipo": "plaga",
+    "gravedad": "",
+    "efecto": "Bubas negras e hinchadas; fiebre, y vómitos sangrientos. O fiebre y toser sangre.",
+    "duracion": "",
+    "activa": true,
+    "desventajas": [],
+    "criticosAPifias": false,
+    "desesperacionConD": false,
+    "descripcion": "<p>Bubas negras e hinchadas; fiebre, y vómitos sangrientos. O fiebre y toser sangre.</p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "qDo1vnQKtqWqOyaC",
+  "sort": 12,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!aAftV744p0OqxT9c"
+}

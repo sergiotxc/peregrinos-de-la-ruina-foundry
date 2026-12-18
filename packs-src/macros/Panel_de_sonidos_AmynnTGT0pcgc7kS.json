@@ -1,0 +1,20 @@
+{
+  "_id": "AmynnTGT0pcgc7kS",
+  "name": "Panel de sonidos",
+  "type": "script",
+  "command": "game.peregrinos.sonidos();",
+  "img": "icons/svg/sound.svg",
+  "scope": "global",
+  "folder": null,
+  "sort": 5,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!macros!AmynnTGT0pcgc7kS"
+}

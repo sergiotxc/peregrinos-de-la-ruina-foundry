@@ -1,0 +1,103 @@
+{
+  "_id": "wAlXtKpwnrqbgisq",
+  "name": "Plaga: mortalidad",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "Los rangos del libro (00-99) están desplazados en +1 para el d100 de Foundry. *Puede evitarse en un santuario o con una reliquia especial.",
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "3i1j5xgTVdvf7ToG",
+      "type": "text",
+      "name": "",
+      "description": "Mortalidad 80 %. Días restantes: 1d5+3.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        71
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!wAlXtKpwnrqbgisq.3i1j5xgTVdvf7ToG"
+    },
+    {
+      "_id": "32nUWF8o7nVJbbUW",
+      "type": "text",
+      "name": "",
+      "description": "Mortalidad 90 %. Días restantes: 1d5+2.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        72,
+        87
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!wAlXtKpwnrqbgisq.32nUWF8o7nVJbbUW"
+    },
+    {
+      "_id": "kgcYtJu6z0IWiiXO",
+      "type": "text",
+      "name": "",
+      "description": "Mortalidad 95 %. Días restantes: 1d5+1.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        88,
+        96
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!wAlXtKpwnrqbgisq.kgcYtJu6z0IWiiXO"
+    },
+    {
+      "_id": "t2ZbVTsHaumHbKiD",
+      "type": "text",
+      "name": "",
+      "description": "Mortalidad 99 %. Días restantes: 1d5.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        97,
+        100
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!wAlXtKpwnrqbgisq.t2ZbVTsHaumHbKiD"
+    }
+  ],
+  "folder": "dG7h9bkNj1fAQlE4",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!wAlXtKpwnrqbgisq"
+}

@@ -1,0 +1,223 @@
+{
+  "_id": "Ul9PYk7huNRSN18o",
+  "name": "Coro Infernal: instrumentos",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "bPl45qhCAsTopdVw",
+      "type": "text",
+      "name": "",
+      "description": "Flauta y tamboril a juego, con una cabeza de jabalí sonriente adornando el extremo de la flauta.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Ul9PYk7huNRSN18o.bPl45qhCAsTopdVw"
+    },
+    {
+      "_id": "4rxcepkUMnplPhc2",
+      "type": "text",
+      "name": "",
+      "description": "Lira con «Para mi amada» grabado en la caja de resonancia.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Ul9PYk7huNRSN18o.4rxcepkUMnplPhc2"
+    },
+    {
+      "_id": "DCrHDj97v8frgJuP",
+      "type": "text",
+      "name": "",
+      "description": "Pandereta con el blasón de una casa noble local teñido en el parche.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Ul9PYk7huNRSN18o.DCrHDj97v8frgJuP"
+    },
+    {
+      "_id": "4m27UUB7WLX53hdG",
+      "type": "text",
+      "name": "",
+      "description": "Laúd con trastes decorados con incrustaciones de concha.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Ul9PYk7huNRSN18o.4m27UUB7WLX53hdG"
+    },
+    {
+      "_id": "ba2qtAW42NugP0uu",
+      "type": "text",
+      "name": "",
+      "description": "Flauta de pan tallada en madera de sangre.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Ul9PYk7huNRSN18o.ba2qtAW42NugP0uu"
+    },
+    {
+      "_id": "kqyTdeHLuuVwSjfK",
+      "type": "text",
+      "name": "",
+      "description": "Lira con un motivo floral de pan de oro en los brazos y el travesaño.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Ul9PYk7huNRSN18o.kqyTdeHLuuVwSjfK"
+    },
+    {
+      "_id": "HRqjdcxJLzQD2OX8",
+      "type": "text",
+      "name": "",
+      "description": "Flauta de plata con dorados florales a lo largo.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Ul9PYk7huNRSN18o.HRqjdcxJLzQD2OX8"
+    },
+    {
+      "_id": "eQJAXJCh15ElTEKG",
+      "type": "text",
+      "name": "",
+      "description": "Lira con clavijas rematadas con joyas.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Ul9PYk7huNRSN18o.eQJAXJCh15ElTEKG"
+    },
+    {
+      "_id": "FLNPKH6JFPeiMabu",
+      "type": "text",
+      "name": "",
+      "description": "Vuelve a tirar. El objeto también es una reliquia que aumenta la habilidad Arte (música) en 10 al tocarlo.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Ul9PYk7huNRSN18o.FLNPKH6JFPeiMabu"
+    },
+    {
+      "_id": "TYb5UPfK8XpbrtkM",
+      "type": "text",
+      "name": "",
+      "description": "Vuelve a tirar. El objeto también es una reliquia que reduce el Pesar en 1 al tocarlo.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!Ul9PYk7huNRSN18o.TYb5UPfK8XpbrtkM"
+    }
+  ],
+  "folder": "tC09hQ8dJHRS6qGi",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!Ul9PYk7huNRSN18o"
+}

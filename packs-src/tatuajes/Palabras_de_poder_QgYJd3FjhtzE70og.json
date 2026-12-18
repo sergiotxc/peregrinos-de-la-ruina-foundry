@@ -1,0 +1,44 @@
+{
+  "_id": "QgYJd3FjhtzE70og",
+  "name": "Palabras de poder",
+  "type": "tatuaje",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "efecto": "Tatuaje que permite al iniciado invocar como si fuera un nivel superior.",
+    "coste": "250",
+    "sesiones": 1,
+    "apariencia": "",
+    "origen": "chain",
+    "descripcion": "<p><strong>Efecto:</strong> Tatuaje que permite al iniciado invocar como si fuera un nivel superior.</p><p><strong>Coste:</strong> 250</p><p><em>Fuente: Chain Censer #1 (traducción).</em></p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 99,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!QgYJd3FjhtzE70og"
+}

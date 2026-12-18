@@ -1,0 +1,123 @@
+{
+  "_id": "fvx1BJeOIQvObGMK",
+  "name": "Kit: Bandido",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d5",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "PgMgygRlATXgqdV4",
+      "type": "text",
+      "name": "",
+      "description": "Armadura de cuero (PA 3), ganzúas, ballesta (1d10), polvo de carbón",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!fvx1BJeOIQvObGMK.PgMgygRlATXgqdV4"
+    },
+    {
+      "_id": "vkC1mXiXkSFFNjRO",
+      "type": "text",
+      "name": "",
+      "description": "Armadura de cuero (PA 3), gancho de agarre, cuerda de 50 pies, daga (1d5)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!fvx1BJeOIQvObGMK.vkC1mXiXkSFFNjRO"
+    },
+    {
+      "_id": "hRcdIPoKvf2axMiC",
+      "type": "text",
+      "name": "",
+      "description": "Cota de malla (1d5), herramientas de ladrón, sacos (3), daga (1d5), garrote (1d5)",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!fvx1BJeOIQvObGMK.hRcdIPoKvf2axMiC"
+    },
+    {
+      "_id": "FRZ9ckjerLQ1aPJb",
+      "type": "text",
+      "name": "",
+      "description": "Ropa negra (PA 1), kit de disfraz, espada (1d10), túnica de sacerdote",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!fvx1BJeOIQvObGMK.FRZ9ckjerLQ1aPJb"
+    },
+    {
+      "_id": "W18y6biqS9vlhesq",
+      "type": "text",
+      "name": "",
+      "description": "Ropa negra (PA 1), lima de metal, palanca (1d5), kit de trampa",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!fvx1BJeOIQvObGMK.W18y6biqS9vlhesq"
+    }
+  ],
+  "folder": "pdoPGk60OMAUEq2H",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!fvx1BJeOIQvObGMK"
+}

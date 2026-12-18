@@ -1,0 +1,263 @@
+{
+  "_id": "NjVMSDbmcSMWASDL",
+  "name": "Agorero",
+  "type": "criatura",
+  "img": "icons/svg/terror.svg",
+  "folder": "I4zgSPDHW4x0Fuqb",
+  "sort": 80,
+  "system": {
+    "grupo": "Demonios menores (Chain Censer)",
+    "combate": 50,
+    "instinto": 50,
+    "pa": {
+      "value": 1,
+      "max": 1
+    },
+    "heridas": {
+      "value": 0,
+      "max": 3
+    },
+    "salud": {
+      "value": 20,
+      "max": 20
+    },
+    "ee": {
+      "value": 0,
+      "max": 0
+    },
+    "nivelDemonio": 0,
+    "feEspectadores": 0,
+    "heridasExtra": "",
+    "pagina": "CC 31",
+    "origen": "chain",
+    "descripcion": "<p class=\"pdr-stat\"><strong>C: 50 · PA: 1 · I: 50 · H: 3(20)</strong></p><p>Los ojos de este humano han sido ennegrecidos por el toque de Fellguth el Heraldo. Ahora lo ven todo, con el pasado y el futuro superpuestos al presente. Un agorero no puede bloquear sus visiones ni siquiera cerrando los párpados, lo que lleva a muchos de los así «bendecidos» al insomnio y la locura. A menudo un agorero se arranca los ojos de las cuencas por desesperación. Por desgracia para él, incluso ciego, su profana visión oracular permanece.</p><p><strong>Ataques:</strong> Rayo ocular 1d10 (Siempre se tira con (V).)</p><p><strong>Rayo ocular:</strong> Siempre se tira con (V).</p><p><strong>Presciencia:</strong> Tira y anota 3 resultados de 1d100. Durante las siguientes 24 horas, el agorero puede sustituir cualquier tirada suya o de un PJ que esté a la vista por uno de estos resultados.</p><p><strong>Retrospección:</strong> El agorero presencia un momento de debilidad, fracaso o pesar del pasado de un PJ. Al pronunciar ese momento en voz alta, el PJ debe hacer una tirada de desesperación.</p><p><em>Fuente: Chain Censer #1 (traducción).</em></p>",
+    "demonio": true
+  },
+  "items": [
+    {
+      "_id": "zNtLQmRLUcRtCpgQ",
+      "name": "Rayo ocular",
+      "type": "ataque",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "tirada": "combate",
+        "modo": "ventaja",
+        "herida": "",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "1d10",
+        "especial": "Siempre se tira con (V).",
+        "descripcion": "<p>Siempre se tira con (V).</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!NjVMSDbmcSMWASDL.zNtLQmRLUcRtCpgQ"
+    },
+    {
+      "_id": "W1viaLvBo7ccYuAp",
+      "name": "Rayo ocular",
+      "type": "poder",
+      "img": "icons/svg/fire.svg",
+      "system": {
+        "tirada": "",
+        "modo": "",
+        "herida": "",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "",
+        "descripcion": "<p>Siempre se tira con (V).</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!NjVMSDbmcSMWASDL.W1viaLvBo7ccYuAp"
+    },
+    {
+      "_id": "bskudSi7Ochhl6zQ",
+      "name": "Presciencia",
+      "type": "poder",
+      "img": "icons/svg/fire.svg",
+      "system": {
+        "tirada": "",
+        "modo": "",
+        "herida": "",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "",
+        "descripcion": "<p>Tira y anota 3 resultados de 1d100. Durante las siguientes 24 horas, el agorero puede sustituir cualquier tirada suya o de un PJ que esté a la vista por uno de estos resultados.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 101,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!NjVMSDbmcSMWASDL.bskudSi7Ochhl6zQ"
+    },
+    {
+      "_id": "xwfnyL37XoLQW0Ze",
+      "name": "Retrospección",
+      "type": "poder",
+      "img": "icons/svg/fire.svg",
+      "system": {
+        "tirada": "",
+        "modo": "",
+        "herida": "",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "desesperacion",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "",
+        "descripcion": "<p>El agorero presencia un momento de debilidad, fracaso o pesar del pasado de un PJ. Al pronunciar ese momento en voz alta, el PJ debe hacer una tirada de desesperación.</p>"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 102,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!NjVMSDbmcSMWASDL.xwfnyL37XoLQW0Ze"
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "prototypeToken": {
+    "name": "Agorero",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "bar2": {
+      "attribute": "heridas"
+    },
+    "texture": {
+      "src": "icons/svg/terror.svg"
+    },
+    "width": 1,
+    "height": 1,
+    "sight": {
+      "enabled": false
+    }
+  },
+  "_key": "!actors!NjVMSDbmcSMWASDL"
+}

@@ -1,0 +1,123 @@
+{
+  "_id": "BHTpJafKlGFYqklT",
+  "name": "Exorcismo: tipo de ataque del demonio",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d5",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "VQniVhROLffEzNJl",
+      "type": "text",
+      "name": "",
+      "description": "Viles cacofonías contra Miedo",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!BHTpJafKlGFYqklT.VQniVhROLffEzNJl"
+    },
+    {
+      "_id": "thd5cGtlqOTCAmnD",
+      "type": "text",
+      "name": "",
+      "description": "Viles cacofonías contra Cordura",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!BHTpJafKlGFYqklT.thd5cGtlqOTCAmnD"
+    },
+    {
+      "_id": "czKVeiNQVo2HlMbk",
+      "type": "text",
+      "name": "",
+      "description": "Viles cacofonías contra Resolución",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!BHTpJafKlGFYqklT.czKVeiNQVo2HlMbk"
+    },
+    {
+      "_id": "dkz1x7WULbnOh0Aq",
+      "type": "text",
+      "name": "",
+      "description": "Tirada de Fuerza contra quien le sujete las extremidades",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!BHTpJafKlGFYqklT.dkz1x7WULbnOh0Aq"
+    },
+    {
+      "_id": "42Yzak5vGQr1zUxE",
+      "type": "text",
+      "name": "",
+      "description": "Tirada de Fuerza contra quien le sujete la cabeza",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!BHTpJafKlGFYqklT.42Yzak5vGQr1zUxE"
+    }
+  ],
+  "folder": "3HEBgHiZdjfdHlDE",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!BHTpJafKlGFYqklT"
+}

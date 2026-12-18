@@ -1,0 +1,20 @@
+{
+  "_id": "bprHZKbVvG2YKp8J",
+  "name": "Tirar Agilidad",
+  "type": "script",
+  "command": "game.peregrinos.tirar(\"agilidad\");",
+  "img": "icons/svg/d20-black.svg",
+  "scope": "global",
+  "folder": null,
+  "sort": 21,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!macros!bprHZKbVvG2YKp8J"
+}

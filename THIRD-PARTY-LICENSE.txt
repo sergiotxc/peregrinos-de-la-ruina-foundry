@@ -1,0 +1,32 @@
+Peregrinos de la Ruina para Foundry VTT (no oficial, en español)
+
+Código y material propio
+- El código del sistema, las plantillas, los estilos, las imágenes de los dados y los sonidos sintetizados son obra original de sergiotxc y se distribuyen bajo la GNU AGPL-3.0 (LICENSE.txt).
+
+Contenido de terceros (no cubierto por la AGPL)
+- Peregrinos de la Ruina (Pilgrims of the Ruin, Panic Engine) © Donn Stroud y Adam B. Forman (Psychoda Press). Edición en castellano de Outremer Ediciones.
+- Chain Censer #1 © sus autores.
+- Los compendios y las tablas de este sistema contienen contenido de juego de esos libros, traducido o adaptado al castellano para usarlo en Foundry VTT. Ese contenido pertenece a sus titulares. La licencia de este proyecto (AGPL-3.0) cubre solo el código y el material propio, no concede ningún derecho sobre el contenido de esos libros.
+- Es una obra de aficionados, gratuita y sin ánimo de lucro. No está afiliada a Psychoda Press, a Outremer Ediciones ni a los autores, ni cuenta con su patrocinio o aval.
+- Si eres titular de derechos y quieres que se retire o modifique algún contenido, abre una incidencia en el repositorio y se atenderá.
+- Se recomienda tener los libros originales: este proyecto no los sustituye.
+
+Fuentes tipográficas
+- Uncial Antiqua, Alegreya, Grenze Gotisch, UnifrakturMaguntia e IM Fell English, bajo la SIL Open Font License 1.1. Los textos de licencia de Uncial Antiqua e IM Fell English están en assets/fonts/.
+
+---
+
+Peregrinos de la Ruina for Foundry VTT (unofficial, in Spanish)
+
+Original material
+- The code, templates, styles, dice images and synthesized sounds are original work by sergiotxc, released under the GNU AGPL-3.0 (LICENSE.txt).
+
+Third-party content (not covered by the AGPL)
+- Peregrinos de la Ruina (Pilgrims of the Ruin, Panic Engine) (c) Donn Stroud and Adam B. Forman (Psychoda Press). Spanish edition by Outremer Ediciones.
+- Chain Censer #1 (c) its authors.
+- The compendia and tables contain game content from those books, translated or adapted into Spanish for use in Foundry VTT. That content belongs to its rights holders. This project's license (AGPL-3.0) covers only the code and original material and grants no rights over the content of those books.
+- This is a free, non-commercial fan work. It is not affiliated with, sponsored or endorsed by Psychoda Press, Outremer Ediciones or the authors.
+- If you are a rights holder and want any content removed or changed, open an issue in the repository.
+
+Fonts
+- Uncial Antiqua, Alegreya, Grenze Gotisch, UnifrakturMaguntia and IM Fell English, under the SIL Open Font License 1.1.

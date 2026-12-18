@@ -1,0 +1,48 @@
+{
+  "_id": "LvHpoZu3jWTJPawn",
+  "name": "Armadura acolchada",
+  "type": "armadura",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "pa": {
+      "value": 2,
+      "max": 2
+    },
+    "coste": "",
+    "especial": "Aparece en los kits del iniciado de los secretos (PA 2).",
+    "escudo": false,
+    "equipada": false,
+    "origen": "chain",
+    "descripcion": "<p><strong>Protección de Armadura:</strong> 2 · <strong>Coste:</strong> —</p><p>Aparece en los kits del iniciado de los secretos (PA 2).</p><p><em>Cada golpe exitoso reduce la PA de la armadura en 1 a menos que la descripción del arma especifique otra cosa. La armadura con 0 PA no otorga protección hasta que se repare.</em></p><p><em>Fuente: Chain Censer #1 (traducción).</em></p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 5,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!LvHpoZu3jWTJPawn"
+}

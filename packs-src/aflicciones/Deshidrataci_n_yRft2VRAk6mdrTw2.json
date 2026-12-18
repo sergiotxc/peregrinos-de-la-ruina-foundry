@@ -1,0 +1,73 @@
+{
+  "_id": "yRft2VRAk6mdrTw2",
+  "name": "Deshidratación",
+  "type": "afliccion",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "tipo": "estado",
+    "gravedad": "",
+    "efecto": "Los viajeros que no puedan beber dos litros de agua por día (o cuatro para alguien que esté haciendo mucho esfuerzo) están deshidratados: (D) a tiradas de Agilidad, Intelecto, Cordura y Cuerpo.  A par",
+    "duracion": "",
+    "activa": true,
+    "desventajas": [
+      "agilidad",
+      "intelecto",
+      "cordura",
+      "cuerpo"
+    ],
+    "criticosAPifias": false,
+    "desesperacionConD": false,
+    "descripcion": "<ul><li>Los viajeros que no puedan beber dos litros de agua por día (o cuatro para alguien que esté haciendo mucho esfuerzo) están deshidratados: (D) a tiradas de Agilidad, Intelecto, Cordura y Cuerpo.</li><li>A partir del tercer día sin agua, se gana una Herida diaria hasta morir. Es posible recuperar las Heridas perdidas por deshidratación con 1d5 de descanso con suficiente líquido.</li></ul>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "herida",
+        "etiqueta": "Una Herida (cada día desde el 3.º)",
+        "formula": "",
+        "clave": "",
+        "nombre": "",
+        "texto": "",
+        "objetivo": "propio",
+        "duracion": "",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "spTqj5WpGRhsd7MS",
+  "sort": 1,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!yRft2VRAk6mdrTw2"
+}

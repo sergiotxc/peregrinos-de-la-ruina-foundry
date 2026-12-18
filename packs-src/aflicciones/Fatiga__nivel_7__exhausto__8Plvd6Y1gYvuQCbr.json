@@ -1,0 +1,58 @@
+{
+  "_id": "8Plvd6Y1gYvuQCbr",
+  "name": "Fatiga: nivel 7 (exhausto)",
+  "type": "afliccion",
+  "img": "icons/svg/sleep.svg",
+  "system": {
+    "tipo": "estado",
+    "gravedad": "",
+    "efecto": "Exhausto: (D) a todas las tiradas de atributo y salvaciones.",
+    "duracion": "",
+    "activa": true,
+    "desventajas": [
+      "fuerza",
+      "agilidad",
+      "intelecto",
+      "combate",
+      "presencia",
+      "cuerpo",
+      "miedo",
+      "cordura",
+      "resolucion",
+      "fe"
+    ],
+    "criticosAPifias": false,
+    "desesperacionConD": false,
+    "descripcion": "<p>Exhausto: (D) a todas las tiradas de atributo y salvaciones.</p><p><em>La fatiga es acumulativa. En la ficha del personaje se lleva con el selector de fatiga, que ya aplica la (D); estos objetos sirven para criaturas o empleados.</em></p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "VWwiRTMRWlaGWhJV",
+  "sort": 7,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!8Plvd6Y1gYvuQCbr"
+}

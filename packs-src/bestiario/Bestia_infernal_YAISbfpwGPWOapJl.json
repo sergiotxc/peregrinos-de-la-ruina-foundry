@@ -1,0 +1,119 @@
+{
+  "_id": "YAISbfpwGPWOapJl",
+  "name": "Bestia infernal",
+  "type": "criatura",
+  "img": "icons/svg/terror.svg",
+  "folder": "TU1W6zHsXFrjxZds",
+  "sort": 49,
+  "system": {
+    "grupo": "Bestias infernales",
+    "combate": 50,
+    "instinto": 35,
+    "pa": {
+      "value": 3,
+      "max": 3
+    },
+    "heridas": {
+      "value": 0,
+      "max": 2
+    },
+    "salud": {
+      "value": 20,
+      "max": 20
+    },
+    "ee": {
+      "value": 0,
+      "max": 0
+    },
+    "nivelDemonio": 0,
+    "feEspectadores": 0,
+    "heridasExtra": "",
+    "pagina": "77",
+    "origen": "basico",
+    "descripcion": "<p class=\"pdr-stat\"><strong>C: 50 · PA: 3 · I: 35 · H: 2(20)</strong></p><p>Cualquier tipo de híbrido de animal y humano. Mezclan distintas anatomías para que puedan volar con alas de pájaro, murciélago o insecto, y respirar por agallas, etc. Tira varias veces en la tabla siguiente.</p>\n<table><thead><tr><th>1d10</th><th>¿Qué partes?</th></tr></thead><tbody>\n<tr><td>1</td><td>Reptiliana</td></tr><tr><td>2</td><td>Aviar</td></tr><tr><td>3</td><td>Cabra, oveja o bova</td></tr><tr><td>4</td><td>Cerdo/Jabalí</td></tr><tr><td>5</td><td>Pez/Tiburón</td></tr>\n<tr><td>6</td><td>Cangrejo/Gamba</td></tr><tr><td>7</td><td>Murciélago</td></tr><tr><td>8</td><td>Pulpo/Calamar</td></tr><tr><td>9</td><td>Oso/Lobo</td></tr><tr><td>10</td><td>Insecto/Larva</td></tr></tbody></table><p><strong>Ataques:</strong> Varios apéndices 1d10</p>",
+    "demonio": true
+  },
+  "items": [
+    {
+      "_id": "tJIvyFAcvcIj6hkP",
+      "name": "Varios apéndices",
+      "type": "ataque",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "tirada": "combate",
+        "modo": "",
+        "herida": "",
+        "ignoraPA": 0,
+        "paExtra": 0,
+        "porNivel": "",
+        "extraImpar": "",
+        "objetivos": "",
+        "sangrado": 0,
+        "heridaGolpe": "",
+        "heridaGolpeColumna": "",
+        "danoExtra": "",
+        "danoExtraTexto": "",
+        "tiradaLibre": "",
+        "tiradaLibreTexto": "",
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        },
+        "dano": "1d10",
+        "especial": "",
+        "descripcion": ""
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!actors.items!YAISbfpwGPWOapJl.tJIvyFAcvcIj6hkP"
+    }
+  ],
+  "effects": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "prototypeToken": {
+    "name": "Bestia infernal",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "salud"
+    },
+    "bar2": {
+      "attribute": "heridas"
+    },
+    "texture": {
+      "src": "icons/svg/terror.svg"
+    },
+    "width": 1,
+    "height": 1,
+    "sight": {
+      "enabled": false
+    }
+  },
+  "_key": "!actors!YAISbfpwGPWOapJl"
+}

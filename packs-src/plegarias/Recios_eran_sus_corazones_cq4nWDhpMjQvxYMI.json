@@ -1,0 +1,76 @@
+{
+  "_id": "cq4nWDhpMjQvxYMI",
+  "name": "Recios eran sus corazones",
+  "type": "plegaria",
+  "img": "icons/svg/holy-shield.svg",
+  "system": {
+    "tipo": "hablada",
+    "longitud": "2 asaltos",
+    "efecto": "+10 temporal a la Resolución.",
+    "duracion": "1 hora",
+    "coste": "",
+    "descripcion": "<p><strong>Longitud:</strong> 2 asaltos · <strong>Duración:</strong> 1 hora</p><p><strong>Efecto:</strong> +10 temporal a la Resolución.</p><p>Las plegarias habladas se aprenden durante el extenso entrenamiento que recibe el clero. Deben ser pronunciadas con precisión además de oídas para surtir efecto. El clero puede elevar estas plegarias con una tirada exitosa de Fe.</p>",
+    "mods": [],
+    "acciones": [
+      {
+        "tipo": "efecto",
+        "etiqueta": "",
+        "formula": "",
+        "clave": "",
+        "nombre": "Recios eran sus corazones",
+        "texto": "",
+        "objetivo": "objetivos",
+        "duracion": "1 hora",
+        "usosEfecto": "",
+        "signo": "+",
+        "turibulo": false,
+        "mods": [
+          {
+            "clave": "resolucion",
+            "valor": 10,
+            "modo": "bono",
+            "habilidad": "",
+            "condicion": "",
+            "soloCuerpo": false,
+            "danoDemonios": "",
+            "hiereDemonios": false
+          }
+        ],
+        "falloPesar": "",
+        "falloClave": "",
+        "falloValor": "",
+        "falloHerida": false,
+        "falloSalud": "",
+        "falloTexto": ""
+      }
+    ],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "gdqqlUc7U56smUAa",
+  "sort": 2,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!cq4nWDhpMjQvxYMI"
+}

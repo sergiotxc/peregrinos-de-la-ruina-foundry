@@ -1,0 +1,51 @@
+{
+  "_id": "EJ6RKcucql6hCNXX",
+  "name": "Borracho",
+  "type": "afliccion",
+  "img": "icons/svg/daze.svg",
+  "system": {
+    "tipo": "estado",
+    "gravedad": "",
+    "efecto": "Cuando tomes más de dos copas en una hora, haz una salvación de Cuerpo. Si fallas, se te considera borracho: (D) a todas las tiradas de atributo físicas y (V) a las salvaciones de Miedo y Cordura.",
+    "duracion": "",
+    "activa": true,
+    "desventajas": [
+      "fuerza",
+      "agilidad",
+      "combate"
+    ],
+    "criticosAPifias": false,
+    "desesperacionConD": false,
+    "descripcion": "<ul><li>Cuando tomes más de dos copas en una hora, haz una salvación de Cuerpo. Si fallas, se te considera borracho: (D) a todas las tiradas de atributo físicas y (V) a las salvaciones de Miedo y Cordura.</li></ul>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": true
+  },
+  "effects": [],
+  "folder": "spTqj5WpGRhsd7MS",
+  "sort": 7,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!EJ6RKcucql6hCNXX"
+}

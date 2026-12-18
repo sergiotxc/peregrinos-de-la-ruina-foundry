@@ -1,0 +1,68 @@
+{
+  "_id": "foF09GYB2c6gg8nJ",
+  "name": "Arco largo",
+  "type": "arma",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "modos": [
+      {
+        "nombre": "Disparo",
+        "dano": "1d10",
+        "herida": "perforante",
+        "ignoraPA": 3,
+        "paExtra": 0,
+        "distancia": true,
+        "sangrado": 0,
+        "salvacion": {
+          "clave": "",
+          "dano": "siempre",
+          "perdidaClave": "",
+          "perdida": "",
+          "pesar": "",
+          "herida": "",
+          "heridaColumna": "",
+          "texto": ""
+        }
+      }
+    ],
+    "alcance": "Piedra-Flecha",
+    "coste": "60",
+    "especial": "A distancia. Ignora 3 de PA.",
+    "dosManos": true,
+    "cantidad": 1,
+    "equipada": false,
+    "categoria": "arma",
+    "origen": "basico",
+    "descripcion": "<p>Arco largo: 1d10 de daño. Tipo de daño: perforante/disparo. Especial: a distancia. Ignora 3 puntos de PA.</p><p><strong>Daño:</strong> 1d10 · <strong>Alcance:</strong> A tiro de piedra - a tiro de arco · <strong>Coste:</strong> 60 · <strong>Herida:</strong> perforante</p><p><strong>Especial:</strong> A distancia. Ignora 3 de PA.</p><p><em>Arma de dos manos.</em></p>",
+    "mods": [],
+    "acciones": [],
+    "usos": {
+      "value": 0,
+      "max": 0
+    },
+    "diario": false,
+    "usadoHoy": false,
+    "vinculo": "",
+    "eleccion": "",
+    "requiere": {
+      "clave": "",
+      "habilidad": "",
+      "umbral": 0,
+      "etiqueta": ""
+    },
+    "activo": false
+  },
+  "effects": [],
+  "folder": "Lm3C3A9Ldi0gg6Ik",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!foF09GYB2c6gg8nJ"
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "O5ihits65fAUVjb7",
+  "name": "Lenguas antiguas",
+  "type": "habilidad",
+  "img": "icons/svg/book.svg",
+  "system": {
+    "nivel": "maestro",
+    "docta": true,
+    "segmentos": 0,
+    "origen": "basico",
+    "descripcion": "<p>Conocimiento de una lengua olvidada que ya no se habla.</p><p><em>Habilidad docta (D).</em></p>"
+  },
+  "effects": [],
+  "folder": "8l3KYetR20Tpj7Ke",
+  "sort": 9,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!items!O5ihits65fAUVjb7"
+}

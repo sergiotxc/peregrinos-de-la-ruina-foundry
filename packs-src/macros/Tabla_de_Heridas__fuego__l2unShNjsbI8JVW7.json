@@ -1,0 +1,20 @@
+{
+  "_id": "l2unShNjsbI8JVW7",
+  "name": "Tabla de Heridas (fuego)",
+  "type": "script",
+  "command": "game.peregrinos.tablaHeridas(\"fuego\", \"1d10\");",
+  "img": "icons/svg/blood.svg",
+  "scope": "global",
+  "folder": null,
+  "sort": 13,
+  "ownership": {
+    "default": 2
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!macros!l2unShNjsbI8JVW7"
+}

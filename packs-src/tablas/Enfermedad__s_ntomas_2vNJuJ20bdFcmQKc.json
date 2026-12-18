@@ -1,0 +1,223 @@
+{
+  "_id": "2vNJuJ20bdFcmQKc",
+  "name": "Enfermedad: síntomas",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "TTQWkAwbzqAhH2Jz",
+      "type": "text",
+      "name": "",
+      "description": "Diarrea",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!2vNJuJ20bdFcmQKc.TTQWkAwbzqAhH2Jz"
+    },
+    {
+      "_id": "yWa5zE4EuMaYDlAk",
+      "type": "text",
+      "name": "",
+      "description": "Dolor corporal",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!2vNJuJ20bdFcmQKc.yWa5zE4EuMaYDlAk"
+    },
+    {
+      "_id": "AehzbsypidsoeQeC",
+      "type": "text",
+      "name": "",
+      "description": "Dolor de cabeza",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!2vNJuJ20bdFcmQKc.AehzbsypidsoeQeC"
+    },
+    {
+      "_id": "UjfEznRxhRZMeGwV",
+      "type": "text",
+      "name": "",
+      "description": "Estreñimiento",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!2vNJuJ20bdFcmQKc.UjfEznRxhRZMeGwV"
+    },
+    {
+      "_id": "FNQBrtOxAtK7HuBV",
+      "type": "text",
+      "name": "",
+      "description": "Fiebre",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!2vNJuJ20bdFcmQKc.FNQBrtOxAtK7HuBV"
+    },
+    {
+      "_id": "2JptyP7PeT80D6Nt",
+      "type": "text",
+      "name": "",
+      "description": "Infección",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!2vNJuJ20bdFcmQKc.2JptyP7PeT80D6Nt"
+    },
+    {
+      "_id": "vhl6iCk9Rp9GC0d8",
+      "type": "text",
+      "name": "",
+      "description": "Llagas",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!2vNJuJ20bdFcmQKc.vhl6iCk9Rp9GC0d8"
+    },
+    {
+      "_id": "d8d5Vaj5eyuxvsGp",
+      "type": "text",
+      "name": "",
+      "description": "Náuseas",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!2vNJuJ20bdFcmQKc.d8d5Vaj5eyuxvsGp"
+    },
+    {
+      "_id": "b5wYVV52MgunUqau",
+      "type": "text",
+      "name": "",
+      "description": "Sarpullidos",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!2vNJuJ20bdFcmQKc.b5wYVV52MgunUqau"
+    },
+    {
+      "_id": "atamXSBaHj83hzJn",
+      "type": "text",
+      "name": "",
+      "description": "Tos",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!2vNJuJ20bdFcmQKc.atamXSBaHj83hzJn"
+    }
+  ],
+  "folder": "dG7h9bkNj1fAQlE4",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!2vNJuJ20bdFcmQKc"
+}

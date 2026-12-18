@@ -1,0 +1,223 @@
+{
+  "_id": "WMCbzlFTLTUbjomT",
+  "name": "Heridas: Contundente",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "Recibir una Herida: 1d10 en la columna del tipo de daño. Golpe crítico: 1d5. La gravedad y el resultado del d10 pueden usarse como una pauta aproximada de cuántas semanas de recuperación hacen falta. Consulta «Curación y convalecencia» en las reglas.",
+  "formula": "1d10",
+  "replacement": true,
+  "displayRoll": true,
+  "results": [
+    {
+      "_id": "IBTbFvMgOGZJJF7p",
+      "type": "text",
+      "name": "",
+      "description": "<strong>N/A:</strong> Derribado.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        1
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!WMCbzlFTLTUbjomT.IBTbFvMgOGZJJF7p"
+    },
+    {
+      "_id": "3iwdihQOxSXMF4nA",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Menor:</strong> Sin aliento: (D) a las acciones hasta pasar una salvación de Cuerpo.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        2,
+        2
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!WMCbzlFTLTUbjomT.3iwdihQOxSXMF4nA"
+    },
+    {
+      "_id": "lTGiuGMPlkWAa3kr",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Menor:</strong> Moratones: (D) al usar esa extremidad 1d5 días.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        3,
+        3
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!WMCbzlFTLTUbjomT.lTGiuGMPlkWAa3kr"
+    },
+    {
+      "_id": "Lbyvcc2jSmNoWDYv",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Menor:</strong> Dedo(s) roto(s).",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        4,
+        4
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!WMCbzlFTLTUbjomT.Lbyvcc2jSmNoWDYv"
+    },
+    {
+      "_id": "Q7BcdrteFW2dxmQ0",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mayor:</strong> Mano o pie roto.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        5,
+        5
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!WMCbzlFTLTUbjomT.Q7BcdrteFW2dxmQ0"
+    },
+    {
+      "_id": "VtGQ92pzXmAlteQ8",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mayor:</strong> Extremidad rota.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        6,
+        6
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!WMCbzlFTLTUbjomT.VtGQ92pzXmAlteQ8"
+    },
+    {
+      "_id": "doQNFFp015PhF1eK",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mayor:</strong> Contusión: (D) en tiradas mentales.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        7
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!WMCbzlFTLTUbjomT.doQNFFp015PhF1eK"
+    },
+    {
+      "_id": "sz2lxk8LJ4n0k5oq",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Letal (tirada de muerte en 1d10 minutos):</strong> Costillas rotas y órganos dañados.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        8,
+        8
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!WMCbzlFTLTUbjomT.sz2lxk8LJ4n0k5oq"
+    },
+    {
+      "_id": "hmHeVK6WA4d9CL5f",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Letal (tirada de muerte en 1d10 minutos):</strong> Hemorragia interna.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        9
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!WMCbzlFTLTUbjomT.hmHeVK6WA4d9CL5f"
+    },
+    {
+      "_id": "fu01hpO0PpmBRGmu",
+      "type": "text",
+      "name": "",
+      "description": "<strong>Mortal (tirada de muerte):</strong> Fractura de columna o cráneo.",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        10,
+        10
+      ],
+      "weight": 1,
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "systemId": "peregrinos-ruina",
+        "systemVersion": "1.0.0",
+        "coreVersion": "13.346"
+      },
+      "_key": "!tables.results!WMCbzlFTLTUbjomT.fu01hpO0PpmBRGmu"
+    }
+  ],
+  "folder": "DgfxkZmPQ4UJYyCP",
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "peregrinos-ruina",
+    "systemVersion": "1.0.0",
+    "coreVersion": "13.346"
+  },
+  "_key": "!tables!WMCbzlFTLTUbjomT"
+}
