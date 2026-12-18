@@ -78,8 +78,11 @@
       "flags": {},
       "_stats": {
         "systemId": "peregrinos-ruina",
-        "systemVersion": "1.0.0",
-        "coreVersion": "13.346"
+        "systemVersion": "2.0.0",
+        "coreVersion": "14.371",
+        "createdTime": 1797552000000,
+        "modifiedTime": 1797552000000,
+        "lastModifiedBy": null
       },
       "_key": "!actors.items!aqLWxOtQffiaAiuy.GMEUVbO1QgMvH7UA"
     },
@@ -126,8 +129,11 @@
       "flags": {},
       "_stats": {
         "systemId": "peregrinos-ruina",
-        "systemVersion": "1.0.0",
-        "coreVersion": "13.346"
+        "systemVersion": "2.0.0",
+        "coreVersion": "14.371",
+        "createdTime": 1797552000000,
+        "modifiedTime": 1797552000000,
+        "lastModifiedBy": null
       },
       "_key": "!actors.items!aqLWxOtQffiaAiuy.Q5iShyzEpbUybxPF"
     },
@@ -174,8 +180,11 @@
       "flags": {},
       "_stats": {
         "systemId": "peregrinos-ruina",
-        "systemVersion": "1.0.0",
-        "coreVersion": "13.346"
+        "systemVersion": "2.0.0",
+        "coreVersion": "14.371",
+        "createdTime": 1797552000000,
+        "modifiedTime": 1797552000000,
+        "lastModifiedBy": null
       },
       "_key": "!actors.items!aqLWxOtQffiaAiuy.dZ5pkL6Pv5jHYZv2"
     },
@@ -222,8 +231,11 @@
       "flags": {},
       "_stats": {
         "systemId": "peregrinos-ruina",
-        "systemVersion": "1.0.0",
-        "coreVersion": "13.346"
+        "systemVersion": "2.0.0",
+        "coreVersion": "14.371",
+        "createdTime": 1797552000000,
+        "modifiedTime": 1797552000000,
+        "lastModifiedBy": null
       },
       "_key": "!actors.items!aqLWxOtQffiaAiuy.XaFyjK9dQR1A2cIY"
     },
@@ -270,8 +282,11 @@
       "flags": {},
       "_stats": {
         "systemId": "peregrinos-ruina",
-        "systemVersion": "1.0.0",
-        "coreVersion": "13.346"
+        "systemVersion": "2.0.0",
+        "coreVersion": "14.371",
+        "createdTime": 1797552000000,
+        "modifiedTime": 1797552000000,
+        "lastModifiedBy": null
       },
       "_key": "!actors.items!aqLWxOtQffiaAiuy.hFqM1AS486CZDk7Z"
     }
@@ -283,8 +298,11 @@
   "flags": {},
   "_stats": {
     "systemId": "peregrinos-ruina",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.346"
+    "systemVersion": "2.0.0",
+    "coreVersion": "14.371",
+    "createdTime": 1797552000000,
+    "modifiedTime": 1797552000000,
+    "lastModifiedBy": null
   },
   "prototypeToken": {
     "name": "Demonio básico (plantilla)",

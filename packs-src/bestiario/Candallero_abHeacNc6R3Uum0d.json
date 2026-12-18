@@ -78,8 +78,11 @@
       "flags": {},
       "_stats": {
         "systemId": "peregrinos-ruina",
-        "systemVersion": "1.0.0",
-        "coreVersion": "13.346"
+        "systemVersion": "2.0.0",
+        "coreVersion": "14.371",
+        "createdTime": 1797552000000,
+        "modifiedTime": 1797552000000,
+        "lastModifiedBy": null
       },
       "_key": "!actors.items!abHeacNc6R3Uum0d.KFtT89YnDbqQLITt"
     },
@@ -126,8 +129,11 @@
       "flags": {},
       "_stats": {
         "systemId": "peregrinos-ruina",
-        "systemVersion": "1.0.0",
-        "coreVersion": "13.346"
+        "systemVersion": "2.0.0",
+        "coreVersion": "14.371",
+        "createdTime": 1797552000000,
+        "modifiedTime": 1797552000000,
+        "lastModifiedBy": null
       },
       "_key": "!actors.items!abHeacNc6R3Uum0d.B0CynhGbWV3KVNpQ"
     },
@@ -174,8 +180,11 @@
       "flags": {},
       "_stats": {
         "systemId": "peregrinos-ruina",
-        "systemVersion": "1.0.0",
-        "coreVersion": "13.346"
+        "systemVersion": "2.0.0",
+        "coreVersion": "14.371",
+        "createdTime": 1797552000000,
+        "modifiedTime": 1797552000000,
+        "lastModifiedBy": null
       },
       "_key": "!actors.items!abHeacNc6R3Uum0d.INhbA5NEBr6d0Wob"
     },
@@ -222,8 +231,11 @@
       "flags": {},
       "_stats": {
         "systemId": "peregrinos-ruina",
-        "systemVersion": "1.0.0",
-        "coreVersion": "13.346"
+        "systemVersion": "2.0.0",
+        "coreVersion": "14.371",
+        "createdTime": 1797552000000,
+        "modifiedTime": 1797552000000,
+        "lastModifiedBy": null
       },
       "_key": "!actors.items!abHeacNc6R3Uum0d.TyTA68wx9McJbrrk"
     }
@@ -235,8 +247,11 @@
   "flags": {},
   "_stats": {
     "systemId": "peregrinos-ruina",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.346"
+    "systemVersion": "2.0.0",
+    "coreVersion": "14.371",
+    "createdTime": 1797552000000,
+    "modifiedTime": 1797552000000,
+    "lastModifiedBy": null
   },
   "prototypeToken": {
     "name": "Candallero",

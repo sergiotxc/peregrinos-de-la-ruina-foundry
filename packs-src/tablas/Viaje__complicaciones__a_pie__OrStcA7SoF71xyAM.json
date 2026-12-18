@@ -22,8 +22,11 @@
       "flags": {},
       "_stats": {
         "systemId": "peregrinos-ruina",
-        "systemVersion": "1.0.0",
-        "coreVersion": "13.346"
+        "systemVersion": "2.0.0",
+        "coreVersion": "14.371",
+        "createdTime": 1797552000000,
+        "modifiedTime": 1797552000000,
+        "lastModifiedBy": null
       },
       "_key": "!tables.results!OrStcA7SoF71xyAM.rPpyM7cU8FIjDx31"
     },
@@ -42,8 +45,11 @@
       "flags": {},
       "_stats": {
         "systemId": "peregrinos-ruina",
-        "systemVersion": "1.0.0",
-        "coreVersion": "13.346"
+        "systemVersion": "2.0.0",
+        "coreVersion": "14.371",
+        "createdTime": 1797552000000,
+        "modifiedTime": 1797552000000,
+        "lastModifiedBy": null
       },
       "_key": "!tables.results!OrStcA7SoF71xyAM.bEJw3Q6CksAZY8a0"
     },
@@ -62,8 +68,11 @@
       "flags": {},
       "_stats": {
         "systemId": "peregrinos-ruina",
-        "systemVersion": "1.0.0",
-        "coreVersion": "13.346"
+        "systemVersion": "2.0.0",
+        "coreVersion": "14.371",
+        "createdTime": 1797552000000,
+        "modifiedTime": 1797552000000,
+        "lastModifiedBy": null
       },
       "_key": "!tables.results!OrStcA7SoF71xyAM.fJoBwYHdgLJt2UVP"
     },
@@ -82,8 +91,11 @@
       "flags": {},
       "_stats": {
         "systemId": "peregrinos-ruina",
-        "systemVersion": "1.0.0",
-        "coreVersion": "13.346"
+        "systemVersion": "2.0.0",
+        "coreVersion": "14.371",
+        "createdTime": 1797552000000,
+        "modifiedTime": 1797552000000,
+        "lastModifiedBy": null
       },
       "_key": "!tables.results!OrStcA7SoF71xyAM.zbMbITJhrlgIyWee"
     },
@@ -102,8 +114,11 @@
       "flags": {},
       "_stats": {
         "systemId": "peregrinos-ruina",
-        "systemVersion": "1.0.0",
-        "coreVersion": "13.346"
+        "systemVersion": "2.0.0",
+        "coreVersion": "14.371",
+        "createdTime": 1797552000000,
+        "modifiedTime": 1797552000000,
+        "lastModifiedBy": null
       },
       "_key": "!tables.results!OrStcA7SoF71xyAM.auAE697NZ4Dt3DN8"
     },
@@ -122,8 +137,11 @@
       "flags": {},
       "_stats": {
         "systemId": "peregrinos-ruina",
-        "systemVersion": "1.0.0",
-        "coreVersion": "13.346"
+        "systemVersion": "2.0.0",
+        "coreVersion": "14.371",
+        "createdTime": 1797552000000,
+        "modifiedTime": 1797552000000,
+        "lastModifiedBy": null
       },
       "_key": "!tables.results!OrStcA7SoF71xyAM.cvSdmNXWlPqp5cvk"
     }
@@ -136,8 +154,11 @@
   "flags": {},
   "_stats": {
     "systemId": "peregrinos-ruina",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.346"
+    "systemVersion": "2.0.0",
+    "coreVersion": "14.371",
+    "createdTime": 1797552000000,
+    "modifiedTime": 1797552000000,
+    "lastModifiedBy": null
   },
   "_key": "!tables!OrStcA7SoF71xyAM"
 }

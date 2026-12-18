@@ -77,8 +77,11 @@
       "flags": {},
       "_stats": {
         "systemId": "peregrinos-ruina",
-        "systemVersion": "1.0.0",
-        "coreVersion": "13.346"
+        "systemVersion": "2.0.0",
+        "coreVersion": "14.371",
+        "createdTime": 1797552000000,
+        "modifiedTime": 1797552000000,
+        "lastModifiedBy": null
       },
       "_key": "!actors.items!2Khs4gAWBlhpJGqb.VfGtQ5K50XGBN1h3"
     },
@@ -125,8 +128,11 @@
       "flags": {},
       "_stats": {
         "systemId": "peregrinos-ruina",
-        "systemVersion": "1.0.0",
-        "coreVersion": "13.346"
+        "systemVersion": "2.0.0",
+        "coreVersion": "14.371",
+        "createdTime": 1797552000000,
+        "modifiedTime": 1797552000000,
+        "lastModifiedBy": null
       },
       "_key": "!actors.items!2Khs4gAWBlhpJGqb.jPCVgfvnRJFsaK22"
     },
@@ -173,8 +179,11 @@
       "flags": {},
       "_stats": {
         "systemId": "peregrinos-ruina",
-        "systemVersion": "1.0.0",
-        "coreVersion": "13.346"
+        "systemVersion": "2.0.0",
+        "coreVersion": "14.371",
+        "createdTime": 1797552000000,
+        "modifiedTime": 1797552000000,
+        "lastModifiedBy": null
       },
       "_key": "!actors.items!2Khs4gAWBlhpJGqb.H9L3bOjknGOde59z"
     }
@@ -186,8 +195,11 @@
   "flags": {},
   "_stats": {
     "systemId": "peregrinos-ruina",
-    "systemVersion": "1.0.0",
-    "coreVersion": "13.346"
+    "systemVersion": "2.0.0",
+    "coreVersion": "14.371",
+    "createdTime": 1797552000000,
+    "modifiedTime": 1797552000000,
+    "lastModifiedBy": null
   },
   "prototypeToken": {
     "name": "Diablillo incitador",

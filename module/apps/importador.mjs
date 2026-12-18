@@ -105,20 +105,23 @@ export async function importarCompendios(ids, { reemplazar = false } = {}) {
       }
       const ya = importadosDe(pack);
       const docs = await pack.getDocuments();
-      const crear = [];
-      const borrar = [];
+      const crear = [], reemplazos = [], borrar = [];
       for (const d of docs) {
         const previo = ya.get(d.id);
         if (previo && !reemplazar) continue;
-        if (previo) borrar.push(previo.id);
-        const datos = col.fromCompendium(d, { keepId: !game.collections.get(tipo).has(d.id) || !!previo });
+        // V14 (14.371) no deja crear con keepId un documento cuyo id ya existe: el que ya se importó con el mismo id se
+        // reemplaza con createOrReplaceDocuments; solo se conserva el id si está libre.
+        const mismoId = previo?.id === d.id;
+        const datos = col.fromCompendium(d, { keepId: mismoId || !game.collections.get(tipo).has(d.id) });
         datos.folder = mapa.get(d.folder?.id ?? d.folder)?.id ?? base.id;
-        crear.push(datos);
+        if (mismoId) reemplazos.push(datos);
+        else { if (previo) borrar.push(previo.id); crear.push(datos); }
       }
       if (borrar.length) await cls.deleteDocuments(borrar);
+      for (let i = 0; i < reemplazos.length; i += 100) await cls.createOrReplaceDocuments(reemplazos.slice(i, i + 100), { keepId: true });
       for (let i = 0; i < crear.length; i += 100) await cls.createDocuments(crear.slice(i, i + 100), { keepId: true });
-      const saltados = docs.length - crear.length;
-      resumen.push(`<strong>${pack.metadata.label}</strong>: ${crear.length} importados${borrar.length ? ` (${borrar.length} reemplazados)` : ""}${saltados ? `, ${saltados} ya estaban` : ""}.`);
+      const importados = crear.length + reemplazos.length, saltados = docs.length - importados;
+      resumen.push(`<strong>${pack.metadata.label}</strong>: ${importados} importados${reemplazos.length + borrar.length ? ` (${reemplazos.length + borrar.length} reemplazados)` : ""}${saltados ? `, ${saltados} ya estaban` : ""}.`);
     } catch (e) {
       console.error(`Peregrinos | Error al importar ${pack.collection}`, e);
       resumen.push(`<strong>${pack.metadata.label}</strong>: error (${e.message}).`);

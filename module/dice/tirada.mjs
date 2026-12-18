@@ -134,7 +134,7 @@ export function textoOpciones(o) {
  * @returns {Promise<{resultado, valor, exito, mensaje}>}
  */
 export async function tiradaPorcentual({ actor, clave, objetivo, etiqueta, modo = "normal", habilidad = null, tipo = "atributo",
-  contexto = {}, flavor = "", aplicarPesar = true, conDesesperacion = true, rollMode = null, sinMensaje = false, falloAutomatico = false }) {
+  contexto = {}, flavor = "", aplicarPesar = true, conDesesperacion = true, visibilidad = null, sinMensaje = false, falloAutomatico = false }) {
   const nTiradas = modo === "normal" ? 1 : 2;
   const rolls = [];
   for (let i = 0; i < nTiradas; i++) rolls.push(await new Roll("1d100").evaluate());
@@ -203,8 +203,8 @@ export async function tiradaPorcentual({ actor, clave, objetivo, etiqueta, modo 
     sound: CONFIG.sounds.dice,
     flags: { [SISTEMA]: { tipo: "tirada", actorUuid: actor?.uuid, resultado: ev.resultado, clave, contexto: limpiarContexto(contexto) } }
   };
-  ChatMessage.implementation.applyRollMode(chatData, rollMode ?? game.settings.get("core", "rollMode"));
-  const mensaje = await ChatMessage.implementation.create(chatData);
+  // V14: los «modos de tirada» son ahora modos de visibilidad del mensaje; sin modo se usa el elegido en el chat.
+  const mensaje = await ChatMessage.implementation.create(ChatMessage.implementation.applyMode(chatData, visibilidad ?? undefined));
   resultadoFinal.mensaje = mensaje;
 
   if (esPJ && conDesesperacion && ev.resultado === "pifia" && game.settings.get(SISTEMA, "desesperacionAutomatica")) {
@@ -324,8 +324,7 @@ export async function tiradaDesesperacion(actor, { modo = null } = {}) {
     <div class="pdr-linea-tirada">${dados}</div>${cuerpo}
     ${notas.length ? `<ul class="pdr-notas">${notas.map(t => `<li>${t}</li>`).join("")}</ul>` : ""}</div>`;
   const chatData = { speaker: ChatMessage.getSpeaker({ actor }), content, rolls, sound: CONFIG.sounds.dice, flags: { [SISTEMA]: { tipo: "desesperacion", actorUuid: actor.uuid } } };
-  ChatMessage.implementation.applyRollMode(chatData, game.settings.get("core", "rollMode"));
-  return ChatMessage.implementation.create(chatData);
+  return ChatMessage.implementation.create(ChatMessage.implementation.applyMode(chatData));
 }
 
 /** Aplica los efectos inequívocos de la tabla de desesperación (p. 28). */
@@ -445,8 +444,7 @@ export async function tirarTablaHeridas({ actor = null, herida = "contundente", 
     ${botonesH.length ? `<div class="pdr-botones">${botonesH.join("")}</div>` : ""}
     ${actor?.type === "personaje" && n >= 8 ? `<div class="pdr-botones"><button type="button" data-pdr-accion="muerte"><i class="fa-solid fa-skull-crossbones"></i> Tirada de muerte</button></div>` : ""}</div>`;
   const chatData = { speaker: actor ? ChatMessage.getSpeaker({ actor }) : ChatMessage.getSpeaker(), content, rolls: [roll], sound: CONFIG.sounds.dice, flags: { [SISTEMA]: { tipo: "heridas", actorUuid: actor?.uuid, titulo } } };
-  ChatMessage.implementation.applyRollMode(chatData, game.settings.get("core", "rollMode"));
-  return ChatMessage.implementation.create(chatData);
+  return ChatMessage.implementation.create(ChatMessage.implementation.applyMode(chatData));
 }
 
 /** Tirada de muerte (p. 30): 1d10 en secreto para el Maestresala. */

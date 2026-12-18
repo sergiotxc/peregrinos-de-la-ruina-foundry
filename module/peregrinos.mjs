@@ -1,5 +1,5 @@
 /**
- * Peregrinos de la Ruina — sistema no oficial para Foundry VTT V13.
+ * Peregrinos de la Ruina — sistema no oficial para Foundry VTT V14.
  */
 import { SISTEMA, PDR } from "./config.mjs";
 import { MODELOS_ACTOR, MODELOS_OBJETO } from "./data/modelos.mjs";
@@ -33,7 +33,7 @@ import { PanelSonidos, registrarSonidos, sonarEfecto } from "./apps/sonidos.mjs"
 
 Hooks.once("init", () => {
   // Nombre del libro para el estado «derribado» (Foundry lo trae como «Prone» o con su propia traducción)
-  const derribado = CONFIG.statusEffects?.find(e => e.id === "prone");
+  const derribado = CONFIG.statusEffects?.prone;
   if (derribado) derribado.name = "Derribado";
   console.log(`${SISTEMA} | Iniciando Peregrinos de la Ruina`);
   CONFIG.PDR = PDR;

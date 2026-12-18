@@ -49,7 +49,7 @@ export async function finDelCombate(combate) {
   const ret = retirados();
   resumen.push(...ret.map(a => `${a.name}: se retiró`));
   const heridos = [...new Set(pjs)].filter(conHeridasAbiertas);
-  const efectos = combate.combatants.map(c => c.actor).filter(Boolean).flatMap(a => a.effects.filter(e => e.duration?.rounds || e.getFlag(SISTEMA, "finCombate")).map(e => ({ a, e })));
+  const efectos = combate.combatants.map(c => c.actor).filter(Boolean).flatMap(a => a.effects.filter(e => e.duration?.units === "rounds" || e.getFlag(SISTEMA, "finCombate")).map(e => ({ a, e })));
 
   const fila = (name, marcado, texto, deshabilitado = false) => `<label class="pdr-check-fila"><input type="checkbox" name="${name}" ${marcado ? "checked" : ""} ${deshabilitado ? "disabled" : ""}> <span>${texto}</span></label>`;
   const content = `<div class="pdr-fin-combate">

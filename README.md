@@ -1,6 +1,6 @@
-# Peregrinos de la Ruina para Foundry VTT v13 (no oficial, en español)
+# Peregrinos de la Ruina para Foundry VTT v14 (no oficial, en español)
 
-Sistema no oficial para jugar a *Peregrinos de la Ruina* (Panic Engine) en Foundry VTT v13, con todos los textos en español e incluyendo la expansión *Chain Censer #1* traducida. Tiradas d100 con críticos, pifias, Pesar y desesperación; fichas de personaje, empleado y criatura; creación de personaje guiada; y una Mesa del Maestresala con todo lo que necesita quien dirige la partida.
+Sistema no oficial para jugar a *Peregrinos de la Ruina* (Panic Engine) en Foundry VTT v14, con todos los textos en español e incluyendo la expansión *Chain Censer #1* traducida. Tiradas d100 con críticos, pifias, Pesar y desesperación; fichas de personaje, empleado y criatura; creación de personaje guiada; y una Mesa del Maestresala con todo lo que necesita quien dirige la partida.
 
 > **Se recomienda tener el reglamento.** *Peregrinos de la Ruina* es un juego de Psychoda Press (edición en castellano de Outremer Ediciones). Este sistema es una herramienta para Foundry y no sustituye al libro. Los compendios contienen contenido de juego del libro y de *Chain Censer #1*: es contenido de sus titulares y no está cubierto por la licencia de este proyecto (ver [Créditos y licencias](#créditos-y-licencias)).
 
@@ -14,16 +14,22 @@ Es un proyecto de aficionados, gratuito y sin ánimo de lucro. No está afiliado
 2. Pega esta URL en **URL del manifiesto** y pulsa **Instalar**:
 
    ```
-   https://raw.githubusercontent.com/sergiotxc/peregrinos-de-la-ruina-foundry/main/system.json
+   https://raw.githubusercontent.com/sergiotxc/peregrinos-de-la-ruina-foundry/v14/system.json
    ```
 
 3. Crea un mundo con el sistema **Peregrinos de la Ruina (no oficial, en español)**.
 
 Foundry avisará cuando haya versiones nuevas.
 
-**A mano**: descarga `peregrinos-ruina.zip` de la [release v1.0.0](https://github.com/sergiotxc/peregrinos-de-la-ruina-foundry/releases/tag/v1.0.0), crea la carpeta `Data/systems/peregrinos-ruina/` y descomprime el ZIP dentro. Debe quedar `Data/systems/peregrinos-ruina/system.json`.
+**A mano**: descarga `peregrinos-ruina.zip` de la [release v2.0.0](https://github.com/sergiotxc/peregrinos-de-la-ruina-foundry/releases/tag/v2.0.0), crea la carpeta `Data/systems/peregrinos-ruina/` y descomprime el ZIP dentro. Debe quedar `Data/systems/peregrinos-ruina/system.json`.
 
-Requiere Foundry VTT v13. Para los dados 3D se recomienda el módulo *Dice So Nice*.
+Requiere Foundry VTT v14. Para los dados 3D se recomienda el módulo *Dice So Nice*.
+
+**¿Sigues en Foundry v13?** Usa la versión 1.0.x (rama `main`), con este manifiesto:
+
+```
+https://raw.githubusercontent.com/sergiotxc/peregrinos-de-la-ruina-foundry/main/system.json
+```
 
 ## Capturas
 

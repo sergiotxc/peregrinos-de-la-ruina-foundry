@@ -35,7 +35,7 @@ export function fuentes(actor) {
   }
   const crisisFe = actor.items.some(i => i.type === "afliccion" && i.system.activa && norm(i.name).includes("crisis de fe"));
   for (const e of actor.effects) {
-    if (e.disabled) continue;
+    if (e.disabled || e.duration?.expired) continue;
     const f = e.flags?.[SISTEMA];
     if (!f?.mods?.length) continue;
     if (crisisFe && f.origen === "hablada") continue; // Crisis de fe: no se beneficia de plegarias pronunciadas
@@ -151,7 +151,7 @@ async function gastarUsoEfecto(e) {
 /*  Efectos temporales                                                 */
 /* ------------------------------------------------------------------ */
 
-/** Convierte «2d5 asaltos», «½ hora», «1d10+5 horas»… en duración de ActiveEffect. */
+/** Convierte «2d5 asaltos», «½ hora», «1d10+5 horas»… en duración de ActiveEffect (v14: {value, units}). */
 export async function duracionDe(texto) {
   const t = norm(texto).replace("½", "0.5").replace("media", "0.5");
   if (!t || /mientras|hasta|permanente/.test(t)) return { duracion: {}, texto: texto || "Hasta que se retire" };
@@ -161,10 +161,10 @@ export async function duracionDe(texto) {
   if (m[1]) n = /d/.test(m[1]) ? (await new Roll(m[1].replace(/\s/g, "")).evaluate()).total : Number(m[1]);
   const u = m[2];
   if (u.startsWith("combate")) return { duracion: {}, texto: "Hasta el final del combate", finCombate: true };
-  if (u.startsWith("asalto") || u.startsWith("ronda")) return { duracion: { rounds: n }, texto: `${n} asalto${n === 1 ? "" : "s"}` };
+  if (u.startsWith("asalto") || u.startsWith("ronda")) return { duracion: { value: n, units: "rounds" }, texto: `${n} asalto${n === 1 ? "" : "s"}` };
   const seg = u.startsWith("minuto") ? 60 : u.startsWith("hora") ? 3600 : u.startsWith("dia") ? 86400 : 604800;
   const etq = u.startsWith("minuto") ? "minuto" : u.startsWith("hora") ? "hora" : u.startsWith("dia") ? "día" : "semana";
-  return { duracion: { seconds: Math.round(n * seg) }, texto: `${n} ${etq}${n === 1 ? "" : "s"}` };
+  return { duracion: { value: Math.round(n * seg), units: "seconds" }, texto: `${n} ${etq}${n === 1 ? "" : "s"}` };
 }
 
 /**
@@ -178,27 +178,41 @@ export async function crearEfecto(actor, { nombre, img = "icons/svg/aura.svg", m
   const d = await duracionDe(duracion);
   const modsFinal = mods.map(m => ({ ...m, ...(arma ? { arma } : {}) }));
   const [e] = await actor.createEmbeddedDocuments("ActiveEffect", [{
-    name: nombre, img, origin: fuenteUuid || null, description: descripcion, duration: d.duracion, changes: [],
+    name: nombre, img, origin: fuenteUuid || null, description: descripcion, duration: d.duracion,
+    ...(d.duracion.units ? { start: ActiveEffect.implementation.getEffectStart() } : {}),
     flags: { [SISTEMA]: { mods: modsFinal, usos, origen, finCombate: !!d.finCombate, duracionTexto: d.texto } }
   }]);
   return { creado: e, texto: `${actor.name}: ${nombre} (${d.texto}${usos ? `, ${usos} uso${usos === 1 ? "" : "s"}` : ""}).` };
 }
 
-/** Elimina efectos caducados (combate y tiempo del mundo) y los de «hasta el final del combate». Solo el Maestresala activo. */
+/**
+ * Caducidad de los efectos temporales. V14 lleva la cuenta de la duración (asaltos o tiempo del mundo) y marca el efecto
+ * como caducado (duration.expired); aquí solo se retira y se avisa al Maestresala. Además, al terminar el combate se
+ * retiran los de «hasta el final del combate». Solo lo hace el Maestresala activo.
+ */
 export function registrarCaducidad() {
-  const limpiar = async (actores) => {
-    if (!game.user.isActiveGM) return;
-    for (const a of actores) {
-      if (!a) continue;
-      const fuera = a.effects.filter(e => e.flags?.[SISTEMA] && e.duration?.remaining !== null && e.duration?.remaining !== undefined && e.duration.remaining <= 0 && (e.duration.rounds || e.duration.seconds || e.duration.turns));
-      if (fuera.length) {
-        await a.deleteEmbeddedDocuments("ActiveEffect", fuera.map(e => e.id));
-        ChatMessage.implementation.create({ speaker: ChatMessage.getSpeaker({ actor: a }), whisper: ChatMessage.getWhisperRecipients("GM").map(u => u.id), content: `<div class="pdr-tarjeta"><p>Termina: ${fuera.map(e => e.name).join(", ")} (${a.name}).</p></div>` });
-      }
-    }
+  const avisos = new Map();
+  const retirar = async (efecto) => {
+    const actor = efecto.parent;
+    if (!(actor instanceof Actor) || !actor.effects.has(efecto.id)) return;
+    const nombre = efecto.name;
+    await efecto.delete();
+    const lista = avisos.get(actor.uuid) ?? { actor, nombres: [] };
+    lista.nombres.push(nombre);
+    avisos.set(actor.uuid, lista);
+    clearTimeout(lista.t);
+    lista.t = setTimeout(() => {
+      avisos.delete(actor.uuid);
+      ChatMessage.implementation.create({ speaker: ChatMessage.getSpeaker({ actor }), whisper: ChatMessage.getWhisperRecipients("GM").map(u => u.id), content: `<div class="pdr-tarjeta"><p>Termina: ${lista.nombres.join(", ")} (${actor.name}).</p></div>` });
+    }, 100);
   };
-  Hooks.on("updateCombat", (c, cambios) => { if ("round" in cambios || "turn" in cambios) limpiar(c.combatants.map(x => x.actor)); });
-  Hooks.on("updateWorldTime", () => limpiar([...game.actors, ...(canvas.tokens?.placeables.filter(t => !t.document.actorLink).map(t => t.actor) ?? [])]));
+  Hooks.on("updateActiveEffect", (efecto, cambios) => {
+    if (game.user.isActiveGM && cambios.duration?.expired && efecto.flags?.[SISTEMA]) retirar(efecto);
+  });
+  Hooks.once("ready", () => {
+    if (!game.user.isActiveGM) return;
+    for (const a of game.actors) for (const e of a.effects) if (e.flags?.[SISTEMA] && e.duration?.expired) retirar(e);
+  });
   Hooks.on("deleteCombat", async (c) => {
     if (!game.user.isActiveGM) return;
     for (const a of c.combatants.map(x => x.actor)) {
@@ -212,7 +226,7 @@ export function registrarCaducidad() {
 export async function alDormir(actor) {
   const items = actor.items.filter(i => i.system.diario && i.system.usadoHoy).map(i => ({ _id: i.id, "system.usadoHoy": false }));
   if (items.length) await actor.updateEmbeddedDocuments("Item", items);
-  const fuera = actor.effects.filter(e => e.flags?.[SISTEMA] && e.duration?.seconds && e.duration.seconds < 86400 * 7);
+  const fuera = actor.effects.filter(e => e.flags?.[SISTEMA] && !["rounds", "turns"].includes(e.duration?.units) && Number.isFinite(e.duration?.seconds) && e.duration.seconds < 86400 * 7);
   if (fuera.length) await actor.deleteEmbeddedDocuments("ActiveEffect", fuera.map(e => e.id));
   return { usos: items.length, efectos: fuera.map(e => e.name) };
 }

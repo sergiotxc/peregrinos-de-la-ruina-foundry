@@ -87,9 +87,9 @@ function porcentaje(v, m) { return m > 0 ? Math.max(0, Math.min(100, Math.round(
 function datosPersonaje(a, seleccion) {
   const s = a.system;
   const saludMax = s.salud.maxTotal ?? s.salud.max;
-  const efectos = a.effects.filter(e => !e.disabled && !e.getFlag(SISTEMA, "espejo")).map(e => ({
+  const efectos = a.effects.filter(e => !e.disabled && !e.duration?.expired && !e.getFlag(SISTEMA, "espejo")).map(e => ({
     id: e.id, nombre: e.name, img: e.img,
-    resto: e.duration?.remaining ? `${e.duration.remaining} ${e.duration.rounds ? "asaltos" : "s"}` : (e.flags?.[SISTEMA]?.duracionTexto ?? "")
+    resto: (Number.isFinite(e.duration?.value) && e.duration.label) || (e.flags?.[SISTEMA]?.duracionTexto ?? "")
   }));
   const aflicciones = a.items.filter(i => i.type === "afliccion" && i.system.activa).map(i => ({ id: i.id, nombre: i.name, img: i.img }));
   return {

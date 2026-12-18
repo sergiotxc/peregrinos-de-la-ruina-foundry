@@ -2,7 +2,7 @@
   "name": "peregrinos-de-la-ruina-foundry",
   "private": true,
   "type": "module",
-  "description": "Sistema no oficial para Foundry VTT v13 (herramientas de desarrollo)",
+  "description": "Sistema no oficial para Foundry VTT v14 (herramientas de desarrollo)",
   "scripts": {
     "validate": "node tools/validate.mjs",
     "build:packs": "node tools/compile-packs.mjs"

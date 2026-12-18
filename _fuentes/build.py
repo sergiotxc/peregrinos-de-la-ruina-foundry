@@ -20,7 +20,9 @@ else:  # estructura de trabajo original: proyecto/build, proyecto/data, proyecto
   SIS = os.path.join(RAIZ, "sistema", "peregrinos-ruina")
   SRC = os.path.join(RAIZ, "packs-src")
   TB = json.load(open(os.path.join(RAIZ, "data", "tablas_basicas.json")))
-SYS_ID, SYS_VER = "peregrinos-ruina", "1.0.0"
+SYS_ID, SYS_VER = "peregrinos-ruina", "2.0.0"
+# V14 exige createdTime y modifiedTime en las estadísticas de los documentos: fecha fija para que el resultado no cambie.
+T_BUILD = 1797552000000  # 2026-12-18 00:00 UTC
 CHARS = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789"
 
 def uid(*partes):
@@ -28,7 +30,7 @@ def uid(*partes):
   return "".join(CHARS[b % 62] for b in h[:16])
 
 def stats():
-  return {"systemId": SYS_ID, "systemVersion": SYS_VER, "coreVersion": "13.346"}
+  return {"systemId": SYS_ID, "systemVersion": SYS_VER, "coreVersion": "14.371", "createdTime": T_BUILD, "modifiedTime": T_BUILD, "lastModifiedBy": None}
 
 def p(t): return f"<p>{t}</p>" if t else ""
 

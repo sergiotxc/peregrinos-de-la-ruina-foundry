@@ -73,8 +73,8 @@ class FichaActorBase extends HandlebarsApplicationMixin(ActorSheetV2) {
       clases: porTipo("clase")
     };
     // Efectos temporales activos (plegarias, inciensos, música, óleo…)
-    context.efectos = actor.effects.filter(e => !e.disabled && !e.getFlag(SISTEMA, "espejo")).map(e => ({ id: e.id, name: e.name, img: e.img,
-      duracion: e.duration?.label || e.flags?.[SISTEMA]?.duracionTexto || "",
+    context.efectos = actor.effects.filter(e => !e.disabled && !e.duration?.expired && !e.getFlag(SISTEMA, "espejo")).map(e => ({ id: e.id, name: e.name, img: e.img,
+      duracion: (Number.isFinite(e.duration?.value) && e.duration.label) || e.flags?.[SISTEMA]?.duracionTexto || "",
       usos: e.flags?.[SISTEMA]?.usos ?? null, resumen: (e.flags?.[SISTEMA]?.mods ?? []).map(m => `${m.modo === "bono" ? (m.valor > 0 ? "+" : "") + m.valor : m.modo === "ventaja" ? "(V)" : m.modo === "desventaja" ? "(D)" : m.modo === "fallo" ? "fallo automático" : ""} ${m.habilidad || etiquetaClave(m.clave) || ""}${m.danoDemonios ? " +" + m.danoDemonios + " contra demonios" : ""}${m.condicion ? " (" + m.condicion + ")" : ""}`.trim()).join("; ") }));
     context.bonos = bonosFicha(actor);
     return context;

@@ -1,15 +1,16 @@
 {
   "id": "peregrinos-ruina",
+  "type": "system",
   "title": "Peregrinos de la Ruina (no oficial, en español)",
-  "description": "Sistema no oficial para jugar a Peregrinos de la Ruina (Panic Engine) en Foundry VTT v13, con todos los textos en español y la expansión Chain Censer #1 traducida. Tiradas d100 con críticos, pifias, Pesar y desesperación; fichas de personaje, empleado y criatura; creación de personaje guiada; Mesa del Maestresala; descanso, viajes, exorcismos y generadores; compendios de clases, habilidades, equipo, bestiario, tablas y reglas.",
-  "version": "1.0.0",
+  "description": "Sistema no oficial para jugar a Peregrinos de la Ruina (Panic Engine) en Foundry VTT v14, con todos los textos en español y la expansión Chain Censer #1 traducida. Tiradas d100 con críticos, pifias, Pesar y desesperación; fichas de personaje, empleado y criatura; creación de personaje guiada; Mesa del Maestresala; descanso, viajes, exorcismos y generadores; compendios de clases, habilidades, equipo, bestiario, tablas y reglas.",
+  "version": "2.0.0",
   "license": "LICENSE.txt",
   "url": "https://github.com/sergiotxc/peregrinos-de-la-ruina-foundry",
-  "manifest": "https://raw.githubusercontent.com/sergiotxc/peregrinos-de-la-ruina-foundry/main/system.json",
-  "download": "https://github.com/sergiotxc/peregrinos-de-la-ruina-foundry/releases/download/v1.0.0/peregrinos-ruina.zip",
+  "manifest": "https://raw.githubusercontent.com/sergiotxc/peregrinos-de-la-ruina-foundry/v14/system.json",
+  "download": "https://github.com/sergiotxc/peregrinos-de-la-ruina-foundry/releases/download/v2.0.0/peregrinos-ruina.zip",
   "readme": "https://github.com/sergiotxc/peregrinos-de-la-ruina-foundry#readme",
   "bugs": "https://github.com/sergiotxc/peregrinos-de-la-ruina-foundry/issues",
-  "changelog": "https://github.com/sergiotxc/peregrinos-de-la-ruina-foundry/blob/main/CHANGELOG.md",
+  "changelog": "https://github.com/sergiotxc/peregrinos-de-la-ruina-foundry/blob/v2.0.0/CHANGELOG.md",
   "authors": [
     {
       "name": "sergiotxc",
@@ -17,8 +18,9 @@
     }
   ],
   "compatibility": {
-    "minimum": "13",
-    "verified": "13"
+    "minimum": "14",
+    "verified": "14.371",
+    "maximum": "14"
   },
   "esmodules": [
     "module/peregrinos.mjs"

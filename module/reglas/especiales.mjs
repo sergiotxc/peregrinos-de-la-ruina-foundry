@@ -166,7 +166,7 @@ const ACCIONES = {
     if (!r || r.exito) return `${a.name} resiste las toxinas.`;
     const n = (await new Roll("1d10").evaluate()).total;
     await a.createEmbeddedDocuments("ActiveEffect", [{ name: "Paralizado (saliva)", img: "icons/svg/paralysis.svg", statuses: ["paralysis"],
-      duration: { rounds: n, ...(game.combat ? { combat: game.combat.id, startRound: game.combat.round } : {}) },
+      duration: { value: n, units: "rounds" }, start: ActiveEffect.implementation.getEffectStart(),
       flags: { [SISTEMA]: { mods: [], duracionTexto: `${n} asaltos` } } }]);
     return `${a.name} queda <strong>inerte</strong> durante ${n} asaltos.`;
   }),

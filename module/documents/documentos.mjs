@@ -78,7 +78,7 @@ export class PeregrinosActor extends Actor {
     const hab = opciones.habilidadId ? this.items.get(opciones.habilidadId) : null;
     const bono = bonoHabilidad(this, hab);
     const res = await tiradaPorcentual({
-      actor: this, clave: claveAtq, objetivo: valor + bono + (opciones.modificador || 0), ...(fanfarron ? { rollMode: "blindroll" } : {}),
+      actor: this, clave: claveAtq, objetivo: valor + bono + (opciones.modificador || 0), ...(fanfarron ? { visibilidad: "blind" } : {}),
       etiqueta: `Ataque: ${arma.name}`, modo: opciones.modo, habilidad: hab ? { nombre: hab.name, bono } : null, tipo: "combate",
       contexto: { ataque: true, itemId: arma.id, modoIdx },
       falloAutomatico: !!opciones.falloAutomatico,

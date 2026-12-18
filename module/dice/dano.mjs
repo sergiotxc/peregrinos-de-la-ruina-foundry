@@ -134,8 +134,7 @@ export async function tirarDano(actor, datos, { critico = false } = {}) {
     speaker: ChatMessage.getSpeaker({ actor }), content, rolls: [roll], sound: CONFIG.sounds.dice,
     flags: { [SISTEMA]: { tipo: "dano", actorUuid: actor?.uuid, nombre: datos.nombre, total: roll.total, herida, ignoraPA: datos.ignoraPA || 0, paExtra: datos.paExtra || 0, sangrado: datos.sangrado || 0, salvacion: salv, hiereDemonios } }
   };
-  ChatMessage.implementation.applyRollMode(chatData, game.settings.get("core", "rollMode"));
-  return ChatMessage.implementation.create(chatData);
+  return ChatMessage.implementation.create(ChatMessage.implementation.applyMode(chatData));
 }
 
 /** Pregunta qué columna de la tabla de heridas usar cuando el tipo de daño no se conoce. */
