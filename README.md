@@ -25,6 +25,8 @@ Foundry avisará cuando haya versiones nuevas.
 
 Requiere Foundry VTT v13. Para los dados 3D se recomienda el módulo *Dice So Nice*.
 
+Para Foundry v14 está la versión 2.0.0, en la rama [`v14`](https://github.com/sergiotxc/peregrinos-de-la-ruina-foundry/tree/v14).
+
 ## Capturas
 
 | Ficha de personaje | Mesa del Maestresala |
